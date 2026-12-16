@@ -59,7 +59,6 @@ NukCAD에 포함되는 외부 구성요소. 추가할 때마다 기록한다 (`n
 - **@bigai 설치판 큰 AI(CPU)** (`src/ai/nativeModels.ts`, docs/BIG_AI.md): 아래 파일도 NukCAD에 포함하지 않는다. 사용자가 고르고 "내려받기"를 누를 때 공식 출처에서 받아 `%APPDATA%\com.nukcanon.nukcad\bigai\`에 두고, 받은 뒤 SHA-256을 확인한다.
   - llama.cpp b11433 `llama-server` (CPU x64 빌드, MIT, ggml-org) — https://github.com/ggml-org/llama.cpp/releases/tag/b11433. 압축 파일 안의 LICENSE를 그대로 둔다.
   - Gemma 4 E2B / E4B / 12B instruct, Q4_0 GGUF (Google, Apache-2.0 — 라이선스 본문 https://ai.google.dev/gemma/apache_2 는 표준 Apache License 2.0) — 변환본 https://huggingface.co/ggml-org (llama.cpp 팀). Gemma 1~3과 달리 Gemma 이용 약관이 아니다.
-  - Qwen3-4B / Qwen3-8B, Q4_K_M GGUF (Alibaba Qwen, Apache-2.0) — https://huggingface.co/Qwen/Qwen3-4B-GGUF · https://huggingface.co/Qwen/Qwen3-8B-GGUF (Qwen 공식).
 
 - **@nukesound 재난 시뮬레이션 폭발 소리** (`public/sounds/nuke-blast.mp3`): Pixabay의 소리 네 개를 섞고 다듬어 만든 파일 하나. Pixabay Content License(https://pixabay.com/service/license-summary/)로 무료 사용(앱 안에 넣어 쓰는 것 허용, 소리만 따로 재배포·판매 금지, 출처 표시 의무 없음). CC0는 아니다.
   - soumages — "Nuke" (pixabay 333673)
