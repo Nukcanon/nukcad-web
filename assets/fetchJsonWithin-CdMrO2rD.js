@@ -1,0 +1,2 @@
+var _nk$a;function _nk$(i){return(_nk$a||(_nk$a=["timeout","abort"]))[i]}
+async function e(e,t,n){let r=new AbortController,i=()=>void 0,a=new Promise((e,t)=>{i=t});a.catch(()=>void 0);let o=()=>i(Error(_nk$(0)));r.signal.addEventListener(_nk$(1),o,{once:!0});let s=setTimeout(()=>r.abort(),n);try{let n=await Promise.race([fetch(e,{...t,signal:r.signal}),a]),i=n.json();i.catch(()=>void 0);let o;try{o=await Promise.race([i,a])}catch(e){if(r.signal.aborted)throw e;o=void 0}return{res:n,json:o}}finally{clearTimeout(s),r.signal.removeEventListener(_nk$(1),o)}}export{e as t};
