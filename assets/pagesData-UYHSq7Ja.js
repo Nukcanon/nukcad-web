@@ -1848,7 +1848,7 @@ title: 고카트 부품
 분류: 3D 물체 도구
 난이도: 중급
 workspace: 3D 물체
-keywords: 고카트, 고 카트, 카트, 카트 만들기, 고카트 만드는 법, 고카트 설계, go-kart, gokart, kart, 합판, 각재, 나무, 바퀴, 모터, 캐스터, 축, 저널 베어링, 와셔, 너트, ㄱ자 꺾쇠, 꺾쇠, 조이스틱, 회로 플레이트, 배터리, 12V, 케이블 타이, 부품 수량, 수량 표, 합판 장수, 각재 개수, 부품 키트, 키트, kart parts, plywood, lumber, caster, motor, axle, bearing, bracket, joystick, battery, count
+keywords: 고카트, 고 카트, 카트, 카트 만들기, 합판 두께, 각재 단면, 두께 바꾸기, 직접 입력, 고카트 만드는 법, 고카트 설계, go-kart, gokart, kart, 합판, 각재, 나무, 바퀴, 모터, 캐스터, 축, 저널 베어링, 와셔, 너트, ㄱ자 꺾쇠, 꺾쇠, 조이스틱, 회로 플레이트, 배터리, 12V, 케이블 타이, 부품 수량, 수량 표, 합판 장수, 각재 개수, 부품 키트, 키트, kart parts, plywood, lumber, caster, motor, axle, bearing, bracket, joystick, battery, count
 commands: kartParts
 howto: kartParts
 context: kartParts
@@ -1872,13 +1872,15 @@ order: 256
 - 처음 부품을 놓을 때 부품 모양 자료를 한 번 받아 오며, 받는 동안 {t:kart.loading} 문구가 나옵니다. 부품 줄에 마우스를 올리면 미리 받기 시작합니다. 받지 못했다는 안내가 나오면 인터넷 연결을 확인한 뒤 다시 놓습니다.
 - 모터, 바퀴, 캐스터는 몇 조각으로 이루어져 있지만 한 그룹으로 놓입니다. 딸린 조각 위를 클릭해도 대표 부품에 끼워집니다. 바닥 위에서는 캐스터와 모터가 제 자세로, 바퀴는 세워져 놓입니다.
 - 바퀴와 모터는 서로 맞물리게 놓을 수 있고, 축과 베어링, 와셔, 너트는 축 위에 대면 끼워집니다.
+- 합판이나 각재를 놓을 때 도구 창에서 합판은 「두께」·「길이」·「폭」, 각재는 「단면 가로」·「단면 세로」·「길이」를 정할 수 있습니다. 목록에 없는 두께와 단면도 넣을 수 있습니다(두께 1~100 mm, 단면 한 변 5~300 mm, 0.1 mm 단위).
+- 놓은 뒤에는 부품을 선택하고 속성 창의 「두께」나 「단면」 칸에서 바꿉니다. 상자 크기와 부품 규격이 함께 바뀌고, 되돌리기 한 번이면 돌아갑니다.
 - 나무(합판, 각재)는 크기를 자유롭게 바꿀 수 있지만 합치기는 안 됩니다. 나머지 부품은 크기와 모양을 바꿀 수 없고, 축은 길이만 바꿀 수 있습니다. 나무끼리는 놓을 때 겹치면 놓이지 않지만, 놓은 뒤 옮겨서 겹치는 것은 허용됩니다.
 - 각재는 L 키로 {t:car.span} 방식으로 바꿀 수 있습니다. 두 점을 클릭하면 그 사이를 이으며, 겹치는 부분은 깎아서 놓습니다.
-- {t:kart.bill} 표는 부품 이름마다 {t:kart.bill.used}과 {t:kart.bill.count}을 보여 줍니다. 합판은 쓴 넓이와 필요한 장 수, 각재는 쓴 길이와 필요한 개수를 파는 크기 기준으로 계산합니다.
+- {t:kart.bill} 표는 부품 이름마다 {t:kart.bill.used}과 {t:kart.bill.count}을 보여 줍니다. 합판은 쓴 넓이와 필요한 장 수, 각재는 쓴 길이와 필요한 개수를 파는 크기 기준으로 계산합니다. 두께나 단면이 다르면 줄이 따로 나오고, 목록에 없는 두께·단면은 합판 600×600 판, 각재 1200 mm를 파는 크기로 봅니다.
 - ㄱ자 꺾쇠는 소소부터 특대까지 7가지 크기가 있고, 캐스터는 3~6인치에 일반형과 브레이크형이 있습니다.
 - 격자판은 고카트 부품이 문서에 있으면 2 m 이상으로 커집니다. 나뭇결은 가장 긴 변 방향으로 그려집니다.
 - 규칙을 어긴 부품이 있으면 부품 목록 아래에 한 줄씩 나오고, 줄을 누르면 그 부품이 선택됩니다.
-- 이 도구는 3D 물체에서만 쓸 수 있습니다. 모형자동차 재료는 [모형자동차 부품](help:obj-car-parts)을 봅니다.
+- 이 도구는 3D 물체 문서에서만 쓸 수 있습니다. 목공 설계 문서에는 나오지 않습니다. 모형자동차 재료는 [모형자동차 부품](help:obj-car-parts)을 봅니다.
 
 ## 자주 하는 실수
 
@@ -2127,6 +2129,7 @@ order: 310
 - 끄는 거리는 상태 표시줄의 격자 스냅에 맞춰집니다. {t:ux.snap.auto}에서는 보이는 격자 한 칸, {t:ux.snap.on}에서는 {t:grid.linear}에 맞춥니다. Shift를 누른 채 끌면 자유롭게 움직입니다: [격자·격자 스냅](help:snap-grid).
 - 고리를 끌면 각도기 눈금이 나타납니다. 눈금 위에서 끌면 5° 단위로, 눈금 밖에서 끌면 상태 표시줄의 {t:grid.angular}에 맞춰 돌아갑니다. Shift를 누르면 자유롭게 돌아갑니다.
 - 객체 스냅이 켜져 있으면 끄는 동안 다른 물체의 꼭짓점·중점 같은 점에 맞춰집니다 ([객체 스냅](help:snap-osnap)).
+- 보이는 스케치의 선 끝·중간·원의 중심·사분점에도 맞춰집니다. 선택한 스케치를 이동할 때는 그 스케치의 점이 맞춰집니다. 맞춰지는 점은 늘 쓰는 스냅({t:osnap.keepHead})을 따르고, {k:osnap} 키로 끄면 맞춰지지 않습니다.
 
 ### 기준점
 
@@ -8122,36 +8125,38 @@ order: 940
 - 원장보다 긴 부품은 이어 붙임으로 표시됩니다. 실제로는 이음 자리 강도를 따로 생각합니다.
 `,En=`---
 id: wood-cut
-title: 목재 자르기: 길이와 폭 줄이기
+title: 목재 자르기: 길이와 폭 줄이기, 두께 바꾸기
 분류: 3D 물체 도구
 난이도: 중급
 workspace: 3D 물체
-keywords: 목공, 자르기, 길이 줄이기, 폭 줄이기, 크기 바꾸기, 두께, 밀고 당기기, 재단, 톱, woodworking, cut, trim, resize, length, width
+keywords: 목공, 자르기, 길이 줄이기, 폭 줄이기, 크기 바꾸기, 두께, 두께 바꾸기, 단면, 단면 바꾸기, 밀고 당기기, 재단, 톱, woodworking, cut, trim, resize, length, width, thickness, section
 commands: presspull, scale
 order: 910
 ---
 
 ## 무엇
 
-놓은 판재와 선재를 원하는 길이와 폭으로 줄이는 방법입니다. 두께와 단면은 가게에서 파는 규격 그대로 두고 길이와 폭만 바꿉니다.
+놓은 판재와 선재를 원하는 길이와 폭으로 줄이고, 필요하면 판재 두께와 선재 단면을 바꾸는 방법입니다.
 
 ## 하는 순서
 
 1. 줄일 부품을 클릭해 선택합니다.
 2. 속성 창의 크기 칸에서 길이나 폭을 새 값으로 바꾸고 Enter를 누릅니다.
 3. 또는 {c:presspull}로 끝 면을 밀거나 당겨 길이를 맞춥니다.
-4. 재료표 창에서 부품 크기와 필요한 원장 수가 바뀐 것을 확인합니다.
+4. 두께나 단면을 바꾸려면 속성 창 아래의 「두께」(판재) 또는 「단면 가로」·「단면 세로」(선재) 칸에 새 값을 넣습니다. 되돌리기 한 번이면 원래 두께로 돌아갑니다.
+5. 재료표 창에서 부품 크기와 필요한 원장 수가 바뀐 것을 확인합니다.
 
 ## 팁
 
-- 판재는 길이와 폭, 선재는 길이만 바꿉니다. 두께와 단면 칸은 규격이라 바뀌지 않습니다.
+- 크기 칸에서는 판재의 길이와 폭, 선재의 길이만 바꿉니다. 두께와 단면은 따로 있는 「두께」·「단면」 칸에서 바꿉니다.
+- 바꾼 두께나 단면이 규격표에 없으면 재료표에서 「직접 입력 규격」(규격 옆 *)으로 셉니다. 원장은 기본 크기로 보고 가격은 없음입니다.
 - 원장보다 긴 부품은 재료표에서 이어 붙임으로 셉니다. 짧게 나누어 놓으면 재료를 줄일 수 있습니다.
 - 실제로 톱이나 전동 공구로 자를 때는 반드시 지도해 주는 분과 함께 안전 수칙을 지켜 사용합니다.
 
 ## 자주 하는 실수
 
-- 두께를 바꾸려고 하면 바뀌지 않습니다. 다른 두께가 필요하면 그 규격의 판재를 새로 놓습니다.
-- 크기를 키울 때 옆 부품과 겹치면 적용되지 않습니다. 먼저 부품을 옮기거나 줄입니다.
+- 크기 칸이나 밀고 당기기로 두께를 바꾸면 적용되지 않습니다. 「두께」 칸에서 바꿉니다.
+- 크기를 키우거나 두께를 늘릴 때 옆 부품과 겹치면 적용되지 않습니다. 먼저 부품을 이동하거나 줄입니다.
 `,Dn=`---
 id: wood-hole
 title: 목공 구멍과 따내기
@@ -8222,7 +8227,7 @@ title: 목공 재료 고르고 놓기
 분류: 3D 물체 도구
 난이도: 기초
 workspace: 3D 물체
-keywords: 목공, 판재, 선재, 합판, MDF, 집성판, 구조목, 각재, 재료 고르기, 재료 창, 규격, 두께, 놓기, 프리셋, plywood, lumber, board, woodworking, stock
+keywords: 목공, 판재, 선재, 합판, MDF, 집성판, 구조목, 각재, 재료 고르기, 재료 창, 규격, 두께, 단면, 직접 입력, 원하는 두께, 원하는 크기, 놓기, 프리셋, plywood, lumber, board, woodworking, stock, custom thickness
 commands: woodStock, woodSheet, woodBar, woodPresets
 context: woodStock
 order: 900
@@ -8237,12 +8242,15 @@ order: 900
 1. 시작 화면에서 「목공 설계」를 엽니다.
 2. {c:woodStock} 단추를 누르면 왼쪽에 재료 창이 열립니다. 판재, 선재, 프리셋 탭이 있습니다.
 3. 쓸 규격 줄을 누릅니다. 판재는 18T처럼 두께, 선재는 38×89처럼 단면이 규격입니다.
-4. 도구 창에서 길이와 폭을 정하고 바닥이나 다른 부품의 면을 클릭해 놓습니다.
+4. 도구 창에서 길이와 폭을 정하고 바닥이나 다른 부품의 면을 클릭해 놓습니다. 도구 창의 「두께」(판재)나 「단면 가로」·「단면 세로」(선재) 칸에서 두께와 단면도 바꿀 수 있습니다.
 5. R은 회전, T는 눕히기와 세우기, Esc는 끝내기입니다. 선재는 L로 두 점을 이어 놓을 수도 있습니다.
 
 ## 팁
 
 - 이미 놓는 중에 다른 규격 줄을 누르면 그 규격으로 바뀝니다.
+- 표에 없는 두께나 단면이 필요하면 종류마다 맨 아래에 있는 「직접 입력」 줄을 누릅니다. 놓기 도구가 열리고 두께나 단면 칸이 선택되므로 바로 원하는 값을 넣습니다. 두께는 1~100 mm, 단면 한 변은 5~300 mm까지 0.1 mm 단위로 넣습니다.
+- 표에 없는 두께나 단면은 재료표에서 「직접 입력 규격」으로 셉니다. 원장은 판재 1220×2440, 선재 3600 mm로 보고 가격은 없음으로 나옵니다.
+- 놓은 뒤에도 부품을 선택하면 속성 창의 「두께」나 「단면」 칸에서 바꿀 수 있습니다. 자세한 것은 [목재 자르기](help:wood-cut)를 봅니다.
 - {c:woodSheet}와 {c:woodBar}는 마지막에 쓴 규격을 바로 놓습니다.
 - 규격 줄 오른쪽에 단가가 보입니다. 단가가 없으면 가격 없음으로 보입니다.
 - 「규격 편집」을 누르면 원장 크기와 단가를 바꾸고, 쓰지 않는 규격을 숨기고, 없는 규격을 추가할 수 있습니다. 바꾼 값은 이 컴퓨터의 설정에 남습니다.
@@ -8252,7 +8260,7 @@ order: 900
 
 - 목공 설계 문서가 아니면 재료 창이 열리지 않습니다. 시작 화면에서 목공 설계를 엽니다.
 - 다른 부품과 겹치게 놓으면 놓이지 않습니다. 맞닿게 놓거나 다른 자리에 놓습니다.
-- 규격에 없는 두께는 놓을 수 없습니다. 「규격 편집」에서 규격을 추가합니다.
+- 표에 없는 두께로 놓은 부품은 가격이 없음으로 나옵니다. 단가를 넣으려면 「규격 편집」에서 그 두께의 규격을 추가하고 단가를 적습니다.
 `,An=`---
 id: start-delete
 title: Delete
@@ -10101,7 +10109,7 @@ title: Go-kart parts
 분류: 3D 물체 도구
 난이도: 중급
 workspace: 3D 물체
-keywords: go-kart, gokart, kart, make a go-kart, design a go-kart, plywood, lumber, wood, wheel, motor, caster, axle, journal bearing, washer, nut, L bracket, bracket, joystick, circuit plate, battery, 12V, cable tie, parts count, count table, sheets of plywood, kit, kart parts
+keywords: go-kart, gokart, kart, make a go-kart, plywood thickness, lumber section, change thickness, custom size, design a go-kart, plywood, lumber, wood, wheel, motor, caster, axle, journal bearing, washer, nut, L bracket, bracket, joystick, circuit plate, battery, 12V, cable tie, parts count, count table, sheets of plywood, kit, kart parts
 commands: kartParts
 howto: kartParts
 context: kartParts
@@ -10125,13 +10133,15 @@ Place the parts of a go-kart (plywood, lumber, wheels, motors, casters, axles, b
 - The first time a part is placed, its shape data is downloaded once, and {t:kart.loading} shows meanwhile. It starts to download when you hover over a row. If a message says it could not be received, check your internet connection and place it again.
 - Motors, wheels and casters are made of several pieces but are placed as one group. Pointing at a piece of the group still puts the part on the main piece. On the floor, casters and motors take their own pose and wheels stand up.
 - A wheel and a motor can be placed so that they mesh, and axles, bearings, washers and nuts slide onto an axle you point at.
+- When you place plywood or lumber, the tool window sets the Thickness, Length and Width of plywood and the Section width, Section height and Length of lumber. A thickness or section not in the list can be typed too (thickness 1 to 100 mm, each side of a section 5 to 300 mm, in steps of 0.1 mm).
+- After placing, select the part and change it in the Thickness or Section fields of the properties window. The box size and the part's size change together, and one undo puts them back.
 - Wood (plywood and lumber) can be resized freely but cannot be joined. Other parts cannot change size or shape, and an axle changes only in length. Wood cannot overlap when it is placed, but wood moved afterwards may overlap.
 - Press L to place lumber with {t:car.span}: click two points to join them. Where it overlaps, it is trimmed.
-- The {t:kart.bill} table shows {t:kart.bill.used} and {t:kart.bill.count} for each part name. Plywood is counted by area and the sheets needed, lumber by length and the pieces needed, in the sizes they are sold.
+- The {t:kart.bill} table shows {t:kart.bill.used} and {t:kart.bill.count} for each part name. Plywood is counted by area and the sheets needed, lumber by length and the pieces needed, in the sizes they are sold. Each thickness or section has its own line, and a thickness or section not in the list is counted with a 600×600 sheet of plywood or a 1200 mm piece of lumber.
 - L brackets come in 7 sizes from the smallest to the extra large, and casters in 3 to 6 inches, ordinary or with a brake.
 - With go-kart parts in the document, the grid floor grows to 2 m or more. The wood grain runs along the longest side.
 - If a part breaks a rule, a line appears under the parts list. Click the line to select the part.
-- This tool works only in 3D Objects. For the model car materials see [Model car parts](help:obj-car-parts).
+- This tool works only in a 3D object document; it does not appear in a woodworking document. For the model car materials see [Model car parts](help:obj-car-parts).
 
 ## Common mistakes
 
@@ -10380,6 +10390,7 @@ Moves and turns the selected objects with arrow, square and ring handles. Distan
 - A drag follows the grid snap in the status bar: with {t:ux.snap.auto} it keeps to the grid square seen, with {t:ux.snap.on} to the {t:grid.linear} step. Hold Shift while dragging to move freely: [grid and grid snap](help:snap-grid).
 - Dragging a ring shows a protractor. On its tick band the turn goes in 5° steps; off the band it keeps to the {t:grid.angular} step of the status bar. Hold Shift to turn freely.
 - With object snaps on, a drag lines up with corners, midpoints and other points of the other objects ([object snaps](help:snap-osnap)).
+- It lines up with points of the sketches shown too: line ends and midpoints, circle centres and quadrants. A selected sketch being moved lines up by its own points. Which points count follows the running snaps ({t:osnap.keepHead}); {k:osnap} turns them off.
 
 ### Pivot
 
@@ -16374,36 +16385,38 @@ How to read the cut list window: how many parts there are and how much material 
 - A part longer than the stock is marked as joined. In real work, think separately about the strength of the joint.
 `,to=`---
 id: wood-cut
-title: Cutting wood: shortening length and width
+title: Cutting wood: shortening length and width, changing thickness
 분류: 3D 물체 도구
 난이도: 중급
 workspace: 3D 물체
-keywords: woodworking, cut, trim, resize, length, width, thickness, push pull
+keywords: woodworking, cut, trim, resize, length, width, thickness, change thickness, section, change section, push pull
 commands: presspull, scale
 order: 910
 ---
 
 ## What
 
-How to shorten placed boards and lumber to the length and width you want. The thickness and section stay as sold in shops; only the length and width change.
+How to shorten placed boards and lumber to the length and width you want, and to change a board's thickness or a piece of lumber's section when needed.
 
 ## Steps
 
 1. Click the part to shorten to select it.
 2. In the size fields of the properties window, put in the new length or width and press Enter.
 3. Or push or pull an end face with {c:presspull} to fit the length.
-4. Check in the cut list window that the part sizes and the number of sheets to buy have changed.
+4. To change the thickness or section, type a new value in the Thickness field (boards) or the Section width and Section height fields (lumber) at the bottom of the properties window. One undo puts the old thickness back.
+5. Check in the cut list window that the part sizes and the number of sheets to buy have changed.
 
 ## Tips
 
-- A board changes in length and width; lumber changes in length only. The thickness and section fields are the size as sold and do not change.
+- The size fields change a board's length and width and a piece of lumber's length only. The thickness and section are changed in their own Thickness and Section fields.
+- A thickness or section not in the size table is counted as a custom size in the cut list (a * next to the size): its stock is the default size, with no price.
 - A part longer than the stock is counted as joined pieces in the cut list. Splitting it into shorter parts can save material.
 - When you really cut with a saw or a power tool, always use it together with a supervising adult and follow the safety rules.
 
 ## Common mistakes
 
-- Trying to change the thickness does nothing. If another thickness is needed, place a board of that size.
-- A size that would make the part overlap its neighbour is not applied. Move or shorten the neighbour first.
+- Changing the thickness with the size fields or push/pull is not applied. Use the Thickness field.
+- A size or thickness that would make the part overlap its neighbour is not applied. Move or shorten the neighbour first.
 `,no=`---
 id: wood-hole
 title: Holes and cut-outs in wood parts
@@ -16474,7 +16487,7 @@ title: Choosing and placing wood stock
 분류: 3D 물체 도구
 난이도: 기초
 workspace: 3D 물체
-keywords: woodworking, board, lumber, plywood, MDF, stock window, sizes, thickness, place, preset
+keywords: woodworking, board, lumber, plywood, MDF, stock window, sizes, thickness, section, custom size, custom thickness, place, preset
 commands: woodStock, woodSheet, woodBar, woodPresets
 context: woodStock
 order: 900
@@ -16489,12 +16502,15 @@ How to pick boards (plywood, MDF, laminated board) and lumber (construction lumb
 1. Open Woodworking Design on the start screen.
 2. Press {c:woodStock}. The stock window opens on the left, with the Boards, Lumber and Presets tabs.
 3. Press the line of the size to use. A board size is its thickness such as 18T, and a lumber size is its section such as 38×89.
-4. Set the length and width in the tool window, then click the floor or the face of another part to place it.
+4. Set the length and width in the tool window, then click the floor or the face of another part to place it. The Thickness field (boards) and the Section width and Section height fields (lumber) of the tool window change the thickness and section too.
 5. R turns it, T lays it down or stands it up, Esc finishes. Lumber can also be placed between two points with L.
 
 ## Tips
 
 - Pressing another size while placing changes the part being placed to that size.
+- For a thickness or section that is not in the list, press the Custom size line at the bottom of each kind. The place tool opens with its thickness or section field selected, so type the value you want. Thickness goes from 1 to 100 mm and each side of a section from 5 to 300 mm, in steps of 0.1 mm.
+- A thickness or section not in the list is counted as a custom size in the cut list: its stock is 1220×2440 for boards and 3600 mm for lumber, with no price.
+- After placing, select the part and change it in the Thickness or Section fields of the properties window. See [Cutting wood](help:wood-cut).
 - {c:woodSheet} and {c:woodBar} place the size used last.
 - The unit price is on the right of each line. A size without a price shows no price.
 - Edit sizes lets you change the stock size and price, hide sizes you do not use and add a size that is missing. The changes stay in this computer's settings.
@@ -16504,5 +16520,5 @@ How to pick boards (plywood, MDF, laminated board) and lumber (construction lumb
 
 - The stock window does not open outside a woodworking document. Open Woodworking Design on the start screen.
 - A part that would overlap another is not placed. Place it so it just touches, or somewhere else.
-- A thickness that is not in the list cannot be placed. Add the size with Edit sizes.
+- A part with a thickness that is not in the list shows no price. To give it a price, add that size with Edit sizes and type its price.
 `,ao=Object.assign({"../../docs/help/ko/01-start/start-delete.md":e,"../../docs/help/ko/01-start/start-export.md":t,"../../docs/help/ko/01-start/start-fullscreen.md":n,"../../docs/help/ko/01-start/start-hide.md":r,"../../docs/help/ko/01-start/start-level.md":i,"../../docs/help/ko/01-start/start-modes.md":a,"../../docs/help/ko/01-start/start-new-window.md":o,"../../docs/help/ko/01-start/start-open.md":s,"../../docs/help/ko/01-start/start-save.md":c,"../../docs/help/ko/01-start/start-screen.md":l,"../../docs/help/ko/01-start/start-select.md":u,"../../docs/help/ko/01-start/start-settings.md":d,"../../docs/help/ko/01-start/start-split-view.md":f,"../../docs/help/ko/01-start/start-tabs.md":p,"../../docs/help/ko/01-start/start-touch.md":m,"../../docs/help/ko/01-start/start-undo.md":h,"../../docs/help/ko/01-start/start-units.md":g,"../../docs/help/ko/01-start/start-view.md":_,"../../docs/help/ko/01-start/start-windows.md":v,"../../docs/help/ko/02-object/obj-align.md":y,"../../docs/help/ko/02-object/obj-annotate.md":b,"../../docs/help/ko/02-object/obj-box.md":x,"../../docs/help/ko/02-object/obj-car-parts.md":S,"../../docs/help/ko/02-object/obj-chamfer.md":C,"../../docs/help/ko/02-object/obj-curve-edit.md":w,"../../docs/help/ko/02-object/obj-dimension.md":T,"../../docs/help/ko/02-object/obj-drawing-sheet.md":E,"../../docs/help/ko/02-object/obj-drawing.md":D,"../../docs/help/ko/02-object/obj-drop.md":O,"../../docs/help/ko/02-object/obj-duplicate.md":k,"../../docs/help/ko/02-object/obj-extrude.md":A,"../../docs/help/ko/02-object/obj-fillet.md":j,"../../docs/help/ko/02-object/obj-group.md":M,"../../docs/help/ko/02-object/obj-hole.md":N,"../../docs/help/ko/02-object/obj-image-relief.md":P,"../../docs/help/ko/02-object/obj-image-trace.md":F,"../../docs/help/ko/02-object/obj-image-underlay.md":I,"../../docs/help/ko/02-object/obj-image.md":L,"../../docs/help/ko/02-object/obj-intersect.md":R,"../../docs/help/ko/02-object/obj-kart-parts.md":z,"../../docs/help/ko/02-object/obj-line-style.md":B,"../../docs/help/ko/02-object/obj-loft.md":V,"../../docs/help/ko/02-object/obj-material.md":H,"../../docs/help/ko/02-object/obj-measure.md":U,"../../docs/help/ko/02-object/obj-mirror.md":W,"../../docs/help/ko/02-object/obj-move.md":G,"../../docs/help/ko/02-object/obj-partial-delete.md":K,"../../docs/help/ko/02-object/obj-parts.md":q,"../../docs/help/ko/02-object/obj-pattern.md":J,"../../docs/help/ko/02-object/obj-presspull.md":Y,"../../docs/help/ko/02-object/obj-primitives.md":X,"../../docs/help/ko/02-object/obj-revolve.md":Z,"../../docs/help/ko/02-object/obj-section.md":Q,"../../docs/help/ko/02-object/obj-select-similar.md":$,"../../docs/help/ko/02-object/obj-shell.md":ee,"../../docs/help/ko/02-object/obj-sketch-draw.md":te,"../../docs/help/ko/02-object/obj-sketch-edit.md":ne,"../../docs/help/ko/02-object/obj-sketch-plane3.md":re,"../../docs/help/ko/02-object/obj-sketch.md":ie,"../../docs/help/ko/02-object/obj-smart-scale.md":ae,"../../docs/help/ko/02-object/obj-split.md":oe,"../../docs/help/ko/02-object/obj-subtract.md":se,"../../docs/help/ko/02-object/obj-sweep.md":ce,"../../docs/help/ko/02-object/obj-text.md":le,"../../docs/help/ko/02-object/obj-to-face.md":ue,"../../docs/help/ko/02-object/obj-tweak.md":de,"../../docs/help/ko/02-object/obj-union.md":fe,"../../docs/help/ko/02-object/obj-workplane.md":pe,"../../docs/help/ko/03-objrec/rec-bookshelf.md":me,"../../docs/help/ko/03-objrec/rec-car.md":he,"../../docs/help/ko/03-objrec/rec-chair.md":ge,"../../docs/help/ko/03-objrec/rec-chess.md":_e,"../../docs/help/ko/03-objrec/rec-cup-handle.md":ve,"../../docs/help/ko/03-objrec/rec-gear.md":ye,"../../docs/help/ko/03-objrec/rec-hollow-boolean.md":be,"../../docs/help/ko/03-objrec/rec-house-model.md":xe,"../../docs/help/ko/03-objrec/rec-knot.md":Se,"../../docs/help/ko/03-objrec/rec-nameplate.md":Ce,"../../docs/help/ko/03-objrec/rec-pencil-holder.md":we,"../../docs/help/ko/03-objrec/rec-phone-stand.md":Te,"../../docs/help/ko/03-objrec/rec-pipe-sweep.md":Ee,"../../docs/help/ko/03-objrec/rec-shell-lamp.md":De,"../../docs/help/ko/03-objrec/rec-spiral.md":Oe,"../../docs/help/ko/03-objrec/rec-table.md":ke,"../../docs/help/ko/03-objrec/rec-trick-align-mirror.md":Ae,"../../docs/help/ko/03-objrec/rec-trick-carve.md":je,"../../docs/help/ko/03-objrec/rec-trick-fence.md":Me,"../../docs/help/ko/03-objrec/rec-trick-smart-scale.md":Ne,"../../docs/help/ko/03-objrec/rec-vase-revolve.md":Pe,"../../docs/help/ko/04-snap/input-autoapply.md":Fe,"../../docs/help/ko/04-snap/input-calc.md":Ie,"../../docs/help/ko/04-snap/input-cmdline.md":Le,"../../docs/help/ko/04-snap/input-coords.md":Re,"../../docs/help/ko/04-snap/snap-from.md":ze,"../../docs/help/ko/04-snap/snap-grid.md":Be,"../../docs/help/ko/04-snap/snap-ortho.md":Ve,"../../docs/help/ko/04-snap/snap-osnap.md":He,"../../docs/help/ko/04-snap/snap-temp-track.md":Ue,"../../docs/help/ko/04-snap/snap-track.md":We,"../../docs/help/ko/05-site/site-area-table.md":Ge,"../../docs/help/ko/05-site/site-area.md":Ke,"../../docs/help/ko/05-site/site-grade.md":qe,"../../docs/help/ko/05-site/site-land-edit.md":Je,"../../docs/help/ko/05-site/site-map.md":Ye,"../../docs/help/ko/05-site/site-scope.md":Xe,"../../docs/help/ko/05-site/site-terrain-view.md":Ze,"../../docs/help/ko/05-site/site-underlay.md":Qe,"../../docs/help/ko/06-arch/arch-ceiling.md":$e,"../../docs/help/ko/06-arch/arch-column.md":et,"../../docs/help/ko/06-arch/arch-curtain-wall.md":tt,"../../docs/help/ko/06-arch/arch-door-window.md":nt,"../../docs/help/ko/06-arch/arch-drawing.md":rt,"../../docs/help/ko/06-arch/arch-error-check.md":it,"../../docs/help/ko/06-arch/arch-face-paint.md":at,"../../docs/help/ko/06-arch/arch-fill-area.md":ot,"../../docs/help/ko/06-arch/arch-flow.md":st,"../../docs/help/ko/06-arch/arch-furniture.md":ct,"../../docs/help/ko/06-arch/arch-levels.md":lt,"../../docs/help/ko/06-arch/arch-lighting.md":ut,"../../docs/help/ko/06-arch/arch-my-arch.md":dt,"../../docs/help/ko/06-arch/arch-new-building.md":ft,"../../docs/help/ko/06-arch/arch-outline.md":pt,"../../docs/help/ko/06-arch/arch-quake-model.md":mt,"../../docs/help/ko/06-arch/arch-railing.md":ht,"../../docs/help/ko/06-arch/arch-roof-edit.md":gt,"../../docs/help/ko/06-arch/arch-roof-split.md":_t,"../../docs/help/ko/06-arch/arch-roof.md":vt,"../../docs/help/ko/06-arch/arch-slab.md":yt,"../../docs/help/ko/06-arch/arch-stair.md":bt,"../../docs/help/ko/06-arch/arch-wall-top.md":xt,"../../docs/help/ko/06-arch/arch-wall.md":St,"../../docs/help/ko/07-build/build-auto-roof.md":Ct,"../../docs/help/ko/07-build/build-courtyard.md":wt,"../../docs/help/ko/07-build/build-detailed.md":Tt,"../../docs/help/ko/07-build/build-easy.md":Et,"../../docs/help/ko/07-build/build-names-tree.md":Dt,"../../docs/help/ko/07-build/build-outer-walls.md":Ot,"../../docs/help/ko/07-build/build-outline.md":kt,"../../docs/help/ko/07-build/build-overview.md":At,"../../docs/help/ko/07-build/build-piloti.md":jt,"../../docs/help/ko/07-build/build-shared-levels.md":Mt,"../../docs/help/ko/07-build/build-wall-split.md":Nt,"../../docs/help/ko/08-buildrec/brec-atrium.md":Pt,"../../docs/help/ko/08-buildrec/brec-courtyard-house.md":Ft,"../../docs/help/ko/08-buildrec/brec-curved-site.md":It,"../../docs/help/ko/08-buildrec/brec-piloti-overhang.md":Lt,"../../docs/help/ko/08-buildrec/brec-setback.md":Rt,"../../docs/help/ko/08-buildrec/brec-small-house.md":zt,"../../docs/help/ko/08-buildrec/brec-stepped-tower.md":Bt,"../../docs/help/ko/08-buildrec/brec-terraced-slope.md":Vt,"../../docs/help/ko/08-buildrec/brec-two-buildings.md":Ht,"../../docs/help/ko/08-buildrec/brec-u-shape.md":Ut,"../../docs/help/ko/09-civil/civil-bridge.md":Wt,"../../docs/help/ko/09-civil/civil-dam.md":Gt,"../../docs/help/ko/09-civil/civil-drainage.md":Kt,"../../docs/help/ko/09-civil/civil-grading.md":qt,"../../docs/help/ko/09-civil/civil-levee.md":Jt,"../../docs/help/ko/09-civil/civil-my-civil.md":Yt,"../../docs/help/ko/09-civil/civil-overview.md":Xt,"../../docs/help/ko/09-civil/civil-rec-river-crossing.md":Zt,"../../docs/help/ko/09-civil/civil-retaining.md":Qt,"../../docs/help/ko/09-civil/civil-road.md":$t,"../../docs/help/ko/09-civil/civil-tunnel.md":en,"../../docs/help/ko/09-civil/civil-water.md":tn,"../../docs/help/ko/09-civil/civil-waterway.md":nn,"../../docs/help/ko/10-more/more-ai-ask.md":rn,"../../docs/help/ko/10-more/more-ai-limits.md":an,"../../docs/help/ko/10-more/more-ai-offline.md":on,"../../docs/help/ko/10-more/more-ai-setup.md":sn,"../../docs/help/ko/10-more/more-cadoo.md":cn,"../../docs/help/ko/10-more/more-disaster.md":ln,"../../docs/help/ko/10-more/more-mentee-help.md":un,"../../docs/help/ko/10-more/more-mentor-admin.md":dn,"../../docs/help/ko/10-more/more-mentor-help.md":fn,"../../docs/help/ko/10-more/more-school-server.md":pn,"../../docs/help/ko/10-more/more-screenshot.md":mn,"../../docs/help/ko/10-more/more-send-to-building.md":hn,"../../docs/help/ko/11-faq/faq-black-screen.md":gn,"../../docs/help/ko/11-faq/faq-boolean-fail.md":_n,"../../docs/help/ko/11-faq/faq-clicks.md":vn,"../../docs/help/ko/11-faq/faq-file-open.md":yn,"../../docs/help/ko/11-faq/faq-lost-view.md":bn,"../../docs/help/ko/11-faq/faq-not-supported.md":xn,"../../docs/help/ko/11-faq/faq-shortcuts.md":Sn,"../../docs/help/ko/11-faq/faq-slow.md":Cn,"../../docs/help/ko/11-faq/faq-terrain-pits.md":wn,"../../docs/help/ko/12-wood/wood-bill.md":Tn,"../../docs/help/ko/12-wood/wood-cut.md":En,"../../docs/help/ko/12-wood/wood-hole.md":Dn,"../../docs/help/ko/12-wood/wood-snap.md":On,"../../docs/help/ko/12-wood/wood-stock.md":kn}),oo=Object.assign({"../../docs/help/en/01-start/start-delete.md":An,"../../docs/help/en/01-start/start-export.md":jn,"../../docs/help/en/01-start/start-fullscreen.md":Mn,"../../docs/help/en/01-start/start-hide.md":Nn,"../../docs/help/en/01-start/start-level.md":Pn,"../../docs/help/en/01-start/start-modes.md":Fn,"../../docs/help/en/01-start/start-new-window.md":In,"../../docs/help/en/01-start/start-open.md":Ln,"../../docs/help/en/01-start/start-save.md":Rn,"../../docs/help/en/01-start/start-screen.md":zn,"../../docs/help/en/01-start/start-select.md":Bn,"../../docs/help/en/01-start/start-settings.md":Vn,"../../docs/help/en/01-start/start-split-view.md":Hn,"../../docs/help/en/01-start/start-tabs.md":Un,"../../docs/help/en/01-start/start-touch.md":Wn,"../../docs/help/en/01-start/start-undo.md":Gn,"../../docs/help/en/01-start/start-units.md":Kn,"../../docs/help/en/01-start/start-view.md":qn,"../../docs/help/en/01-start/start-windows.md":Jn,"../../docs/help/en/02-object/obj-align.md":Yn,"../../docs/help/en/02-object/obj-annotate.md":Xn,"../../docs/help/en/02-object/obj-box.md":Zn,"../../docs/help/en/02-object/obj-car-parts.md":Qn,"../../docs/help/en/02-object/obj-chamfer.md":$n,"../../docs/help/en/02-object/obj-curve-edit.md":er,"../../docs/help/en/02-object/obj-dimension.md":tr,"../../docs/help/en/02-object/obj-drawing-sheet.md":nr,"../../docs/help/en/02-object/obj-drawing.md":rr,"../../docs/help/en/02-object/obj-drop.md":ir,"../../docs/help/en/02-object/obj-duplicate.md":ar,"../../docs/help/en/02-object/obj-extrude.md":or,"../../docs/help/en/02-object/obj-fillet.md":sr,"../../docs/help/en/02-object/obj-group.md":cr,"../../docs/help/en/02-object/obj-hole.md":lr,"../../docs/help/en/02-object/obj-image-relief.md":ur,"../../docs/help/en/02-object/obj-image-trace.md":dr,"../../docs/help/en/02-object/obj-image-underlay.md":fr,"../../docs/help/en/02-object/obj-image.md":pr,"../../docs/help/en/02-object/obj-intersect.md":mr,"../../docs/help/en/02-object/obj-kart-parts.md":hr,"../../docs/help/en/02-object/obj-line-style.md":gr,"../../docs/help/en/02-object/obj-loft.md":_r,"../../docs/help/en/02-object/obj-material.md":vr,"../../docs/help/en/02-object/obj-measure.md":yr,"../../docs/help/en/02-object/obj-mirror.md":br,"../../docs/help/en/02-object/obj-move.md":xr,"../../docs/help/en/02-object/obj-partial-delete.md":Sr,"../../docs/help/en/02-object/obj-parts.md":Cr,"../../docs/help/en/02-object/obj-pattern.md":wr,"../../docs/help/en/02-object/obj-presspull.md":Tr,"../../docs/help/en/02-object/obj-primitives.md":Er,"../../docs/help/en/02-object/obj-revolve.md":Dr,"../../docs/help/en/02-object/obj-section.md":Or,"../../docs/help/en/02-object/obj-select-similar.md":kr,"../../docs/help/en/02-object/obj-shell.md":Ar,"../../docs/help/en/02-object/obj-sketch-draw.md":jr,"../../docs/help/en/02-object/obj-sketch-edit.md":Mr,"../../docs/help/en/02-object/obj-sketch-plane3.md":Nr,"../../docs/help/en/02-object/obj-sketch.md":Pr,"../../docs/help/en/02-object/obj-smart-scale.md":Fr,"../../docs/help/en/02-object/obj-split.md":Ir,"../../docs/help/en/02-object/obj-subtract.md":Lr,"../../docs/help/en/02-object/obj-sweep.md":Rr,"../../docs/help/en/02-object/obj-text.md":zr,"../../docs/help/en/02-object/obj-to-face.md":Br,"../../docs/help/en/02-object/obj-tweak.md":Vr,"../../docs/help/en/02-object/obj-union.md":Hr,"../../docs/help/en/02-object/obj-workplane.md":Ur,"../../docs/help/en/03-objrec/rec-bookshelf.md":Wr,"../../docs/help/en/03-objrec/rec-car.md":Gr,"../../docs/help/en/03-objrec/rec-chair.md":Kr,"../../docs/help/en/03-objrec/rec-chess.md":qr,"../../docs/help/en/03-objrec/rec-cup-handle.md":Jr,"../../docs/help/en/03-objrec/rec-gear.md":Yr,"../../docs/help/en/03-objrec/rec-hollow-boolean.md":Xr,"../../docs/help/en/03-objrec/rec-house-model.md":Zr,"../../docs/help/en/03-objrec/rec-knot.md":Qr,"../../docs/help/en/03-objrec/rec-nameplate.md":$r,"../../docs/help/en/03-objrec/rec-pencil-holder.md":ei,"../../docs/help/en/03-objrec/rec-phone-stand.md":ti,"../../docs/help/en/03-objrec/rec-pipe-sweep.md":ni,"../../docs/help/en/03-objrec/rec-shell-lamp.md":ri,"../../docs/help/en/03-objrec/rec-spiral.md":ii,"../../docs/help/en/03-objrec/rec-table.md":ai,"../../docs/help/en/03-objrec/rec-trick-align-mirror.md":oi,"../../docs/help/en/03-objrec/rec-trick-carve.md":si,"../../docs/help/en/03-objrec/rec-trick-fence.md":ci,"../../docs/help/en/03-objrec/rec-trick-smart-scale.md":li,"../../docs/help/en/03-objrec/rec-vase-revolve.md":ui,"../../docs/help/en/04-snap/input-autoapply.md":di,"../../docs/help/en/04-snap/input-calc.md":fi,"../../docs/help/en/04-snap/input-cmdline.md":pi,"../../docs/help/en/04-snap/input-coords.md":mi,"../../docs/help/en/04-snap/snap-from.md":hi,"../../docs/help/en/04-snap/snap-grid.md":gi,"../../docs/help/en/04-snap/snap-ortho.md":_i,"../../docs/help/en/04-snap/snap-osnap.md":vi,"../../docs/help/en/04-snap/snap-temp-track.md":yi,"../../docs/help/en/04-snap/snap-track.md":bi,"../../docs/help/en/05-site/site-area-table.md":xi,"../../docs/help/en/05-site/site-area.md":Si,"../../docs/help/en/05-site/site-grade.md":Ci,"../../docs/help/en/05-site/site-land-edit.md":wi,"../../docs/help/en/05-site/site-map.md":Ti,"../../docs/help/en/05-site/site-scope.md":Ei,"../../docs/help/en/05-site/site-terrain-view.md":Di,"../../docs/help/en/05-site/site-underlay.md":Oi,"../../docs/help/en/06-arch/arch-ceiling.md":ki,"../../docs/help/en/06-arch/arch-column.md":Ai,"../../docs/help/en/06-arch/arch-curtain-wall.md":ji,"../../docs/help/en/06-arch/arch-door-window.md":Mi,"../../docs/help/en/06-arch/arch-drawing.md":Ni,"../../docs/help/en/06-arch/arch-error-check.md":Pi,"../../docs/help/en/06-arch/arch-face-paint.md":Fi,"../../docs/help/en/06-arch/arch-fill-area.md":Ii,"../../docs/help/en/06-arch/arch-flow.md":Li,"../../docs/help/en/06-arch/arch-furniture.md":Ri,"../../docs/help/en/06-arch/arch-levels.md":zi,"../../docs/help/en/06-arch/arch-lighting.md":Bi,"../../docs/help/en/06-arch/arch-my-arch.md":Vi,"../../docs/help/en/06-arch/arch-new-building.md":Hi,"../../docs/help/en/06-arch/arch-outline.md":Ui,"../../docs/help/en/06-arch/arch-quake-model.md":Wi,"../../docs/help/en/06-arch/arch-railing.md":Gi,"../../docs/help/en/06-arch/arch-roof-edit.md":Ki,"../../docs/help/en/06-arch/arch-roof-split.md":qi,"../../docs/help/en/06-arch/arch-roof.md":Ji,"../../docs/help/en/06-arch/arch-slab.md":Yi,"../../docs/help/en/06-arch/arch-stair.md":Xi,"../../docs/help/en/06-arch/arch-wall-top.md":Zi,"../../docs/help/en/06-arch/arch-wall.md":Qi,"../../docs/help/en/07-build/build-auto-roof.md":$i,"../../docs/help/en/07-build/build-courtyard.md":ea,"../../docs/help/en/07-build/build-detailed.md":ta,"../../docs/help/en/07-build/build-easy.md":na,"../../docs/help/en/07-build/build-names-tree.md":ra,"../../docs/help/en/07-build/build-outer-walls.md":ia,"../../docs/help/en/07-build/build-outline.md":aa,"../../docs/help/en/07-build/build-overview.md":oa,"../../docs/help/en/07-build/build-piloti.md":sa,"../../docs/help/en/07-build/build-shared-levels.md":ca,"../../docs/help/en/07-build/build-wall-split.md":la,"../../docs/help/en/08-buildrec/brec-atrium.md":ua,"../../docs/help/en/08-buildrec/brec-courtyard-house.md":da,"../../docs/help/en/08-buildrec/brec-curved-site.md":fa,"../../docs/help/en/08-buildrec/brec-piloti-overhang.md":pa,"../../docs/help/en/08-buildrec/brec-setback.md":ma,"../../docs/help/en/08-buildrec/brec-small-house.md":ha,"../../docs/help/en/08-buildrec/brec-stepped-tower.md":ga,"../../docs/help/en/08-buildrec/brec-terraced-slope.md":_a,"../../docs/help/en/08-buildrec/brec-two-buildings.md":va,"../../docs/help/en/08-buildrec/brec-u-shape.md":ya,"../../docs/help/en/09-civil/civil-bridge.md":ba,"../../docs/help/en/09-civil/civil-dam.md":xa,"../../docs/help/en/09-civil/civil-drainage.md":Sa,"../../docs/help/en/09-civil/civil-grading.md":Ca,"../../docs/help/en/09-civil/civil-levee.md":wa,"../../docs/help/en/09-civil/civil-my-civil.md":Ta,"../../docs/help/en/09-civil/civil-overview.md":Ea,"../../docs/help/en/09-civil/civil-rec-river-crossing.md":Da,"../../docs/help/en/09-civil/civil-retaining.md":Oa,"../../docs/help/en/09-civil/civil-road.md":ka,"../../docs/help/en/09-civil/civil-tunnel.md":Aa,"../../docs/help/en/09-civil/civil-water.md":ja,"../../docs/help/en/09-civil/civil-waterway.md":Ma,"../../docs/help/en/10-more/more-ai-ask.md":Na,"../../docs/help/en/10-more/more-ai-limits.md":Pa,"../../docs/help/en/10-more/more-ai-offline.md":Fa,"../../docs/help/en/10-more/more-ai-setup.md":Ia,"../../docs/help/en/10-more/more-cadoo.md":La,"../../docs/help/en/10-more/more-disaster.md":Ra,"../../docs/help/en/10-more/more-mentee-help.md":za,"../../docs/help/en/10-more/more-mentor-admin.md":Ba,"../../docs/help/en/10-more/more-mentor-help.md":Va,"../../docs/help/en/10-more/more-school-server.md":Ha,"../../docs/help/en/10-more/more-screenshot.md":Ua,"../../docs/help/en/10-more/more-send-to-building.md":Wa,"../../docs/help/en/11-faq/faq-black-screen.md":Ga,"../../docs/help/en/11-faq/faq-boolean-fail.md":Ka,"../../docs/help/en/11-faq/faq-clicks.md":qa,"../../docs/help/en/11-faq/faq-file-open.md":Ja,"../../docs/help/en/11-faq/faq-lost-view.md":Ya,"../../docs/help/en/11-faq/faq-not-supported.md":Xa,"../../docs/help/en/11-faq/faq-shortcuts.md":Za,"../../docs/help/en/11-faq/faq-slow.md":Qa,"../../docs/help/en/11-faq/faq-terrain-pits.md":$a,"../../docs/help/en/12-wood/wood-bill.md":eo,"../../docs/help/en/12-wood/wood-cut.md":to,"../../docs/help/en/12-wood/wood-hole.md":no,"../../docs/help/en/12-wood/wood-snap.md":ro,"../../docs/help/en/12-wood/wood-stock.md":io});export{oo as RAW_EN,ao as RAW_KO};
