@@ -126,37 +126,37 @@ order: 60
 - 축척을 입력하고 Enter를 누르지 않으면 칸 아래에 {t:sc.pending} 표시가 남아 있습니다. Enter를 누르거나 다른 칸을 클릭하면 적용됩니다.
 - DWG로는 저장하거나 내보낼 수 없습니다. 다른 CAD 프로그램에서 열려면 DXF로 내보냅니다. DWG 파일 열기는 설치판에서 됩니다: [파일이 안 열릴 때](help:faq-file-open).
 - G-code 파일로는 저장하거나 내보낼 수 없습니다. STL이나 3MF로 내보낸 뒤 슬라이서 프로그램에서 G-code로 바꿔 프린터로 보냅니다.
-`,n=`---
-id: start-fullscreen
-title: 전체 화면 (웹판)
-분류: 시작하기
-난이도: 기초
-workspace: 공통
-keywords: 전체 화면, 전체화면, 풀스크린, 창 모드, 주소창 숨기기, 화면 크게, 가로 화면, 가로 고정, 전체 화면 단추, 전체 화면 안 됨, 전체 화면 풀기, F11, fullscreen, full screen, windowed, exit fullscreen, landscape, address bar
-order: 97
----
-
-## 무엇
-
-웹 브라우저에서 NukCAD를 쓸 때 주소창과 탭 줄을 숨기고 화면 전체로 쓰는 단추입니다. 설치판에는 이 단추가 없습니다.
-
-## 하는 순서
-
-1. 처음 화면이나 메뉴 줄의 {t:web.fullscreen} 단추를 누릅니다.
-2. 화면이 전체 화면이 됩니다.
-3. 되돌리려면 같은 자리의 {t:web.exitFullscreen} 단추를 누릅니다.
-
-## 팁
-
-- 휴대폰과 태블릿에서는 단추 이름이 {t:mobile.fullscreen}과 {t:mobile.exitFullscreen}입니다. 주소창과 시스템 막대를 숨기고 가로 화면으로 고정합니다. 풀면 주소창과 시스템 막대가 다시 보입니다.
-- 브라우저가 전체 화면을 지원하지 않으면 단추가 보이지 않습니다. 아이폰의 사파리가 이런 경우입니다.
-- 단추를 눌러도 바뀌지 않고 {t:web.fullscreenFail}라는 알림이 뜨면 브라우저 설정이 전체 화면을 막은 것입니다. 설정을 확인한 뒤 다시 누릅니다.
-- 전체 화면은 사용자가 단추를 눌러야만 켜집니다. 브라우저가 다른 방법은 막습니다.
-
-## 자주 하는 실수
-
-- 설치판에서 단추를 찾습니다. 설치판에는 전체 화면 단추가 없습니다.
-- Esc로 전체 화면이 풀립니다. 이는 브라우저의 기본 동작입니다. 다시 쓰려면 단추를 누릅니다.
+`,n=`---\r
+id: start-fullscreen\r
+title: 전체 화면 (웹판)\r
+분류: 시작하기\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: 전체 화면, 전체화면, 풀스크린, 창 모드, 주소창 숨기기, 화면 크게, 가로 화면, 가로 고정, 전체 화면 단추, 전체 화면 안 됨, 전체 화면 풀기, F11, fullscreen, full screen, windowed, exit fullscreen, landscape, address bar\r
+order: 97\r
+---\r
+\r
+## 무엇\r
+\r
+웹 브라우저에서 NukCAD를 쓸 때 주소창과 탭 줄을 숨기고 화면 전체로 쓰는 단추입니다. 설치판에는 이 단추가 없습니다.\r
+\r
+## 하는 순서\r
+\r
+1. 처음 화면이나 메뉴 줄의 {t:web.fullscreen} 단추를 누릅니다.\r
+2. 화면이 전체 화면이 됩니다.\r
+3. 되돌리려면 같은 자리의 {t:web.exitFullscreen} 단추를 누릅니다.\r
+\r
+## 팁\r
+\r
+- 휴대폰과 태블릿에서는 단추 이름이 {t:mobile.fullscreen}과 {t:mobile.exitFullscreen}입니다. 주소창과 시스템 막대를 숨기고 가로 화면으로 고정합니다. 풀면 주소창과 시스템 막대가 다시 보입니다.\r
+- 브라우저가 전체 화면을 지원하지 않으면 단추가 보이지 않습니다. 아이폰의 사파리가 이런 경우입니다.\r
+- 단추를 눌러도 바뀌지 않고 {t:web.fullscreenFail}라는 알림이 뜨면 브라우저 설정이 전체 화면을 막은 것입니다. 설정을 확인한 뒤 다시 누릅니다.\r
+- 전체 화면은 사용자가 단추를 눌러야만 켜집니다. 브라우저가 다른 방법은 막습니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- 설치판에서 단추를 찾습니다. 설치판에는 전체 화면 단추가 없습니다.\r
+- Esc로 전체 화면이 풀립니다. 이는 브라우저의 기본 동작입니다. 다시 쓰려면 단추를 누릅니다.\r
 `,r=`---
 id: start-hide
 title: 숨기기·보이기
@@ -380,48 +380,48 @@ order: 50
 - 웹판에서는 DWG를 가져올 수 없습니다. 쓰던 CAD 프로그램에서 DXF로 저장해 가져옵니다.
 - 삼각형이 300만 개를 넘는 메시는 읽지 않습니다. 원래 프로그램에서 줄여 내보냅니다.
 - 파일이 열리지 않으면 [파일이 안 열릴 때](help:faq-file-open)를 봅니다.
-`,c=`---
-id: start-save
-title: 저장
-분류: 시작하기
-난이도: 기초
-workspace: 공통
-keywords: 저장, 저장하기, 세이브, 보관, 파일로, save, 다른 이름으로 저장, 새 이름, 사본, 저장 위치, 파일 저장, nkx, 자동 저장, 복구, 복구본, 날아감, 저장 안 됨, 저장안됨, 저장 단추, Ctrl+S, save as, autosave, recover
-commands: save, saveAs, autosaves
-howto: save
-context: save, saveAs
-order: 40
----
-
-## 무엇
-
-지금 작업을 NukCAD 파일(.nkx)로 저장합니다. 이 파일을 다시 열면 물체와 작업 단계가 그대로 돌아와 계속 고칠 수 있습니다.
-
-## 하는 순서
-
-1. Ctrl+S를 누르거나 왼쪽 위 NukCAD 단추 → {c:save} 순서로 누릅니다.
-2. 처음 저장할 때 위치와 이름을 정합니다.
-3. 새 이름으로 따로 저장하려면 {c:saveAs} (Ctrl+Shift+S)를 씁니다.
-
-## 팁
-
-- 메뉴 줄의 NukCAD 단추 바로 오른쪽에 있는 저장 단추를 눌러도 됩니다.
-- 한 번 저장한 뒤에는 {k:save}를 누를 때마다 같은 파일에 덮어씁니다. 저장되면 파일 이름과 함께 알림이 뜹니다.
-- NukCAD 단추에 보이는 파일 이름 뒤에 • 표시가 있으면 저장하지 않은 변경이 있다는 뜻입니다.
-- 이름을 정하지 않은 새 작업은 \`3D_Object_날짜_시각\` 같은 이름이 미리 들어갑니다.
-- 파일에는 보던 화면도 함께 저장됩니다: 카메라 위치·방향·투영·확대, 3D 건설의 작업 층과 작업 범위, 조명 시각. 파일을 열면 그대로 돌아옵니다. {c:otrack}(F11), {t:grid.ortho}(F8), 격자 스냅은 저장하지 않습니다. 화면만 회전해서는 저장할 변경이 생기지 않습니다.
-- 저장 위치를 선택하는 창이 없는 브라우저에서는 파일이 다운로드 폴더에 저장됩니다.
-- USB나 클라우드 드라이브 폴더에 저장하면 다른 컴퓨터에서도 열 수 있습니다: [열기·가져오기](help:start-open).
-- {t:set.autosave} 설정은 기본으로 5분마다 저장하지 않은 작업의 복구본을 이 컴퓨터에 남깁니다. 프로그램이 갑자기 꺼지면 처음 화면의 {t:start.saves} 칸에서 그 카드를 눌러(풍선 도움말 {t:start.recoverOpen}) 되살립니다. 멘티용으로 설치한 PC는 NukCAD 메뉴의 {t:cmd.autosaves}에서 열고, 복구본은 1시간 동안만 보관됩니다. 간격은 {c:settings} → {t:set.options}에서 바꿉니다. {c:new}, {c:open}, {c:home}에서 작업을 버리기로 하면 그 복구본도 삭제됩니다.
-- 저장하지 않은 자동 저장본을 복구하거나 버리려면 {c:autosaves}을 씁니다(명령줄에서는 \`autosaves\` 또는 \`recover\`).
-- 3D 프린터용 STL은 저장이 아니라 내보내기입니다: [내보내기·3D 프린팅](help:start-export).
-
-## 자주 하는 실수
-
-- 복구본만 믿으면 안 됩니다. 복구본은 이 컴퓨터에만 있고 오래된 것부터 삭제될 수 있습니다. 작업은 {c:save} 명령으로 파일에 저장합니다.
-- STL로만 내보내 두면 나중에 작업 단계를 고칠 수 없습니다. 고칠 작업은 .nkx로 저장합니다.
-- 저장은 지금 보고 있는 작업 종류만 파일로 만듭니다. 3D 물체와 3D 건설은 각각 저장합니다: [3D 물체와 3D 건설](help:start-modes).
-- 저장 창을 닫으면 아무것도 저장되지 않습니다. 파일 이름 뒤의 • 표시가 남아 있으면 다시 저장합니다.
+`,c=`---\r
+id: start-save\r
+title: 저장\r
+분류: 시작하기\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: 저장, 저장하기, 세이브, 보관, 파일로, save, 다른 이름으로 저장, 새 이름, 사본, 저장 위치, 파일 저장, nkx, 자동 저장, 복구, 복구본, 날아감, 저장 안 됨, 저장안됨, 저장 단추, Ctrl+S, save as, autosave, recover\r
+commands: save, saveAs, autosaves\r
+howto: save\r
+context: save, saveAs\r
+order: 40\r
+---\r
+\r
+## 무엇\r
+\r
+지금 작업을 NukCAD 파일(.nkx)로 저장합니다. 이 파일을 다시 열면 물체와 작업 단계가 그대로 돌아와 계속 고칠 수 있습니다.\r
+\r
+## 하는 순서\r
+\r
+1. Ctrl+S를 누르거나 왼쪽 위 NukCAD 단추 → {c:save} 순서로 누릅니다.\r
+2. 처음 저장할 때 위치와 이름을 정합니다.\r
+3. 새 이름으로 따로 저장하려면 {c:saveAs} (Ctrl+Shift+S)를 씁니다.\r
+\r
+## 팁\r
+\r
+- 메뉴 줄의 NukCAD 단추 바로 오른쪽에 있는 저장 단추를 눌러도 됩니다.\r
+- 한 번 저장한 뒤에는 {k:save}를 누를 때마다 같은 파일에 덮어씁니다. 저장되면 파일 이름과 함께 알림이 뜹니다.\r
+- NukCAD 단추에 보이는 파일 이름 뒤에 • 표시가 있으면 저장하지 않은 변경이 있다는 뜻입니다.\r
+- 이름을 정하지 않은 새 작업은 \`3D_Object_날짜_시각\` 같은 이름이 미리 들어갑니다.\r
+- 파일에는 보던 화면도 함께 저장됩니다: 카메라 위치·방향·투영·확대, 3D 건설의 작업 층과 작업 범위, 조명 시각. 파일을 열면 그대로 돌아옵니다. {c:otrack}(F11), {t:grid.ortho}(F8), 격자 스냅은 저장하지 않습니다. 화면만 회전해서는 저장할 변경이 생기지 않습니다.\r
+- 저장 위치를 선택하는 창이 없는 브라우저에서는 파일이 다운로드 폴더에 저장됩니다.\r
+- USB나 클라우드 드라이브 폴더에 저장하면 다른 컴퓨터에서도 열 수 있습니다: [열기·가져오기](help:start-open).\r
+- {t:set.autosave} 설정은 기본으로 5분마다 저장하지 않은 작업의 복구본을 이 컴퓨터에 남깁니다. 프로그램이 갑자기 꺼지면 처음 화면의 {t:start.saves} 칸에서 그 카드를 눌러(풍선 도움말 {t:start.recoverOpen}) 되살립니다. 멘티용으로 설치한 PC는 NukCAD 메뉴의 {t:cmd.autosaves}에서 열고, 복구본은 1시간 동안만 보관됩니다. 간격은 {c:settings} → {t:set.options}에서 바꿉니다. {c:new}, {c:open}, {c:home}에서 작업을 버리기로 하면 그 복구본도 삭제됩니다.\r
+- 저장하지 않은 자동 저장본을 복구하거나 버리려면 {c:autosaves}을 씁니다(명령줄에서는 \`autosaves\` 또는 \`recover\`).\r
+- 3D 프린터용 STL은 저장이 아니라 내보내기입니다: [내보내기·3D 프린팅](help:start-export).\r
+\r
+## 자주 하는 실수\r
+\r
+- 복구본만 믿으면 안 됩니다. 복구본은 이 컴퓨터에만 있고 오래된 것부터 삭제될 수 있습니다. 작업은 {c:save} 명령으로 파일에 저장합니다.\r
+- STL로만 내보내 두면 나중에 작업 단계를 고칠 수 없습니다. 고칠 작업은 .nkx로 저장합니다.\r
+- 저장은 지금 보고 있는 작업 종류만 파일로 만듭니다. 3D 물체와 3D 건설은 각각 저장합니다: [3D 물체와 3D 건설](help:start-modes).\r
+- 저장 창을 닫으면 아무것도 저장되지 않습니다. 파일 이름 뒤의 • 표시가 남아 있으면 다시 저장합니다.\r
 `,l=`---
 id: start-screen
 title: 화면 구성
@@ -591,87 +591,87 @@ order: 140
 - 글자 키를 눌렀더니 도구가 바로 실행되면 단축키 방식이 {t:set.keymap.fusion}이나 {t:set.keymap.blender}입니다. 명령줄에 입력하려면 {t:set.keymap.autocad} 방식을 선택합니다.
 - 3D 물체에서 {t:set.map} 탭이 보이지 않는 것은 정상입니다.
 - 브라우저의 사이트 데이터를 삭제하면 설정이 처음 상태로 돌아갈 수 있습니다.
-`,f=`---
-id: start-split-view
-title: 화면 나누기 (여러 칸 보기)
-분류: 시작하기
-난이도: 기초
-workspace: 공통
-keywords: 화면 나누기, 화면 분할, 칸 나누기, 여러 칸, 2칸, 3칸, 4칸, 좌우, 위아래, 뷰1, 뷰2, 다음 칸, 이전 칸, 칸 선택, 칸 크게, 이 칸만 크게, 칸 크기 조절, 칸 경계, 정면 평면 동시에, 여러 방향 동시에, F6, Alt+Z, Alt+1, split view, panes, viewports, split screen, split 2, split 4, next pane, zoom pane
-commands: split1, split2, split2v, split3, split4, paneNext, panePrev, pane1, pane2, pane3, pane4, paneZoom
-context: split1, split2, split2v, split3, split4, paneNext, panePrev, pane1, pane2, pane3, pane4, paneZoom
-order: 92
----
-
-## 무엇
-
-3D 화면을 1~4칸으로 나눠 칸마다 다른 방향에서 같은 물체를 보는 기능입니다. 예를 들어 한 칸은 위에서, 다른 칸은 정면에서 보면서 작업할 수 있습니다.
-
-## 하는 순서
-
-1. 보기 도구 줄의 {t:pane.split} 단추를 누르고 칸 수를 고릅니다: {t:pane.layout.1}, {t:pane.layout.2}, {t:pane.layout.2v}, {t:pane.layout.3}, {t:pane.layout.4}.
-2. 칸을 클릭하면 그 칸이 선택됩니다. 선택한 칸에서 작업하고 보기 방향을 바꿉니다.
-3. 다른 칸으로 가려면 {k:paneNext} 키나 Shift+{k:paneNext}를 누릅니다. 번호로 고르려면 Alt+1부터 Alt+4를 누릅니다.
-4. 한 칸만 크게 보려면 칸을 더블클릭하거나 Alt+Z를 누릅니다. 같은 방법으로 원래 배치로 돌아갑니다.
-
-## 팁
-
-- 칸마다 이름표 {t:pane.name|뷰1}처럼 번호와 보는 방향이 적혀 있습니다. 칸마다 보는 방향이 따로입니다.
-- 칸 사이의 경계를 끌면 칸 폭과 높이가 바뀝니다. 경계를 더블클릭하면 반반으로 돌아가고, 경계에 초점을 두고 화살표 키를 누르면 조금씩 움직입니다.
-- 명령줄에서는 {c:split2}, {c:split4}처럼 칸 수를 입력하는 이름(\`split1\`, \`split2\`, \`split2v\`, \`split3\`, \`split4\`)과 \`nextpane\`, \`prevpane\`, \`panezoom\`을 씁니다. 각각 {c:paneNext}, {c:panePrev}, {c:paneZoom}입니다.
-- {c:pane1}부터 {c:pane4}은 해당 번호의 칸을 선택합니다. 칸이 여러 개일 때만 작동합니다.
-- 창이 너무 작으면 칸을 나눠도 한 칸으로 보이고 {t:pane.small}라는 문구가 나옵니다.
-- 칸을 많이 나눌수록 화면이 느려질 수 있습니다. 느려지면 안내가 뜨고 {t:pane.toOne} 단추로 한 칸으로 돌아갑니다. 선택하지 않은 칸은 조금 늦게 따라옵니다.
-- 3D 보기가 열려 있지 않거나 확인 창에 답하는 중이거나 시뮬레이션 중에는 화면을 나눌 수 없다는 안내가 뜹니다.
-- 칸을 늘리기 전에 보기 방향은 [화면 보기](help:start-view)를 봅니다.
-
-## 자주 하는 실수
-
-- F6이나 Alt+Z가 반응하지 않습니다. 화면이 여러 칸일 때만 작동합니다. 먼저 {t:pane.split}에서 칸 수를 고릅니다.
-- 한 칸에서 물체를 움직였는데 다른 칸이 늦게 바뀝니다. 선택하지 않은 칸은 조금 늦게 따라오는 것이 정상입니다.
-`,p=`---
-id: start-tabs
-title: 탭 (새 탭·이름·삭제·이동)
-분류: 시작하기
-난이도: 기초
-workspace: 공통
-keywords: 탭, 새 탭, 탭 만들기, 탭 추가, 탭 이름 바꾸기, 탭 이름 변경, 탭 삭제, 탭 지우기, 다음 탭, 이전 탭, 탭 이동, 다른 탭으로 이동, 탭마다 되돌리기, 탭 되돌리기, 탭 목록, 탭 막대, 여러 작업, 작업 나누기, F2, Ctrl+PageDown, Ctrl+PageUp, 보기 탭, tab, new tab, rename tab, delete tab, next tab, previous tab, move to tab, tab bar
-commands: tabNew, tabRename, tabDelete, tabNext, tabPrev
-howto: tabs
-context: tabNew, tabRename, tabDelete, tabNext, tabPrev
-order: 15
----
-
-## 무엇
-
-한 문서 안에서 작업을 여러 장으로 나누는 기능입니다. 화면 위쪽의 탭 막대에서 탭을 만들고, 이름을 바꾸고, 지우고, 오갑니다. 3D 물체에서는 탭마다 물체와 되돌리기 기록이 따로 있습니다. 3D 건설의 탭은 같은 건물을 다른 눈으로 보는 창이고, 탭을 지워도 건물은 그대로입니다.
-
-## 하는 순서
-
-1. 탭 막대 오른쪽의 {t:tab.new} 단추를 누릅니다. 새 탭이 만들어지고 이름 칸이 바로 열립니다.
-2. 이름을 쓰고 Enter를 누릅니다. 이름은 20자까지입니다.
-3. 다른 탭으로 가려면 탭을 클릭하거나 {k:tabNext}({c:tabNext}), {k:tabPrev}({c:tabPrev}) 키를 누릅니다.
-4. 이름을 다시 바꾸려면 탭을 더블클릭하거나 F2를 누릅니다({c:tabRename}).
-5. 탭을 지우려면 탭 막대의 닫기 단추를 누르거나 탭을 오른쪽 클릭해 {t:tab.delete}를 선택합니다({c:tabDelete}).
-
-## 팁
-
-- 탭은 20개까지 만들 수 있습니다. 그 이상이면 {t:tab.full}라는 알림이 뜹니다. 탭이 하나뿐이면 지울 수 없습니다.
-- 3D 물체에서는 물체, 스케치, 그림, 3D 치수, 작업 평면이 각각 한 탭에 속하고, 보이는 것은 지금 탭의 것뿐입니다. 한 탭에서 만든 것이 다른 탭에 보이지 않습니다.
-- 3D 물체에서는 탭마다 되돌리기 기록이 따로입니다. 한 탭에서 Ctrl+Z를 눌러도 다른 탭의 작업은 되돌아가지 않습니다.
-- 3D 건설의 {t:tab.new}은 지금 보기를 그대로 복제한 새 보기 탭을 만듭니다. 탭마다 카메라와 보는 방식이 따로 기억됩니다.
-- 3D 건설에서 탭을 지우면 {t:tab.undelete} 단추가 있는 알림이 나오고, 이를 누르면 같은 자리에 돌아옵니다.
-- 3D 물체에서 물체가 든 탭을 지우면 지울 물체와 스케치 수를 보여 주는 확인 창이 뜹니다. {t:tab.saveApart}를 선택하면 그 탭만 따로 파일로 저장한 뒤 지웁니다. 지운 뒤에는 되돌릴 수 없습니다.
-- 탭이 많아 막대에 다 안 들어가면 이름이 줄어들고, 3개 이상이면 {t:tab.list} 단추로 전체 탭 목록을 엽니다. 폭이 좁은 화면에서는 지금 탭 이름만 보이고 눌러서 고릅니다.
-- 선택한 물체를 다른 탭으로 보내려면 3D 화면이나 물체 창에서 오른쪽 클릭해 {t:tab.moveTo}을 선택합니다(3D 물체에서 탭이 둘 이상이고 무언가 선택했을 때). 서로 이어진 물체가 더 있으면 함께 옮겨지고, 몇 개인지 먼저 묻습니다. 옮긴 뒤 알림의 {t:tab.show}를 누르면 그 탭으로 갑니다.
-- 3D 건설의 맨 끝에는 모형 전용 탭이 하나 생길 수 있습니다: [모형 탭과 모형 내진 구조물](help:build-quake-model).
-- 탭 막대의 단추들은 탭을 오른쪽 클릭하거나 길게 눌러도 열립니다. 메뉴에는 {t:tab.rename}과 {t:tab.delete}가 있습니다.
-
-## 자주 하는 실수
-
-- 3D 물체에서 탭을 지우면 그 안의 물체도 함께 지워집니다. 필요하면 {t:tab.saveApart}로 저장해 둡니다.
-- 3D 건설에서 마지막 건물 보기 탭은 지울 수 없습니다. {t:tab.lastOne}라는 알림이 뜹니다.
-- 다른 탭의 물체가 안 보입니다. 탭마다 자기 물체만 보입니다. 물체를 옮기려면 {t:tab.moveTo}을 씁니다.
+`,f=`---\r
+id: start-split-view\r
+title: 화면 나누기 (여러 칸 보기)\r
+분류: 시작하기\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: 화면 나누기, 화면 분할, 칸 나누기, 여러 칸, 2칸, 3칸, 4칸, 좌우, 위아래, 뷰1, 뷰2, 다음 칸, 이전 칸, 칸 선택, 칸 크게, 이 칸만 크게, 칸 크기 조절, 칸 경계, 정면 평면 동시에, 여러 방향 동시에, F6, Alt+Z, Alt+1, split view, panes, viewports, split screen, split 2, split 4, next pane, zoom pane\r
+commands: split1, split2, split2v, split3, split4, paneNext, panePrev, pane1, pane2, pane3, pane4, paneZoom\r
+context: split1, split2, split2v, split3, split4, paneNext, panePrev, pane1, pane2, pane3, pane4, paneZoom\r
+order: 92\r
+---\r
+\r
+## 무엇\r
+\r
+3D 화면을 1~4칸으로 나눠 칸마다 다른 방향에서 같은 물체를 보는 기능입니다. 예를 들어 한 칸은 위에서, 다른 칸은 정면에서 보면서 작업할 수 있습니다.\r
+\r
+## 하는 순서\r
+\r
+1. 보기 도구 줄의 {t:pane.split} 단추를 누르고 칸 수를 고릅니다: {t:pane.layout.1}, {t:pane.layout.2}, {t:pane.layout.2v}, {t:pane.layout.3}, {t:pane.layout.4}.\r
+2. 칸을 클릭하면 그 칸이 선택됩니다. 선택한 칸에서 작업하고 보기 방향을 바꿉니다.\r
+3. 다른 칸으로 가려면 {k:paneNext} 키나 Shift+{k:paneNext}를 누릅니다. 번호로 고르려면 Alt+1부터 Alt+4를 누릅니다.\r
+4. 한 칸만 크게 보려면 칸을 더블클릭하거나 Alt+Z를 누릅니다. 같은 방법으로 원래 배치로 돌아갑니다.\r
+\r
+## 팁\r
+\r
+- 칸마다 이름표 {t:pane.name|뷰1}처럼 번호와 보는 방향이 적혀 있습니다. 칸마다 보는 방향이 따로입니다.\r
+- 칸 사이의 경계를 끌면 칸 폭과 높이가 바뀝니다. 경계를 더블클릭하면 반반으로 돌아가고, 경계에 초점을 두고 화살표 키를 누르면 조금씩 움직입니다.\r
+- 명령줄에서는 {c:split2}, {c:split4}처럼 칸 수를 입력하는 이름(\`split1\`, \`split2\`, \`split2v\`, \`split3\`, \`split4\`)과 \`nextpane\`, \`prevpane\`, \`panezoom\`을 씁니다. 각각 {c:paneNext}, {c:panePrev}, {c:paneZoom}입니다.\r
+- {c:pane1}부터 {c:pane4}은 해당 번호의 칸을 선택합니다. 칸이 여러 개일 때만 작동합니다.\r
+- 창이 너무 작으면 칸을 나눠도 한 칸으로 보이고 {t:pane.small}라는 문구가 나옵니다.\r
+- 칸을 많이 나눌수록 화면이 느려질 수 있습니다. 느려지면 안내가 뜨고 {t:pane.toOne} 단추로 한 칸으로 돌아갑니다. 선택하지 않은 칸은 조금 늦게 따라옵니다.\r
+- 3D 보기가 열려 있지 않거나 확인 창에 답하는 중이거나 시뮬레이션 중에는 화면을 나눌 수 없다는 안내가 뜹니다.\r
+- 칸을 늘리기 전에 보기 방향은 [화면 보기](help:start-view)를 봅니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- F6이나 Alt+Z가 반응하지 않습니다. 화면이 여러 칸일 때만 작동합니다. 먼저 {t:pane.split}에서 칸 수를 고릅니다.\r
+- 한 칸에서 물체를 움직였는데 다른 칸이 늦게 바뀝니다. 선택하지 않은 칸은 조금 늦게 따라오는 것이 정상입니다.\r
+`,p=`---\r
+id: start-tabs\r
+title: 탭 (새 탭·이름·삭제·이동)\r
+분류: 시작하기\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: 탭, 새 탭, 탭 만들기, 탭 추가, 탭 이름 바꾸기, 탭 이름 변경, 탭 삭제, 탭 지우기, 다음 탭, 이전 탭, 탭 이동, 다른 탭으로 이동, 탭마다 되돌리기, 탭 되돌리기, 탭 목록, 탭 막대, 여러 작업, 작업 나누기, F2, Ctrl+PageDown, Ctrl+PageUp, 보기 탭, tab, new tab, rename tab, delete tab, next tab, previous tab, move to tab, tab bar\r
+commands: tabNew, tabRename, tabDelete, tabNext, tabPrev\r
+howto: tabs\r
+context: tabNew, tabRename, tabDelete, tabNext, tabPrev\r
+order: 15\r
+---\r
+\r
+## 무엇\r
+\r
+한 문서 안에서 작업을 여러 장으로 나누는 기능입니다. 화면 위쪽의 탭 막대에서 탭을 만들고, 이름을 바꾸고, 지우고, 오갑니다. 3D 물체에서는 탭마다 물체와 되돌리기 기록이 따로 있습니다. 3D 건설의 탭은 같은 건물을 다른 눈으로 보는 창이고, 탭을 지워도 건물은 그대로입니다.\r
+\r
+## 하는 순서\r
+\r
+1. 탭 막대 오른쪽의 {t:tab.new} 단추를 누릅니다. 새 탭이 만들어지고 이름 칸이 바로 열립니다.\r
+2. 이름을 쓰고 Enter를 누릅니다. 이름은 20자까지입니다.\r
+3. 다른 탭으로 가려면 탭을 클릭하거나 {k:tabNext}({c:tabNext}), {k:tabPrev}({c:tabPrev}) 키를 누릅니다.\r
+4. 이름을 다시 바꾸려면 탭을 더블클릭하거나 F2를 누릅니다({c:tabRename}).\r
+5. 탭을 지우려면 탭 막대의 닫기 단추를 누르거나 탭을 오른쪽 클릭해 {t:tab.delete}를 선택합니다({c:tabDelete}).\r
+\r
+## 팁\r
+\r
+- 탭은 20개까지 만들 수 있습니다. 그 이상이면 {t:tab.full}라는 알림이 뜹니다. 탭이 하나뿐이면 지울 수 없습니다.\r
+- 3D 물체에서는 물체, 스케치, 그림, 3D 치수, 작업 평면이 각각 한 탭에 속하고, 보이는 것은 지금 탭의 것뿐입니다. 한 탭에서 만든 것이 다른 탭에 보이지 않습니다.\r
+- 3D 물체에서는 탭마다 되돌리기 기록이 따로입니다. 한 탭에서 Ctrl+Z를 눌러도 다른 탭의 작업은 되돌아가지 않습니다.\r
+- 3D 건설의 {t:tab.new}은 지금 보기를 그대로 복제한 새 보기 탭을 만듭니다. 탭마다 카메라와 보는 방식이 따로 기억됩니다.\r
+- 3D 건설에서 탭을 지우면 {t:tab.undelete} 단추가 있는 알림이 나오고, 이를 누르면 같은 자리에 돌아옵니다.\r
+- 3D 물체에서 물체가 든 탭을 지우면 지울 물체와 스케치 수를 보여 주는 확인 창이 뜹니다. {t:tab.saveApart}를 선택하면 그 탭만 따로 파일로 저장한 뒤 지웁니다. 지운 뒤에는 되돌릴 수 없습니다.\r
+- 탭이 많아 막대에 다 안 들어가면 이름이 줄어들고, 3개 이상이면 {t:tab.list} 단추로 전체 탭 목록을 엽니다. 폭이 좁은 화면에서는 지금 탭 이름만 보이고 눌러서 고릅니다.\r
+- 선택한 물체를 다른 탭으로 보내려면 3D 화면이나 물체 창에서 오른쪽 클릭해 {t:tab.moveTo}을 선택합니다(3D 물체에서 탭이 둘 이상이고 무언가 선택했을 때). 서로 이어진 물체가 더 있으면 함께 옮겨지고, 몇 개인지 먼저 묻습니다. 옮긴 뒤 알림의 {t:tab.show}를 누르면 그 탭으로 갑니다.\r
+- 3D 건설의 맨 끝에는 모형 전용 탭이 하나 생길 수 있습니다: [모형 탭과 모형 내진 구조물](help:build-quake-model).\r
+- 탭 막대의 단추들은 탭을 오른쪽 클릭하거나 길게 눌러도 열립니다. 메뉴에는 {t:tab.rename}과 {t:tab.delete}가 있습니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- 3D 물체에서 탭을 지우면 그 안의 물체도 함께 지워집니다. 필요하면 {t:tab.saveApart}로 저장해 둡니다.\r
+- 3D 건설에서 마지막 건물 보기 탭은 지울 수 없습니다. {t:tab.lastOne}라는 알림이 뜹니다.\r
+- 다른 탭의 물체가 안 보입니다. 탭마다 자기 물체만 보입니다. 물체를 옮기려면 {t:tab.moveTo}을 씁니다.\r
 `,m=`---
 id: start-touch
 title: 손가락으로 다루기
@@ -796,58 +796,58 @@ order: 80
 - \`km\`, \`ft\` 같은 단위는 읽지 않습니다. mm, cm, m, in만 씁니다.
 - 단위를 mm에서 m로 바꾸는 설정은 없습니다. 작업 종류가 단위를 정합니다.
 - 가져온 STL이 10배나 25.4배쯤 크거나 작으면 파일 단위가 다른 것입니다. 놓을 때 {t:imp.unit}를 바꿉니다.
-`,_=`---
-id: start-view
-title: 화면 보기
-분류: 시작하기
-난이도: 기초
-workspace: 공통
-keywords: 화면 보기, 화면 회전, 화면 돌리기, 돌려 보기, 화면 이동, 옮겨 보기, 확대, 축소, 줌, 휠, 마우스, 오른쪽 드래그, 가운데 버튼, 방향 큐브, 보기 상자, 큐브, 큐브 이동, 큐브 옮기기, 큐브 위치, 큐브 크기, 큐브 구석, 90도 회전, 기본 보기 정하기, 홈, 기본 보기, 전체 보기, 선택 보기, 면 보기, 정면, 평면, 위에서, 옆에서, 등각, 방향, 평행, 원근, 투영, 표시 방식, 반투명, 엑스레이, 와이어, 회전 중심, 커서 중심 회전, 평면 보기, 단면 보기, 천장 보기, Alt+P, Alt+S, Alt+C, view, orbit, rotate view, pan, zoom, fit, orbit cube, home view, perspective, orthographic
-commands: fit, fitSel, faceView, viewIso, viewTop, viewFront, viewRight, projection, visual, orbit, pan, zoomMode
-context: fit, fitSel, faceView, viewIso, viewTop, viewBottom, viewFront, viewBack, viewRight, viewLeft, projection, visual, orbit, pan, zoomMode
-order: 90
----
-
-## 무엇
-
-3D 화면을 회전하고, 이동하고, 확대해 원하는 방향에서 물체를 봅니다. 마우스, 오른쪽 위의 방향 큐브, 그 아래의 보기 도구 줄을 씁니다. 보는 방향이 바뀌어도 물체는 움직이지 않습니다.
-
-## 하는 순서
-
-1. 마우스 오른쪽 단추를 누른 채 끌면 화면이 돕니다. 끌기 시작한 곳의 커서 아래 점을 중심으로 돌고, 그 점에 작은 표시가 나타납니다.
-2. 가운데 단추(휠)를 누른 채 끌면 잡은 점이 커서를 따라오도록 화면이 이동됩니다. Shift나 Ctrl을 누른 채 오른쪽 단추로 끌어도 됩니다.
-3. 휠을 굴리면 커서가 있는 곳을 중심으로 확대·축소됩니다.
-4. 모든 물체를 화면에 맞추려면 {k:fit} 키({c:fit})를 누르거나 가운데 단추를 두 번 누릅니다.
-5. 방향 큐브의 면·모서리·꼭짓점을 누르면 그 방향으로 돌아갑니다. 큐브 옆의 집 단추는 {t:nav.home}으로 돌아갑니다.
-6. 선택한 것만 크게 보려면 보기 도구 줄의 {c:fitSel} 단추를, 선택한 면을 정면에서 보려면 {c:faceView} 단추를 누릅니다.
-
-## 팁
-
-- 보기 도구 줄에는 {t:view.ortho} | {t:view.persp} 전환, {c:pan}, {c:orbit}, {c:zoomMode}, {t:nav.zoomTitle}(%), {c:fit}, {c:fitSel}, {c:faceView}, {c:visual}, {t:vis.menu}, {c:grid}, {c:dimInfo}, {c:screenshot} 단추가 있습니다. 3D 건설에서는 {c:contours}과 {c:cutAway} 단추가 더 있고, 고급 메뉴에서는 {c:terrainView} 단추도 보입니다.
-- 켜고 끄는 단추({c:pan}, {c:orbit}, {c:zoomMode}, {c:dimInfo}, 3D 건설의 {c:cutAway}, {c:contours} 등)는 켜져 있는 동안 파란 바탕입니다. 방식이 셋 이상인 {c:visual}, {c:grid} 단추는 지금 방식의 이름이 단추 아래에 작게 적혀 있습니다. {c:contours} 단추는 창만 열고 닫으며, 선은 창 안의 {t:ct.show}로 켜고 끕니다.
-- 회전 중심: 커서 아래에 아무것도 없으면 선택한 것의 가운데, 그다음 보이는 모델의 가운데를 중심으로 돕니다. 선택한 것의 가운데를 늘 중심으로 쓰려면 {c:settings} → {t:set.options} → {t:ux.set.pivot}에서 {t:ux.set.pivot.selection}을 선택합니다.
-- {c:faceView}는 면을 선택하지 않았으면 볼 면을 클릭하게 합니다. 평면과 곡면 모두 됩니다.
-- {c:pan}·{c:orbit}·{c:zoomMode} 단추를 켜 두면 왼쪽 단추로 끌어서 그 동작을 합니다. Esc를 누르면 꺼집니다.
-- {t:nav.zoomTitle} 숫자(%)를 누르면 막대와 숫자 칸으로 정확히 맞춥니다. 100%는 바닥판이 화면 높이에 꼭 맞는 크기입니다.
-- 표준 방향은 명령줄에 입력합니다: \`top\`({c:viewTop}), \`bottom\`({c:viewBottom}), \`front\`({c:viewFront}), \`back\`({c:viewBack}), \`right\`({c:viewRight}), \`left\`({c:viewLeft}), \`iso\`({c:viewIso}). 방향을 바꾸면서 모두 화면에 맞춥니다.
-- {t:set.keymap.blender}·{t:set.keymap.fusion} 단축키 방식에서는 숫자패드로 방향을 바꿉니다: 7 위, 1 정면, 3 오른쪽, Ctrl과 함께 누르면 반대쪽, 0 등각, 5 투영 전환, . 선택 보기.
-- {t:view.ortho} 보기는 크기가 왜곡되지 않고, {t:view.persp} 보기는 눈으로 보는 모습과 같습니다. 처음 켤 때의 방식은 {c:settings} → {t:set.options} → {t:set.projection}에서 정합니다.
-- {c:visual}: {t:vis.shadedEdges}, {t:vis.shaded}, {t:vis.wire}, {t:vis.xrayEdges}, {t:vis.xray} 가운데에서 선택합니다. 반투명으로 하면 속에 가려진 부분이 보입니다.
-- 방향 큐브를 끌면 화면이 돕니다. 큐브 옆의 이동 손잡이를 끌어 원하는 곳에 놓을 수 있고, 구석 가까이 놓으면 그 구석에 붙습니다. 구석에서 떨어진 곳에 놓으면 그 자리가 유지됩니다. 3D 건설에서는 큐브 둘레에 동·서·남·북이 나옵니다 (북쪽이 +Y).
-- 방향 큐브를 오른쪽 클릭하거나 휴대폰·태블릿에서 길게 누르면 {t:nav.cubeMenu}가 열립니다. 메뉴에서 {t:nav.homeView}, {c:fit}, {c:fitSel}, {t:nav.perspView}, {t:nav.orthoView}를 고르고, 방향 큐브의 위치(네 구석)와 크기({t:nav.size.small}·{t:nav.size.medium}·{t:nav.size.large})를 바꿉니다. {t:nav.cubeAnywhere}을 고르면 큐브가 마우스를 따라오고, 클릭한 곳에 놓입니다. Esc나 오른쪽 클릭으로 취소합니다.
-- {t:nav.setHome}를 고르면 지금 보는 방향이 기본 보기가 됩니다. 큐브 옆의 집 단추와 메뉴의 {t:nav.homeView}가 그 방향으로 돌아갑니다. {t:nav.resetHome}로 처음 기본 보기(정면·우측면·평면이 보이는 등각)로 되돌립니다. 등각 보기 명령({c:viewIso})은 기본 보기를 바꾸지 않고 늘 처음 등각을 씁니다.
-- 한 면을 정면으로 보고 있으면 큐브 둘레에 위, 아래, 왼쪽, 오른쪽으로 이웃한 면으로 가는 세모 단추가 나타납니다. 큐브 오른쪽 위의 화살표를 누르면 화면이 시계 방향 또는 반시계 방향으로 90°씩 돕니다. 큐브에 마우스를 올리면 가리키는 면, 모서리, 꼭짓점이 표시됩니다.
-- 큐브 크기, 휠 한 칸의 확대 정도, 회전 속도는 {c:settings} → {t:set.options}의 {t:set.cubeSize}, {t:set.wheelZoom}, {t:set.orbitSpeed}에서 바꿉니다.
-- 휴대폰·태블릿에서는 한 손가락으로 끌면 회전, 두 손가락으로 끌면 이동, 두 손가락을 벌리거나 오므리면 확대·축소입니다. 길게 눌렀다 떼면 오른쪽 클릭과 같습니다: [손가락으로 다루기](help:start-touch).
-- 3D 건설에서는 건물을 잘라 보는 보기가 더 있습니다: {c:planView}({k:planView})는 한 층을 잘라 위에서, {c:archSection}({k:archSection})는 건물을 세로로 잘라 옆에서, {c:ceilingView}({k:ceilingView})는 한 층의 천장을 아래에서 봅니다. 같은 키를 다시 누르거나 Esc를 누르면 끝납니다: [천장 보기·위 잘라 보기](help:arch-ceiling).
-- 3D 건설에서 작업 범위를 다른 건물이나 층으로 바꾸면 그곳이 화면에 들어오도록 이동됩니다. 끄려면 {c:settings} → {t:set.options}의 {t:ux.set.scopeFit} 칸을 끕니다.
-
-## 자주 하는 실수
-
-- 물체가 안 보이면 {k:fit} 키를 누릅니다. 숨긴 물체는 전체 보기에도 나오지 않습니다: [숨기기·보이기](help:start-hide), [물체가 안 보일 때](help:faq-lost-view).
-- {c:pan}이나 {c:orbit} 단추가 켜진 채로 클릭하면 물체가 선택되지 않습니다. Esc를 눌러 끕니다.
-- 오른쪽 단추를 끌지 않고 떼면 화면이 돌지 않고 메뉴가 열립니다. 선·벽처럼 계속 쓰는 도구를 쓰는 중에는 Enter와 같습니다.
-- {t:view.persp} 보기에서는 길이를 눈으로 비교하기 어렵습니다. 크기를 맞출 때는 {t:view.ortho} 보기를 씁니다.
+`,_=`---\r
+id: start-view\r
+title: 화면 보기\r
+분류: 시작하기\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: 화면 보기, 화면 회전, 화면 돌리기, 돌려 보기, 화면 이동, 옮겨 보기, 확대, 축소, 줌, 휠, 마우스, 오른쪽 드래그, 가운데 버튼, 방향 큐브, 보기 상자, 큐브, 큐브 이동, 큐브 옮기기, 큐브 위치, 큐브 크기, 큐브 구석, 90도 회전, 기본 보기 정하기, 홈, 기본 보기, 전체 보기, 선택 보기, 면 보기, 정면, 평면, 위에서, 옆에서, 등각, 방향, 평행, 원근, 투영, 표시 방식, 반투명, 엑스레이, 와이어, 회전 중심, 커서 중심 회전, 평면 보기, 단면 보기, 천장 보기, Alt+P, Alt+S, Alt+C, view, orbit, rotate view, pan, zoom, fit, orbit cube, home view, perspective, orthographic\r
+commands: fit, fitSel, faceView, viewIso, viewTop, viewFront, viewRight, projection, visual, orbit, pan, zoomMode\r
+context: fit, fitSel, faceView, viewIso, viewTop, viewBottom, viewFront, viewBack, viewRight, viewLeft, projection, visual, orbit, pan, zoomMode\r
+order: 90\r
+---\r
+\r
+## 무엇\r
+\r
+3D 화면을 회전하고, 이동하고, 확대해 원하는 방향에서 물체를 봅니다. 마우스, 오른쪽 위의 방향 큐브, 그 아래의 보기 도구 줄을 씁니다. 보는 방향이 바뀌어도 물체는 움직이지 않습니다.\r
+\r
+## 하는 순서\r
+\r
+1. 마우스 오른쪽 단추를 누른 채 끌면 화면이 돕니다. 끌기 시작한 곳의 커서 아래 점을 중심으로 돌고, 그 점에 작은 표시가 나타납니다.\r
+2. 가운데 단추(휠)를 누른 채 끌면 잡은 점이 커서를 따라오도록 화면이 이동됩니다. Shift나 Ctrl을 누른 채 오른쪽 단추로 끌어도 됩니다.\r
+3. 휠을 굴리면 커서가 있는 곳을 중심으로 확대·축소됩니다.\r
+4. 모든 물체를 화면에 맞추려면 {k:fit} 키({c:fit})를 누르거나 가운데 단추를 두 번 누릅니다.\r
+5. 방향 큐브의 면·모서리·꼭짓점을 누르면 그 방향으로 돌아갑니다. 큐브 옆의 집 단추는 {t:nav.home}으로 돌아갑니다.\r
+6. 선택한 것만 크게 보려면 보기 도구 줄의 {c:fitSel} 단추를, 선택한 면을 정면에서 보려면 {c:faceView} 단추를 누릅니다.\r
+\r
+## 팁\r
+\r
+- 보기 도구 줄에는 {t:view.ortho} | {t:view.persp} 전환, {c:pan}, {c:orbit}, {c:zoomMode}, {t:nav.zoomTitle}(%), {c:fit}, {c:fitSel}, {c:faceView}, {c:visual}, {t:vis.menu}, {c:grid}, {c:dimInfo}, {c:screenshot} 단추가 있습니다. 3D 건설에서는 {c:contours}과 {c:cutAway} 단추가 더 있고, 고급 메뉴에서는 {c:terrainView} 단추도 보입니다.\r
+- 켜고 끄는 단추({c:pan}, {c:orbit}, {c:zoomMode}, {c:dimInfo}, 3D 건설의 {c:cutAway}, {c:contours} 등)는 켜져 있는 동안 파란 바탕입니다. 방식이 셋 이상인 {c:visual}, {c:grid} 단추는 지금 방식의 이름이 단추 아래에 작게 적혀 있습니다. {c:contours} 단추는 창만 열고 닫으며, 선은 창 안의 {t:ct.show}로 켜고 끕니다.\r
+- 회전 중심: 커서 아래에 아무것도 없으면 선택한 것의 가운데, 그다음 보이는 모델의 가운데를 중심으로 돕니다. 선택한 것의 가운데를 늘 중심으로 쓰려면 {c:settings} → {t:set.options} → {t:ux.set.pivot}에서 {t:ux.set.pivot.selection}을 선택합니다.\r
+- {c:faceView}는 면을 선택하지 않았으면 볼 면을 클릭하게 합니다. 평면과 곡면 모두 됩니다.\r
+- {c:pan}·{c:orbit}·{c:zoomMode} 단추를 켜 두면 왼쪽 단추로 끌어서 그 동작을 합니다. Esc를 누르면 꺼집니다.\r
+- {t:nav.zoomTitle} 숫자(%)를 누르면 막대와 숫자 칸으로 정확히 맞춥니다. 100%는 바닥판이 화면 높이에 꼭 맞는 크기입니다.\r
+- 표준 방향은 명령줄에 입력합니다: \`top\`({c:viewTop}), \`bottom\`({c:viewBottom}), \`front\`({c:viewFront}), \`back\`({c:viewBack}), \`right\`({c:viewRight}), \`left\`({c:viewLeft}), \`iso\`({c:viewIso}). 방향을 바꾸면서 모두 화면에 맞춥니다.\r
+- {t:set.keymap.blender}·{t:set.keymap.fusion} 단축키 방식에서는 숫자패드로 방향을 바꿉니다: 7 위, 1 정면, 3 오른쪽, Ctrl과 함께 누르면 반대쪽, 0 등각, 5 투영 전환, . 선택 보기.\r
+- {t:view.ortho} 보기는 크기가 왜곡되지 않고, {t:view.persp} 보기는 눈으로 보는 모습과 같습니다. 처음 켤 때의 방식은 {c:settings} → {t:set.options} → {t:set.projection}에서 정합니다.\r
+- {c:visual}: {t:vis.shadedEdges}, {t:vis.shaded}, {t:vis.wire}, {t:vis.xrayEdges}, {t:vis.xray} 가운데에서 선택합니다. 반투명으로 하면 속에 가려진 부분이 보입니다.\r
+- 방향 큐브를 끌면 화면이 돕니다. 큐브 옆의 이동 손잡이를 끌어 원하는 곳에 놓을 수 있고, 구석 가까이 놓으면 그 구석에 붙습니다. 구석에서 떨어진 곳에 놓으면 그 자리가 유지됩니다. 3D 건설에서는 큐브 둘레에 동·서·남·북이 나옵니다 (북쪽이 +Y).\r
+- 방향 큐브를 오른쪽 클릭하거나 휴대폰·태블릿에서 길게 누르면 {t:nav.cubeMenu}가 열립니다. 메뉴에서 {t:nav.homeView}, {c:fit}, {c:fitSel}, {t:nav.perspView}, {t:nav.orthoView}를 고르고, 방향 큐브의 위치(네 구석)와 크기({t:nav.size.small}·{t:nav.size.medium}·{t:nav.size.large})를 바꿉니다. {t:nav.cubeAnywhere}을 고르면 큐브가 마우스를 따라오고, 클릭한 곳에 놓입니다. Esc나 오른쪽 클릭으로 취소합니다.\r
+- {t:nav.setHome}를 고르면 지금 보는 방향이 기본 보기가 됩니다. 큐브 옆의 집 단추와 메뉴의 {t:nav.homeView}가 그 방향으로 돌아갑니다. {t:nav.resetHome}로 처음 기본 보기(정면·우측면·평면이 보이는 등각)로 되돌립니다. 등각 보기 명령({c:viewIso})은 기본 보기를 바꾸지 않고 늘 처음 등각을 씁니다.\r
+- 한 면을 정면으로 보고 있으면 큐브 둘레에 위, 아래, 왼쪽, 오른쪽으로 이웃한 면으로 가는 세모 단추가 나타납니다. 큐브 오른쪽 위의 화살표를 누르면 화면이 시계 방향 또는 반시계 방향으로 90°씩 돕니다. 큐브에 마우스를 올리면 가리키는 면, 모서리, 꼭짓점이 표시됩니다.\r
+- 큐브 크기, 휠 한 칸의 확대 정도, 회전 속도는 {c:settings} → {t:set.options}의 {t:set.cubeSize}, {t:set.wheelZoom}, {t:set.orbitSpeed}에서 바꿉니다.\r
+- 휴대폰·태블릿에서는 한 손가락으로 끌면 회전, 두 손가락으로 끌면 이동, 두 손가락을 벌리거나 오므리면 확대·축소입니다. 길게 눌렀다 떼면 오른쪽 클릭과 같습니다: [손가락으로 다루기](help:start-touch).\r
+- 3D 건설에서는 건물을 잘라 보는 보기가 더 있습니다: {c:planView}({k:planView})는 한 층을 잘라 위에서, {c:archSection}({k:archSection})는 건물을 세로로 잘라 옆에서, {c:ceilingView}({k:ceilingView})는 한 층의 천장을 아래에서 봅니다. 같은 키를 다시 누르거나 Esc를 누르면 끝납니다: [천장 보기·위 잘라 보기](help:arch-ceiling).\r
+- 3D 건설에서 작업 범위를 다른 건물이나 층으로 바꾸면 그곳이 화면에 들어오도록 이동됩니다. 끄려면 {c:settings} → {t:set.options}의 {t:ux.set.scopeFit} 칸을 끕니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- 물체가 안 보이면 {k:fit} 키를 누릅니다. 숨긴 물체는 전체 보기에도 나오지 않습니다: [숨기기·보이기](help:start-hide), [물체가 안 보일 때](help:faq-lost-view).\r
+- {c:pan}이나 {c:orbit} 단추가 켜진 채로 클릭하면 물체가 선택되지 않습니다. Esc를 눌러 끕니다.\r
+- 오른쪽 단추를 끌지 않고 떼면 화면이 돌지 않고 메뉴가 열립니다. 선·벽처럼 계속 쓰는 도구를 쓰는 중에는 Enter와 같습니다.\r
+- {t:view.persp} 보기에서는 길이를 눈으로 비교하기 어렵습니다. 크기를 맞출 때는 {t:view.ortho} 보기를 씁니다.\r
 `,v=`---
 id: start-windows
 title: 창 다루기
@@ -1029,89 +1029,89 @@ order: 10
 - 3D 물체에서는 0.1 ~ 2000 mm, 3D 건설에서는 0.01 ~ 500 m를 벗어난 값은 받지 않고 허용 범위를 알려 줍니다.
 - 3D 건설에서는 숫자가 m 단위입니다. \`box 30 20 10\`은 30 m 크기의 큰 상자가 됩니다.
 - 클릭 한 번에 상자 하나가 놓이고 도구가 끝납니다. 새로 놓인 상자는 선택된 상태이므로 이어서 클릭해도 상자가 더 생기지 않습니다.
-`,S=`---
-id: obj-car-parts
-title: 모형자동차 부품·기어박스 조립 과정
-분류: 3D 물체 도구
-난이도: 중급
-workspace: 3D 물체
-keywords: 모형자동차, 모형 자동차, 모형차, 자동차 부품, 자동차 만들기, 폼보드, 카프라, 원형 나무 조각, 수수깡, 빨대, 육각축, 기어박스, 기어 박스, 변속기, 조립 과정, 조립 순서, 저속형, 고속형, FA-130, RF-300, 모터, 배터리 홀더, 수량, 금액, 재료비, 재료 값 편집, 지급, 단가, 수행평가, 부품 목록, 부품 키트, 키트, model car, car parts, gearbox, gear box, assembly steps, motor, battery holder, bill, cost, kit
-commands: carParts, gearboxAssembly
-howto: carParts
-context: carParts, gearboxAssembly
-order: 255
----
-
-## 무엇
-
-모형자동차를 만드는 재료(폼보드, 카프라, 볼트·너트, 빨대, 수수깡, 육각축, 기어박스, 배터리 홀더)를 실제 크기로 놓아 보고, 쓴 재료의 수량과 금액을 한 표로 확인하는 도구입니다. 기어박스는 부품이 한 단계씩 들어오는 조립 과정을 3D로 볼 수 있습니다.
-
-## 하는 순서
-
-1. {t:group.parts} 메뉴에서 {m:carParts}을 누릅니다. 물체 창 옆에 부품 목록이, 속성 창 옆에 {t:car.panel.bill} 표가 탭으로 열립니다.
-2. 목록에서 놓을 부품 줄을 누릅니다. 줄은 {t:car.panel.group.board}, {t:car.panel.group.fix}, {t:car.panel.group.rod}, {t:car.panel.group.drive} 묶음으로 나뉘어 있습니다.
-3. 3D 화면에서 놓을 곳을 클릭합니다. 면 위에 놓을 수 있고, 축이나 볼트 위에 대면 끼워집니다. R은 90° 회전, T는 눕히기·세우기, 끝내려면 Esc입니다.
-4. 같은 부품을 이어서 놓거나 다른 부품 줄을 누릅니다. 놓을 때마다 {t:car.panel.bill} 표의 수량과 금액이 바뀝니다.
-5. 기어박스의 조립 과정을 보려면 기어박스 줄 옆의 {t:car.assemblySteps} 단추를 누릅니다.
-
-## 팁
-
-- 빨대, 수수깡, 육각축 같은 막대 재료는 L 키로 {t:car.span} 방식으로 바꿀 수 있습니다. 두 점을 차례로 클릭하면 그 사이를 곧게 잇고, 이때는 길이 제한이 없습니다. 다시 L을 누르면 한 개씩 놓기로 돌아옵니다.
-- 부품마다 바꿀 수 있는 크기가 다릅니다. 폼보드와 카프라 같은 판은 처음 크기보다 크게 할 수 없고 줄이거나 자를 수만 있습니다. 막대는 굵기를 바꿀 수 없고 길이만 바꿀 수 있습니다. 볼트·너트·와셔처럼 크기가 정해진 부품은 옮기거나 돌리기만 됩니다.
-- 부품끼리는 겹치게 놓을 수 없고, 합치기·교차로 하나로 만들 수도 없습니다. 맞닿게 놓습니다. 볼트와 육각축은 다른 부품과 겹쳐도 됩니다.
-- 규칙을 어긴 부품이 있으면 부품 목록 아래에 이유와 고치는 방법이 한 줄씩 나옵니다. 줄을 누르면 그 부품이 선택됩니다. 부품을 조금 옮기거나 다시 바꾸면 다시 검사합니다.
-- {t:car.panel.bill} 표는 재료마다 {t:car.panel.used}(쓴 양), {t:car.panel.need}(필요한 개수나 장수), {t:car.panel.cost}을 보여 주고, 맨 아래에 {t:car.panel.total}가 나옵니다. 가격이 없는 재료는 {t:car.panel.noPrice}, 정해진 수만큼 주어지는 재료는 {t:car.panel.given}으로 나옵니다.
-- 부품 목록 맨 아래의 {t:car.edit.title}을 펼치면 재료마다 {t:car.edit.price}, {t:car.edit.free}, 크기를 바꿀 수 있습니다. {t:car.edit.reset}로 한 재료를, {t:car.edit.resetAll}로 모든 재료를 처음 값으로 되돌립니다. 바꾼 값은 앱 설정에 남습니다.
-- 기어박스는 {t:gear.low}과 {t:gear.high}, FA-130 모터와 RF-300 모터를 조합한 네 가지입니다. 기어박스를 놓을 때 처음 한 번 모양 자료를 받아 오며, 받는 동안 안내 문구가 나옵니다.
-- 조립 과정 창에서 조립 방법(저속형·고속형, 모터 종류)을 고르고 {t:gear.next}과 {t:gear.prev} 단추로 단계를 넘깁니다. {t:gear.again}를 누르면 처음부터 다시 보입니다. 지금 위치는 {t:gear.stepOf|n단계 중 m단계}처럼 표시됩니다.
-- 조립 과정 창은 3D 화면과 같은 마우스 조작을 씁니다. 오른쪽 단추로 끌면 회전, 가운데 단추로 끌면 이동, 휠로 확대·축소, 가운데 단추를 두 번 누르면 전체 보기입니다. 케이스는 반투명이라 안쪽 기어가 보입니다.
-- 놓은 기어박스를 선택한 채 {c:gearboxAssembly}을 실행하면 그 기어박스의 조립 방법으로 창이 열립니다. 또는 3D 화면 아래 막대의 {t:car.assemblySteps} 단추를 누릅니다.
-- 이 도구는 3D 물체에서만 쓸 수 있습니다. 메뉴는 [일반·고급 메뉴](help:start-level) 모두에 있습니다.
-
-## 자주 하는 실수
-
-- 부품이 놓이지 않고 앞에서 놓은 부품이 겹치는지 확인 중이라는 알림이 뜹니다. 잠시 뒤 다시 클릭합니다.
-- 기어박스를 놓으려는데 모양 자료를 받지 못했다고 나옵니다. 인터넷 연결을 확인한 뒤 다시 놓습니다. 조립 과정 창도 같은 이유로 {t:gear.retry} 단추가 나올 수 있습니다.
-- 부품 크기를 바꾸려는데 거부됩니다. 부품마다 바꿀 수 있는 크기가 정해져 있으므로, 안내 문구가 알려 주는 대로 길이만 바꾸거나 줄여서 씁니다.
-- 부품을 빼기 도구의 재료로 써서 지우려 하면 막힙니다. 빼기라면 {t:opt.keepTools}를 켭니다.
-`,C=`---
-id: obj-chamfer
-title: 모따기
-분류: 3D 물체 도구
-난이도: 기초
-workspace: 공통
-keywords: 모따기, 비스듬, 비스듬히, 깎기, 각지게, 챔퍼, 경사 모서리, chamfer, bevel, 모서리 깎기, 비스듬한 모서리, 사선 모서리, 모서리 자르기, 모따끼, 챔퍼링, 베벨
-commands: chamfer, fillet, chamfer2d
-howto: chamfer
-context: chamfer
-order: 190
----
-
-## 무엇
-
-솔리드의 모서리를 같은 거리만큼 비스듬히 잘라 내는 도구입니다. 날카로운 모서리를 다듬거나, 조립할 부품이 잘 들어가도록 입구를 넓힐 때 씁니다.
-
-## 하는 순서
-
-1. {m:chamfer} 단추를 누릅니다.
-2. 깎을 모서리를 클릭합니다 (여러 개 가능).
-3. 크기 화살표를 끌어 놓거나 크기를 입력하고 Enter를 누릅니다.
-
-## 팁
-
-- 창의 {t:opt.distance} 칸이 모서리에서 잘려 나가는 거리입니다. 처음 값은 1 mm(3D 건설에서는 0.1 m)입니다.
-- 선택한 모서리를 한 번 더 클릭하면 빠지고, Ctrl+Z를 누르면 마지막에 선택한 모서리가 빠집니다.
-- 물체 하나를 선택한 채 {c:chamfer}를 열면 창에 그 물체의 모서리를 한꺼번에 모두 선택하는 단추가 나옵니다.
-- 물체를 선택한 뒤 한 번 더 클릭해 모서리를 먼저 선택해 두고(Shift: 여러 개) {c:chamfer}를 누르면 그 모서리로 바로 시작합니다.
-- 화살표를 끌어 놓으면 값만 바뀝니다. 적용 (Enter)하면 도구가 끝나고 창이 닫힙니다. 물체에서 떨어진 빈 곳을 클릭해도 적용하고 끝납니다.
-- 곧은 모서리는 결과를 검사해, 맞지 않으면 모서리마다 깎아 내거나 채우는 다른 방식으로 만듭니다. 그래도 물체가 둘 이상으로 쪼개지면 적용되지 않습니다.
-- 둥글게 깎으려면 [모깎기](help:obj-fillet)를, 스케치 안의 두 선 모서리는 {c:chamfer2d}를 씁니다.
-
-## 자주 하는 실수
-
-- 거리가 너무 크면 {t:err.chamfer-failed}라는 오류가 나고 적용되지 않습니다. 화살표는 물체의 가장 얇은 두께의 절반에서 멈춥니다.
-- 다른 물체의 모서리를 클릭하면 앞에서 선택한 모서리가 풀리고 그 물체로 새로 시작합니다. 한 번에 한 물체만 선택합니다.
-- 잘못 깎았으면 Ctrl+Z로 되돌리거나, {c:toggleLeft} 창의 단계 목록에서 모따기 단계를 삭제합니다.
+`,S=`---\r
+id: obj-car-parts\r
+title: 모형자동차 부품·기어박스 조립 과정\r
+분류: 3D 물체 도구\r
+난이도: 중급\r
+workspace: 3D 물체\r
+keywords: 모형자동차, 모형 자동차, 모형차, 자동차 부품, 자동차 만들기, 폼보드, 카프라, 원형 나무 조각, 수수깡, 빨대, 육각축, 기어박스, 기어 박스, 변속기, 조립 과정, 조립 순서, 저속형, 고속형, FA-130, RF-300, 모터, 배터리 홀더, 수량, 금액, 재료비, 재료 값 편집, 지급, 단가, 수행평가, 부품 목록, 부품 키트, 키트, model car, car parts, gearbox, gear box, assembly steps, motor, battery holder, bill, cost, kit\r
+commands: carParts, gearboxAssembly\r
+howto: carParts\r
+context: carParts, gearboxAssembly\r
+order: 255\r
+---\r
+\r
+## 무엇\r
+\r
+모형자동차를 만드는 재료(폼보드, 카프라, 볼트·너트, 빨대, 수수깡, 육각축, 기어박스, 배터리 홀더)를 실제 크기로 놓아 보고, 쓴 재료의 수량과 금액을 한 표로 확인하는 도구입니다. 기어박스는 부품이 한 단계씩 들어오는 조립 과정을 3D로 볼 수 있습니다.\r
+\r
+## 하는 순서\r
+\r
+1. {t:group.parts} 메뉴에서 {m:carParts}을 누릅니다. 물체 창 옆에 부품 목록이, 속성 창 옆에 {t:car.panel.bill} 표가 탭으로 열립니다.\r
+2. 목록에서 놓을 부품 줄을 누릅니다. 줄은 {t:car.panel.group.board}, {t:car.panel.group.fix}, {t:car.panel.group.rod}, {t:car.panel.group.drive} 묶음으로 나뉘어 있습니다.\r
+3. 3D 화면에서 놓을 곳을 클릭합니다. 면 위에 놓을 수 있고, 축이나 볼트 위에 대면 끼워집니다. R은 90° 회전, T는 눕히기·세우기, 끝내려면 Esc입니다.\r
+4. 같은 부품을 이어서 놓거나 다른 부품 줄을 누릅니다. 놓을 때마다 {t:car.panel.bill} 표의 수량과 금액이 바뀝니다.\r
+5. 기어박스의 조립 과정을 보려면 기어박스 줄 옆의 {t:car.assemblySteps} 단추를 누릅니다.\r
+\r
+## 팁\r
+\r
+- 빨대, 수수깡, 육각축 같은 막대 재료는 L 키로 {t:car.span} 방식으로 바꿀 수 있습니다. 두 점을 차례로 클릭하면 그 사이를 곧게 잇고, 이때는 길이 제한이 없습니다. 다시 L을 누르면 한 개씩 놓기로 돌아옵니다.\r
+- 부품마다 바꿀 수 있는 크기가 다릅니다. 폼보드와 카프라 같은 판은 처음 크기보다 크게 할 수 없고 줄이거나 자를 수만 있습니다. 막대는 굵기를 바꿀 수 없고 길이만 바꿀 수 있습니다. 볼트·너트·와셔처럼 크기가 정해진 부품은 옮기거나 돌리기만 됩니다.\r
+- 부품끼리는 겹치게 놓을 수 없고, 합치기·교차로 하나로 만들 수도 없습니다. 맞닿게 놓습니다. 볼트와 육각축은 다른 부품과 겹쳐도 됩니다.\r
+- 규칙을 어긴 부품이 있으면 부품 목록 아래에 이유와 고치는 방법이 한 줄씩 나옵니다. 줄을 누르면 그 부품이 선택됩니다. 부품을 조금 옮기거나 다시 바꾸면 다시 검사합니다.\r
+- {t:car.panel.bill} 표는 재료마다 {t:car.panel.used}(쓴 양), {t:car.panel.need}(필요한 개수나 장수), {t:car.panel.cost}을 보여 주고, 맨 아래에 {t:car.panel.total}가 나옵니다. 가격이 없는 재료는 {t:car.panel.noPrice}, 정해진 수만큼 주어지는 재료는 {t:car.panel.given}으로 나옵니다.\r
+- 부품 목록 맨 아래의 {t:car.edit.title}을 펼치면 재료마다 {t:car.edit.price}, {t:car.edit.free}, 크기를 바꿀 수 있습니다. {t:car.edit.reset}로 한 재료를, {t:car.edit.resetAll}로 모든 재료를 처음 값으로 되돌립니다. 바꾼 값은 앱 설정에 남습니다.\r
+- 기어박스는 {t:gear.low}과 {t:gear.high}, FA-130 모터와 RF-300 모터를 조합한 네 가지입니다. 기어박스를 놓을 때 처음 한 번 모양 자료를 받아 오며, 받는 동안 안내 문구가 나옵니다.\r
+- 조립 과정 창에서 조립 방법(저속형·고속형, 모터 종류)을 고르고 {t:gear.next}과 {t:gear.prev} 단추로 단계를 넘깁니다. {t:gear.again}를 누르면 처음부터 다시 보입니다. 지금 위치는 {t:gear.stepOf|n단계 중 m단계}처럼 표시됩니다.\r
+- 조립 과정 창은 3D 화면과 같은 마우스 조작을 씁니다. 오른쪽 단추로 끌면 회전, 가운데 단추로 끌면 이동, 휠로 확대·축소, 가운데 단추를 두 번 누르면 전체 보기입니다. 케이스는 반투명이라 안쪽 기어가 보입니다.\r
+- 놓은 기어박스를 선택한 채 {c:gearboxAssembly}을 실행하면 그 기어박스의 조립 방법으로 창이 열립니다. 또는 3D 화면 아래 막대의 {t:car.assemblySteps} 단추를 누릅니다.\r
+- 이 도구는 3D 물체에서만 쓸 수 있습니다. 메뉴는 [일반·고급 메뉴](help:start-level) 모두에 있습니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- 부품이 놓이지 않고 앞에서 놓은 부품이 겹치는지 확인 중이라는 알림이 뜹니다. 잠시 뒤 다시 클릭합니다.\r
+- 기어박스를 놓으려는데 모양 자료를 받지 못했다고 나옵니다. 인터넷 연결을 확인한 뒤 다시 놓습니다. 조립 과정 창도 같은 이유로 {t:gear.retry} 단추가 나올 수 있습니다.\r
+- 부품 크기를 바꾸려는데 거부됩니다. 부품마다 바꿀 수 있는 크기가 정해져 있으므로, 안내 문구가 알려 주는 대로 길이만 바꾸거나 줄여서 씁니다.\r
+- 부품을 빼기 도구의 재료로 써서 지우려 하면 막힙니다. 빼기라면 {t:opt.keepTools}를 켭니다.\r
+`,C=`---\r
+id: obj-chamfer\r
+title: 모따기\r
+분류: 3D 물체 도구\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: 모따기, 비스듬, 비스듬히, 깎기, 각지게, 챔퍼, 경사 모서리, chamfer, bevel, 모서리 깎기, 비스듬한 모서리, 사선 모서리, 모서리 자르기, 모따끼, 챔퍼링, 베벨\r
+commands: chamfer, fillet, chamfer2d\r
+howto: chamfer\r
+context: chamfer\r
+order: 190\r
+---\r
+\r
+## 무엇\r
+\r
+솔리드의 모서리를 같은 거리만큼 비스듬히 잘라 내는 도구입니다. 날카로운 모서리를 다듬거나, 조립할 부품이 잘 들어가도록 입구를 넓힐 때 씁니다.\r
+\r
+## 하는 순서\r
+\r
+1. {m:chamfer} 단추를 누릅니다.\r
+2. 깎을 모서리를 클릭합니다 (여러 개 가능).\r
+3. 크기 화살표를 끌어 놓거나 크기를 입력하고 Enter를 누릅니다.\r
+\r
+## 팁\r
+\r
+- 창의 {t:opt.distance} 칸이 모서리에서 잘려 나가는 거리입니다. 처음 값은 1 mm(3D 건설에서는 0.1 m)입니다.\r
+- 선택한 모서리를 한 번 더 클릭하면 빠지고, Ctrl+Z를 누르면 마지막에 선택한 모서리가 빠집니다.\r
+- 물체 하나를 선택한 채 {c:chamfer}를 열면 창에 그 물체의 모서리를 한꺼번에 모두 선택하는 단추가 나옵니다.\r
+- 물체를 선택한 뒤 한 번 더 클릭해 모서리를 먼저 선택해 두고(Shift: 여러 개) {c:chamfer}를 누르면 그 모서리로 바로 시작합니다.\r
+- 화살표를 끌어 놓으면 값만 바뀝니다. 적용 (Enter)하면 도구가 끝나고 창이 닫힙니다. 물체에서 떨어진 빈 곳을 클릭해도 적용하고 끝납니다.\r
+- 곧은 모서리는 결과를 검사해, 맞지 않으면 모서리마다 깎아 내거나 채우는 다른 방식으로 만듭니다. 그래도 물체가 둘 이상으로 쪼개지면 적용되지 않습니다.\r
+- 둥글게 깎으려면 [모깎기](help:obj-fillet)를, 스케치 안의 두 선 모서리는 {c:chamfer2d}를 씁니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- 거리가 너무 크면 {t:err.chamfer-failed}라는 오류가 나고 적용되지 않습니다. 화살표는 물체의 가장 얇은 두께의 절반에서 멈춥니다.\r
+- 다른 물체의 모서리를 클릭하면 앞에서 선택한 모서리가 풀리고 그 물체로 새로 시작합니다. 한 번에 한 물체만 선택합니다.\r
+- 잘못 깎았으면 Ctrl+Z로 되돌리거나, {c:toggleLeft} 창의 단계 목록에서 모따기 단계를 삭제합니다.\r
 `,w=`---
 id: obj-curve-edit
 title: 곡선 편집
@@ -1157,52 +1157,52 @@ order: 16
 - 점이 너무 적어지는 삭제는 되지 않고 그 점은 남습니다.
 - 곡선 도로가 폭의 절반보다 급하게 꺾이면 그 모양은 받지 않습니다. 핸들을 줄여 완만하게 고칩니다.
 - 기울여 돌려 놓은 벽·도로 같은 물체는 곡선 편집으로 열리지 않습니다.
-`,T=`---
-id: obj-dimension
-title: 2D 치수
-분류: 3D 물체 도구
-난이도: 중급
-workspace: 공통
-keywords: 치수, 2D 치수, 스케치 치수, 치수 넣기, 치수로 크기 바꾸기, 길이 치수, 지름 치수, 반지름 치수, 각도 치수, 호 길이 치수, 원점 좌표 치수, 세로좌표 치수, 꺾은 반지름 치수, 설명선, 지시선, 메모, 참고 치수, 치수 정보, 가로 세로 높이, 크기 보기, 치수선, 치슈, dimension, dim, arc length, ordinate, jogged radius, leader, reference dimension, dimension info
-commands: dimension, dimArc, dimOrdinate, dimJogged, leader, dimInfo, annotate
-context: dimension, dimArc, dimOrdinate, dimJogged, leader, dimInfo
-order: 260
----
-
-## 무엇
-
-스케치의 선·원·호에 길이·지름·반지름·각도 치수를 넣는 도구입니다. 치수에 원하는 값을 입력하면 스케치의 크기가 그 값에 맞게 바뀝니다. {c:dimInfo}는 선택한 물체 전체의 가로·세로·높이를 화면에 보여 줍니다.
-
-## 하는 순서
-
-1. {m:dimension} 단추를 누릅니다.
-2. 치수를 넣을 스케치의 선·원·호를 클릭합니다. 스케치를 편집하고 있지 않으면 그 스케치의 편집이 시작됩니다.
-3. 치수선이 놓일 곳을 클릭합니다.
-4. 바로 원하는 값을 입력하고 Enter를 누르면 스케치의 크기가 그 값에 맞게 바뀝니다. 값을 입력하지 않고 Enter를 누르면 크기는 그대로입니다.
-5. 다음 치수를 이어서 넣거나 Esc를 눌러 도구를 끝냅니다.
-
-## 팁
-
-- 클릭한 것에 따라 치수가 정해집니다. 선 하나는 길이, 원은 지름, 호는 반지름, 선 두 개는 두 선 사이의 각도입니다. 끝점·중점·중심을 두 개 차례로 클릭하면 두 점 사이 거리가 됩니다.
-- 길이는 창에서 {t:opt.aligned}, {t:opt.horizontal}, {t:opt.vertical} 가운데 잴 방향을 선택합니다.
-- 이미 넣은 치수의 값을 바꾸려면 치수 글자를 더블클릭하고 새 값을 입력합니다.
-- 크기를 알려 주기만 하고 스케치를 바꾸지 않을 치수는, 치수를 놓은 바로 뒤 창의 {t:ks.ref} 칸을 켭니다. 길이 치수 앞에는 {t:ks.symSq}이나 {t:ks.symT} 기호를 붙일 수 있습니다.
-- 창 위쪽 탭으로 다른 치수를 넣습니다.
-  - {t:tab.dimArc} ({c:dimArc}): 호를 클릭해 호의 길이를 적습니다.
-  - {t:tab.dimOrdinate} ({c:dimOrdinate}): 선의 끝점이나 중심 가까이를 클릭한 뒤, 커서를 옆으로 이동하면 Y 값, 위아래로 이동하면 X 값을 적습니다.
-  - {t:tab.dimJogged} ({c:dimJogged}): 큰 원이나 호의 반지름을 꺾인 선으로 적습니다.
-  - {t:tab.leader} ({c:leader}): 화살표 끝을 클릭한 뒤 글자가 놓일 곳을 클릭합니다. 글자는 창의 {t:opt.text} 칸에 씁니다.
-- {m:dimInfo}를 켜면 선택한 물체의 가로·세로·높이가 화면에 보입니다. 화면에 뜨는 {c:dimInfo} 표시의 {t:tg.off} 단추로 끕니다.
-- {c:dimArc}, {c:dimOrdinate}, {c:dimJogged}, {c:leader}, {c:dimInfo}는 {t:level.advanced} 메뉴에 있습니다. [일반·고급 메뉴](help:start-level)를 봅니다.
-- 2D 치수와 3D 치수는 다릅니다. 2D 치수는 스케치 안에서 값을 바꾸면 스케치의 크기가 바뀌고, 3D 치수는 3D 물체에 크기를 표시만 하고 크기를 바꾸지 않습니다. 메뉴의 {c:dimension}, {c:dimArc}, {c:dimOrdinate}, {c:dimJogged}, {c:leader}은 모두 2D이고 3D는 {c:annotate}입니다.
-- 3D 물체에 직접 치수를 붙이려면 [3D 치수](help:obj-annotate)를, 길이를 재기만 하려면 [측정](help:obj-measure)을 씁니다.
-
-## 자주 하는 실수
-
-- 3D 물체의 모서리는 이 도구로 잴 수 없습니다. {t:msg.clickSketchLine}라는 알림이 뜨면 스케치의 선을 클릭하거나 [3D 치수](help:obj-annotate)를 씁니다.
-- 참고 치수는 크기를 보여 주기만 하므로 값을 바꿀 수 없습니다.
-- 탭에 맞지 않는 선을 클릭하면 {t:msg.dimWrongKind}라는 알림이 뜹니다. 예를 들어 {c:dimArc}에는 호를 클릭합니다.
-- 각도 치수는 0°보다 크고 180°보다 작은 값만 쓸 수 있습니다.
+`,T=`---\r
+id: obj-dimension\r
+title: 2D 치수\r
+분류: 3D 물체 도구\r
+난이도: 중급\r
+workspace: 공통\r
+keywords: 치수, 2D 치수, 스케치 치수, 치수 넣기, 치수로 크기 바꾸기, 길이 치수, 지름 치수, 반지름 치수, 각도 치수, 호 길이 치수, 원점 좌표 치수, 세로좌표 치수, 꺾은 반지름 치수, 설명선, 지시선, 메모, 참고 치수, 치수 정보, 가로 세로 높이, 크기 보기, 치수선, 치슈, dimension, dim, arc length, ordinate, jogged radius, leader, reference dimension, dimension info\r
+commands: dimension, dimArc, dimOrdinate, dimJogged, leader, dimInfo, annotate\r
+context: dimension, dimArc, dimOrdinate, dimJogged, leader, dimInfo\r
+order: 260\r
+---\r
+\r
+## 무엇\r
+\r
+스케치의 선·원·호에 길이·지름·반지름·각도 치수를 넣는 도구입니다. 치수에 원하는 값을 입력하면 스케치의 크기가 그 값에 맞게 바뀝니다. {c:dimInfo}는 선택한 물체 전체의 가로·세로·높이를 화면에 보여 줍니다.\r
+\r
+## 하는 순서\r
+\r
+1. {m:dimension} 단추를 누릅니다.\r
+2. 치수를 넣을 스케치의 선·원·호를 클릭합니다. 스케치를 편집하고 있지 않으면 그 스케치의 편집이 시작됩니다.\r
+3. 치수선이 놓일 곳을 클릭합니다.\r
+4. 바로 원하는 값을 입력하고 Enter를 누르면 스케치의 크기가 그 값에 맞게 바뀝니다. 값을 입력하지 않고 Enter를 누르면 크기는 그대로입니다.\r
+5. 다음 치수를 이어서 넣거나 Esc를 눌러 도구를 끝냅니다.\r
+\r
+## 팁\r
+\r
+- 클릭한 것에 따라 치수가 정해집니다. 선 하나는 길이, 원은 지름, 호는 반지름, 선 두 개는 두 선 사이의 각도입니다. 끝점·중점·중심을 두 개 차례로 클릭하면 두 점 사이 거리가 됩니다.\r
+- 길이는 창에서 {t:opt.aligned}, {t:opt.horizontal}, {t:opt.vertical} 가운데 잴 방향을 선택합니다.\r
+- 이미 넣은 치수의 값을 바꾸려면 치수 글자를 더블클릭하고 새 값을 입력합니다.\r
+- 크기를 알려 주기만 하고 스케치를 바꾸지 않을 치수는, 치수를 놓은 바로 뒤 창의 {t:ks.ref} 칸을 켭니다. 길이 치수 앞에는 {t:ks.symSq}이나 {t:ks.symT} 기호를 붙일 수 있습니다.\r
+- 창 위쪽 탭으로 다른 치수를 넣습니다.\r
+  - {t:tab.dimArc} ({c:dimArc}): 호를 클릭해 호의 길이를 적습니다.\r
+  - {t:tab.dimOrdinate} ({c:dimOrdinate}): 선의 끝점이나 중심 가까이를 클릭한 뒤, 커서를 옆으로 이동하면 Y 값, 위아래로 이동하면 X 값을 적습니다.\r
+  - {t:tab.dimJogged} ({c:dimJogged}): 큰 원이나 호의 반지름을 꺾인 선으로 적습니다.\r
+  - {t:tab.leader} ({c:leader}): 화살표 끝을 클릭한 뒤 글자가 놓일 곳을 클릭합니다. 글자는 창의 {t:opt.text} 칸에 씁니다.\r
+- {m:dimInfo}를 켜면 선택한 물체의 가로·세로·높이가 화면에 보입니다. 화면에 뜨는 {c:dimInfo} 표시의 {t:tg.off} 단추로 끕니다.\r
+- {c:dimArc}, {c:dimOrdinate}, {c:dimJogged}, {c:leader}, {c:dimInfo}는 {t:level.advanced} 메뉴에 있습니다. [일반·고급 메뉴](help:start-level)를 봅니다.\r
+- 2D 치수와 3D 치수는 다릅니다. 2D 치수는 스케치 안에서 값을 바꾸면 스케치의 크기가 바뀌고, 3D 치수는 3D 물체에 크기를 표시만 하고 크기를 바꾸지 않습니다. 메뉴의 {c:dimension}, {c:dimArc}, {c:dimOrdinate}, {c:dimJogged}, {c:leader}은 모두 2D이고 3D는 {c:annotate}입니다.\r
+- 3D 물체에 직접 치수를 붙이려면 [3D 치수](help:obj-annotate)를, 길이를 재기만 하려면 [측정](help:obj-measure)을 씁니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- 3D 물체의 모서리는 이 도구로 잴 수 없습니다. {t:msg.clickSketchLine}라는 알림이 뜨면 스케치의 선을 클릭하거나 [3D 치수](help:obj-annotate)를 씁니다.\r
+- 참고 치수는 크기를 보여 주기만 하므로 값을 바꿀 수 없습니다.\r
+- 탭에 맞지 않는 선을 클릭하면 {t:msg.dimWrongKind}라는 알림이 뜹니다. 예를 들어 {c:dimArc}에는 호를 클릭합니다.\r
+- 각도 치수는 0°보다 크고 180°보다 작은 값만 쓸 수 있습니다.\r
 `,E=`---
 id: obj-drawing-sheet
 title: 도면 용지·표제란·내보내기
@@ -1436,93 +1436,93 @@ order: 350
 - 물체를 선택하지 않고 Ctrl+D를 누르면 안내만 나옵니다. 물체를 먼저 클릭합니다.
 - 연동 복제 하나에 구멍을 뚫었더니 다른 사본에도 모두 뚫렸습니다. 그 사본만 고치려면 먼저 {c:unlink}를 누릅니다.
 - Ctrl+C만 누르면 아무것도 생기지 않습니다. Ctrl+V까지 눌러야 사본이 놓입니다.
-`,A=`---
-id: obj-extrude
-title: 돌출
-분류: 3D 물체 도구
-난이도: 기초
-workspace: 공통
-keywords: 돌출, 돌출하기, 두께, 두께 주기, 높이, 올리기, 밀어 올리기, 세우기, 입체로, 입체 만들기, 양방향, 방향 반전, 파내기, 음각, 양각, 새기기, 글자 돌출, 홈, extrude, extrusion, pad, thickness, height, symmetric, flip, cut, engrave, emboss, 돌츨, 익스트루드, ext, 위로 올리기, 높이 주기, 입체로 올리기
-commands: extrude, presspull, closeOpen
-context: extrude
-order: 17
----
-
-## 무엇
-
-스케치의 닫힌 영역에 두께를 주어 입체를 만듭니다. 바닥에 그린 모양을 세워 새 물체를 만들고, 물체 면에 그린 모양을 밀어 넣어 홈을 파거나, 글자를 새기거나 튀어나오게 할 때 씁니다.
-
-## 하는 순서
-
-1. 닫힌 모양이 있는 스케치를 그립니다 ([스케치에서 입체로](help:obj-sketch)).
-2. {m:extrude} 단추를 누릅니다.
-3. 돌출할 닫힌 영역을 클릭합니다. 같은 스케치의 영역은 더 클릭해 여러 개를 선택할 수 있습니다.
-4. 화살표를 끌어 높이를 정하거나, 창의 {t:opt.distance} 칸에 높이를 입력합니다.
-5. 화살표를 놓거나 Enter를 누르면 만들어집니다.
-
-## 팁
-
-- 스케치를 선택한 상태나 편집 중에 {c:extrude} 단추를 누르면 영역이 바로 선택됩니다. 영역이 여러 개면 안쪽 구멍을 뺀 영역이 모두 선택되고, 영역을 클릭하면 빼거나 다시 넣습니다.
-- 화살표는 화살표 위가 아니어도 화면의 빈 곳 어디서나 끌 수 있습니다. [격자 스냅](help:snap-grid)이 켜져 있으면 그 단계로 움직입니다.
-- 창의 {t:opt.distance} 칸이나 명령줄에 숫자를 입력하고 Enter를 누르면 그 높이로 바로 만들어집니다. 영역을 선택하기 전에 입력하면 높이만 바뀝니다. 처음 높이는 3D 물체에서 10 mm입니다.
-- {t:opt.symmetric} 옵션을 켜면 스케치 평면 양쪽으로 거리의 절반씩 돌출됩니다.
-- {t:opt.flip}은 방향을 반대로 바꿉니다. 거리를 음수로 입력해도 같습니다.
-- {t:role.target}의 처음 선택은 {t:op.passAll}입니다. 돌출한 모양이 지나가는 모든 물체에 한꺼번에 적용되고, 특정 물체만 하려면 목록에서 그 물체를 고릅니다.
-- 결과는 {t:op.new}, {t:op.union}, {t:op.subtract}, {t:op.intersect} 가운데 선택하고, 합치거나 뺄 물체는 {t:role.target}에서 선택합니다.
-- 물체 면에 그린 스케치는 그 물체가 바로 {t:role.target}가 됩니다. 바깥으로 끌면 {t:op.union}, 안으로 밀면 {t:op.subtract}가 되어 홈이 파입니다.
-- 영역을 선택한 뒤 다른 물체의 면을 클릭하면 그 물체가 {t:role.target}가 됩니다.
-- {c:text}로 만든 글자를 클릭하면 모든 글자가 한꺼번에 선택됩니다 ([문자](help:obj-text)).
-- 새 물체로 만든 돌출은 선택한 뒤 속성 창의 {t:opt.distance} 칸에서 높이를 다시 바꿀 수 있습니다.
-- 영역 없이 물체의 면을 클릭하면 [밀고 당기기](help:obj-presspull)로 바뀌어 그 면을 바로 밀고 당깁니다.
-- 만들기 전에 Ctrl+Z를 누르면 마지막 끌기나 마지막으로 선택한 영역이 되돌아갑니다.
-
-## 자주 하는 실수
-
-- 선만 있고 닫힌 영역이 없으면 돌출되지 않습니다. 선 끝을 이어 닫거나 {c:closeOpen} 단추를 씁니다.
-- 거리는 0이 될 수 없습니다. 3D 물체에서는 -2000 ~ 2000 mm입니다.
-- {t:op.union}, {t:op.subtract}, {t:op.intersect}에서 {t:role.target}를 따로 고르지 않으면 {t:op.passAll}가 대상입니다. 돌출한 모양이 지나가는 물체가 하나도 없으면 {t:op.passNone}라는 문구가 나오고 아무 일도 하지 않습니다. 대상을 직접 고릅니다.
-- 미리 보기에 오류가 있으면 만들어지지 않고 {t:msg.fixErrorFirst}라는 안내가 나옵니다. 거리나 방향을 바꿔 봅니다.
-- 한 번에 돌출하는 영역은 한 스케치의 영역뿐입니다. 다른 스케치의 영역을 클릭하면 앞서 선택한 영역이 풀리고 그 스케치의 영역으로 바뀝니다.
-`,j=`---
-id: obj-fillet
-title: 모깎기
-분류: 3D 물체 도구
-난이도: 기초
-workspace: 공통
-keywords: 둥글, 둥글게, 모서리, 모깎기, 라운드, 필렛, 부드럽게, round, rounded, fillet, edge, smooth, 모서리 둥글게, 둥근 모서리, 라운딩, 모깍기, 모깎이, 휠렛, rounding
-commands: fillet, chamfer, fillet2d
-howto: fillet
-context: fillet
-order: 180
----
-
-## 무엇
-
-솔리드의 모서리를 정한 반지름으로 둥글게 깎는 도구입니다. 손에 닿는 모서리를 부드럽게 하거나 3D 프린팅한 물건이 덜 깨지게 할 때 씁니다.
-
-## 하는 순서
-
-1. {m:fillet} 단추를 누릅니다.
-2. 둥글게 할 모서리를 클릭합니다 (여러 개 가능).
-3. 크기 화살표를 끌어 놓거나 반지름을 입력하고 Enter를 누릅니다.
-
-## 팁
-
-- 선택한 모서리를 한 번 더 클릭하면 빠집니다. Ctrl+Z를 누르면 마지막에 선택한 모서리가 빠집니다.
-- 물체 하나를 선택한 채 {c:fillet}를 열면 창에 그 물체의 모서리를 한꺼번에 모두 선택하는 단추가 나옵니다. 한 번 더 누르면 모두 풀립니다.
-- 물체를 선택한 뒤 한 번 더 클릭해 모서리를 먼저 선택해 두고(Shift: 여러 개) {c:fillet}를 누르면 그 모서리로 바로 시작합니다.
-- 처음 반지름은 1 mm(3D 건설에서는 0.1 m)입니다. 숫자 칸에는 \`2.5\`처럼 값이나 [계산식](help:input-calc)을 넣습니다.
-- 화살표를 끌어 놓으면 값만 바뀌고 도구는 열려 있습니다. 놓은 뒤 잠시 보이는 값 칸에 숫자를 넣어도 됩니다.
-- 적용 (Enter)하면 도구가 끝나고 창이 닫힙니다. 물체에서 떨어진 빈 곳을 클릭해도 적용하고 끝납니다. 다음 모서리는 도구를 다시 열어 선택합니다.
-- 만든 모깎기는 {c:toggleLeft} 창의 단계 목록에서 끄거나 삭제할 수 있습니다. 둥근 면을 선택해 [부분 삭제](help:obj-partial-delete)를 해도 모서리가 다시 각이 집니다.
-- 곧은 모서리는 결과를 검사해, 맞지 않으면 모서리마다 깎아 내거나 채우는 다른 방식으로 만듭니다. 그래도 물체가 둘 이상으로 쪼개지면 적용되지 않습니다.
-- 스케치 안의 두 선을 둥글게 이으려면 {c:fillet2d}를 씁니다.
-
-## 자주 하는 실수
-
-- 반지름이 너무 크면 {t:err.fillet-failed}라는 오류가 나고 적용되지 않습니다. 화살표는 물체의 가장 얇은 두께의 절반에서 멈추므로 그보다 작게 둡니다.
-- 한 번에 한 물체의 모서리만 선택할 수 있습니다. 다른 물체의 모서리를 클릭하면 앞에서 선택한 모서리가 풀리고 그 물체로 새로 시작합니다.
-- 면 한가운데를 클릭하면 아무것도 선택되지 않습니다. 모서리 선 위를 클릭합니다.
+`,A=`---\r
+id: obj-extrude\r
+title: 돌출\r
+분류: 3D 물체 도구\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: 돌출, 돌출하기, 두께, 두께 주기, 높이, 올리기, 밀어 올리기, 세우기, 입체로, 입체 만들기, 양방향, 방향 반전, 파내기, 음각, 양각, 새기기, 글자 돌출, 홈, extrude, extrusion, pad, thickness, height, symmetric, flip, cut, engrave, emboss, 돌츨, 익스트루드, ext, 위로 올리기, 높이 주기, 입체로 올리기\r
+commands: extrude, presspull, closeOpen\r
+context: extrude\r
+order: 17\r
+---\r
+\r
+## 무엇\r
+\r
+스케치의 닫힌 영역에 두께를 주어 입체를 만듭니다. 바닥에 그린 모양을 세워 새 물체를 만들고, 물체 면에 그린 모양을 밀어 넣어 홈을 파거나, 글자를 새기거나 튀어나오게 할 때 씁니다.\r
+\r
+## 하는 순서\r
+\r
+1. 닫힌 모양이 있는 스케치를 그립니다 ([스케치에서 입체로](help:obj-sketch)).\r
+2. {m:extrude} 단추를 누릅니다.\r
+3. 돌출할 닫힌 영역을 클릭합니다. 같은 스케치의 영역은 더 클릭해 여러 개를 선택할 수 있습니다.\r
+4. 화살표를 끌어 높이를 정하거나, 창의 {t:opt.distance} 칸에 높이를 입력합니다.\r
+5. 화살표를 놓거나 Enter를 누르면 만들어집니다.\r
+\r
+## 팁\r
+\r
+- 스케치를 선택한 상태나 편집 중에 {c:extrude} 단추를 누르면 영역이 바로 선택됩니다. 영역이 여러 개면 안쪽 구멍을 뺀 영역이 모두 선택되고, 영역을 클릭하면 빼거나 다시 넣습니다.\r
+- 화살표는 화살표 위가 아니어도 화면의 빈 곳 어디서나 끌 수 있습니다. [격자 스냅](help:snap-grid)이 켜져 있으면 그 단계로 움직입니다.\r
+- 창의 {t:opt.distance} 칸이나 명령줄에 숫자를 입력하고 Enter를 누르면 그 높이로 바로 만들어집니다. 영역을 선택하기 전에 입력하면 높이만 바뀝니다. 처음 높이는 3D 물체에서 10 mm입니다.\r
+- {t:opt.symmetric} 옵션을 켜면 스케치 평면 양쪽으로 거리의 절반씩 돌출됩니다.\r
+- {t:opt.flip}은 방향을 반대로 바꿉니다. 거리를 음수로 입력해도 같습니다.\r
+- {t:role.target}의 처음 선택은 {t:op.passAll}입니다. 돌출한 모양이 지나가는 모든 물체에 한꺼번에 적용되고, 특정 물체만 하려면 목록에서 그 물체를 고릅니다.\r
+- 결과는 {t:op.new}, {t:op.union}, {t:op.subtract}, {t:op.intersect} 가운데 선택하고, 합치거나 뺄 물체는 {t:role.target}에서 선택합니다.\r
+- 물체 면에 그린 스케치는 그 물체가 바로 {t:role.target}가 됩니다. 바깥으로 끌면 {t:op.union}, 안으로 밀면 {t:op.subtract}가 되어 홈이 파입니다.\r
+- 영역을 선택한 뒤 다른 물체의 면을 클릭하면 그 물체가 {t:role.target}가 됩니다.\r
+- {c:text}로 만든 글자를 클릭하면 모든 글자가 한꺼번에 선택됩니다 ([문자](help:obj-text)).\r
+- 새 물체로 만든 돌출은 선택한 뒤 속성 창의 {t:opt.distance} 칸에서 높이를 다시 바꿀 수 있습니다.\r
+- 영역 없이 물체의 면을 클릭하면 [밀고 당기기](help:obj-presspull)로 바뀌어 그 면을 바로 밀고 당깁니다.\r
+- 만들기 전에 Ctrl+Z를 누르면 마지막 끌기나 마지막으로 선택한 영역이 되돌아갑니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- 선만 있고 닫힌 영역이 없으면 돌출되지 않습니다. 선 끝을 이어 닫거나 {c:closeOpen} 단추를 씁니다.\r
+- 거리는 0이 될 수 없습니다. 3D 물체에서는 -2000 ~ 2000 mm입니다.\r
+- {t:op.union}, {t:op.subtract}, {t:op.intersect}에서 {t:role.target}를 따로 고르지 않으면 {t:op.passAll}가 대상입니다. 돌출한 모양이 지나가는 물체가 하나도 없으면 {t:op.passNone}라는 문구가 나오고 아무 일도 하지 않습니다. 대상을 직접 고릅니다.\r
+- 미리 보기에 오류가 있으면 만들어지지 않고 {t:msg.fixErrorFirst}라는 안내가 나옵니다. 거리나 방향을 바꿔 봅니다.\r
+- 한 번에 돌출하는 영역은 한 스케치의 영역뿐입니다. 다른 스케치의 영역을 클릭하면 앞서 선택한 영역이 풀리고 그 스케치의 영역으로 바뀝니다.\r
+`,j=`---\r
+id: obj-fillet\r
+title: 모깎기\r
+분류: 3D 물체 도구\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: 둥글, 둥글게, 모서리, 모깎기, 라운드, 필렛, 부드럽게, round, rounded, fillet, edge, smooth, 모서리 둥글게, 둥근 모서리, 라운딩, 모깍기, 모깎이, 휠렛, rounding\r
+commands: fillet, chamfer, fillet2d\r
+howto: fillet\r
+context: fillet\r
+order: 180\r
+---\r
+\r
+## 무엇\r
+\r
+솔리드의 모서리를 정한 반지름으로 둥글게 깎는 도구입니다. 손에 닿는 모서리를 부드럽게 하거나 3D 프린팅한 물건이 덜 깨지게 할 때 씁니다.\r
+\r
+## 하는 순서\r
+\r
+1. {m:fillet} 단추를 누릅니다.\r
+2. 둥글게 할 모서리를 클릭합니다 (여러 개 가능).\r
+3. 크기 화살표를 끌어 놓거나 반지름을 입력하고 Enter를 누릅니다.\r
+\r
+## 팁\r
+\r
+- 선택한 모서리를 한 번 더 클릭하면 빠집니다. Ctrl+Z를 누르면 마지막에 선택한 모서리가 빠집니다.\r
+- 물체 하나를 선택한 채 {c:fillet}를 열면 창에 그 물체의 모서리를 한꺼번에 모두 선택하는 단추가 나옵니다. 한 번 더 누르면 모두 풀립니다.\r
+- 물체를 선택한 뒤 한 번 더 클릭해 모서리를 먼저 선택해 두고(Shift: 여러 개) {c:fillet}를 누르면 그 모서리로 바로 시작합니다.\r
+- 처음 반지름은 1 mm(3D 건설에서는 0.1 m)입니다. 숫자 칸에는 \`2.5\`처럼 값이나 [계산식](help:input-calc)을 넣습니다.\r
+- 화살표를 끌어 놓으면 값만 바뀌고 도구는 열려 있습니다. 놓은 뒤 잠시 보이는 값 칸에 숫자를 넣어도 됩니다.\r
+- 적용 (Enter)하면 도구가 끝나고 창이 닫힙니다. 물체에서 떨어진 빈 곳을 클릭해도 적용하고 끝납니다. 다음 모서리는 도구를 다시 열어 선택합니다.\r
+- 만든 모깎기는 {c:toggleLeft} 창의 단계 목록에서 끄거나 삭제할 수 있습니다. 둥근 면을 선택해 [부분 삭제](help:obj-partial-delete)를 해도 모서리가 다시 각이 집니다.\r
+- 곧은 모서리는 결과를 검사해, 맞지 않으면 모서리마다 깎아 내거나 채우는 다른 방식으로 만듭니다. 그래도 물체가 둘 이상으로 쪼개지면 적용되지 않습니다.\r
+- 스케치 안의 두 선을 둥글게 이으려면 {c:fillet2d}를 씁니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- 반지름이 너무 크면 {t:err.fillet-failed}라는 오류가 나고 적용되지 않습니다. 화살표는 물체의 가장 얇은 두께의 절반에서 멈추므로 그보다 작게 둡니다.\r
+- 한 번에 한 물체의 모서리만 선택할 수 있습니다. 다른 물체의 모서리를 클릭하면 앞에서 선택한 모서리가 풀리고 그 물체로 새로 시작합니다.\r
+- 면 한가운데를 클릭하면 아무것도 선택되지 않습니다. 모서리 선 위를 클릭합니다.\r
 `,M=`---
 id: obj-group
 title: 그룹·분리
@@ -2011,51 +2011,51 @@ order: 390
 - 물체를 선택하지 않고 {c:material} 단추를 누르면 안내만 나오고 재질 칸이 열리지 않습니다. 물체를 먼저 선택합니다.
 - 색을 선택했는데 재질의 색 그대로입니다. {t:mat.overlay}가 꺼져 있습니다. 켜면 선택한 색이 보입니다.
 - 스케치 선의 색은 여기서 바꾸지 않습니다. [2D 선 굵기·색](help:obj-line-style)을 봅니다.
-`,U=`---
-id: obj-measure
-title: 측정
-분류: 3D 물체 도구
-난이도: 기초
-workspace: 공통
-keywords: 이전 측정, 측정 목록, 측정 기록, 이전 측정 지우기, 측정 비우기, 재기, 재, 치수 재, 길이, 거리, 각도, 넓이, 부피, 몇 mm, 얼마나, measure, distance, length, angle, volume, area, how long, 측정, 최단 거리, 지름, 반지름, 겉넓이, 면적, 체적, 크기 확인, 자, 줄자, 치수 정보, 길이 재기, 거리 재기, dist, diminfo, 각도 재기, 각 재기, 사이 각도
-commands: measure, dimInfo
-howto: measure
-context: measure
-order: 370
----
-
-## 무엇
-
-점·모서리·면·물체를 클릭해 거리, 각도, 넓이, 부피를 재는 도구입니다. 잰 값은 도구 창에 나오고 모델은 바뀌지 않습니다.
-
-## 하는 순서
-
-1. {m:measure} 단추를 누릅니다.
-2. 점·모서리·면을 두 개 차례로 클릭하면 거리나 각도가 나옵니다.
-3. 면이나 물체를 클릭하면 넓이·부피도 보입니다.
-
-## 팁
-
-- 하나만 클릭해도 그 대상의 값이 창에 나옵니다.
-  - 모서리: {t:m.edgeLength}. 원이나 호 모서리는 {t:m.diameter}(∅)와 {t:m.radius}(R)도 나옵니다.
-  - 면: {t:m.faceArea}
-  - 점: 좌표(X, Y, Z)
-- 두 대상을 클릭하면 {t:m.minDistance}가 나오고, 화면에도 치수선으로 표시됩니다. 두 점 사이는 {t:m.dx}·{t:m.dy}·{t:m.dz} 거리도 따로 나옵니다.
-- 평평한 면 두 개, 곧은 모서리 두 개, 또는 곧은 모서리와 평평한 면을 클릭하면 사이 각도({t:m.angle})가 나옵니다.
-- 물체 전체를 재려면 창 위쪽에서 {t:m.filterBody}를 선택한 뒤 물체를 클릭합니다. {t:m.size}(가로 × 세로 × 높이), {t:m.volume}, {t:m.surface}가 나옵니다. 물체를 한두 개 선택한 채로 도구를 열면 바로 물체를 잽니다.
-- 객체 스냅({k:osnap})이 켜져 있으면 꼭짓점, 중점, 원 중심, 면 중심에 마우스를 가져갈 때 그 점에 붙습니다 ([객체 스냅](help:snap-osnap)). 정확한 점끼리 재려면 표시가 보일 때 클릭합니다.
-- 세 번째로 클릭하면 새로 재기 시작합니다. 빈 곳을 클릭해도 처음부터 다시 잽니다. Ctrl+Z는 마지막에 클릭한 대상을 취소합니다.
-- 새로 재기 시작하면 앞의 측정은 창 아래의 {t:m.history} 목록에 쌓입니다(최대 200개, 최근 것이 위). 목록의 줄을 누르면 그 측정이 3D 화면에 다시 보이고, 같은 줄을 한 번 더 누르면 풀립니다. 물체를 고치면 다시 보인 측정은 새 값으로 다시 잽니다. 다시 재지 못하면 흐린 값은 이전 값이라는 알림이 나오고, 대상 물체를 지웠으면 다시 볼 수 없습니다. {t:m.clearHistory}를 누르면 목록이 비워집니다. 목록은 이 도구를 쓰는 동안만 있고 파일이나 되돌리기에는 남지 않습니다.
-- 길이 단위는 3D 물체에서 mm, 3D 건설에서 m입니다.
-- {m:dimInfo}를 켜 두면 선택한 물체의 가로·세로·높이가 화면에 계속 표시됩니다.
-- 잰 값을 모델에 남기려면 [3D 치수](help:obj-annotate)를 씁니다.
-- 명령줄에서는 \`dist\` 또는 \`mea\`를 입력해도 됩니다.
-
-## 자주 하는 실수
-
-- 부피가 나오지 않습니다. 면을 클릭하면 면 넓이만 나옵니다. {t:m.filterBody}로 바꾼 뒤 물체를 클릭합니다.
-- 각도가 나오지 않습니다. 곡면이나 굽은 모서리 사이의 각도는 계산하지 않습니다. 평평한 면이나 곧은 모서리를 선택합니다.
-- 꼭짓점을 재려 했는데 모서리 길이가 나왔습니다. 점 표시가 나타날 때까지 꼭짓점에 더 가까이 가서 클릭합니다.
+`,U=`---\r
+id: obj-measure\r
+title: 측정\r
+분류: 3D 물체 도구\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: 이전 측정, 측정 목록, 측정 기록, 이전 측정 지우기, 측정 비우기, 재기, 재, 치수 재, 길이, 거리, 각도, 넓이, 부피, 몇 mm, 얼마나, measure, distance, length, angle, volume, area, how long, 측정, 최단 거리, 지름, 반지름, 겉넓이, 면적, 체적, 크기 확인, 자, 줄자, 치수 정보, 길이 재기, 거리 재기, dist, diminfo, 각도 재기, 각 재기, 사이 각도\r
+commands: measure, dimInfo\r
+howto: measure\r
+context: measure\r
+order: 370\r
+---\r
+\r
+## 무엇\r
+\r
+점·모서리·면·물체를 클릭해 거리, 각도, 넓이, 부피를 재는 도구입니다. 잰 값은 도구 창에 나오고 모델은 바뀌지 않습니다.\r
+\r
+## 하는 순서\r
+\r
+1. {m:measure} 단추를 누릅니다.\r
+2. 점·모서리·면을 두 개 차례로 클릭하면 거리나 각도가 나옵니다.\r
+3. 면이나 물체를 클릭하면 넓이·부피도 보입니다.\r
+\r
+## 팁\r
+\r
+- 하나만 클릭해도 그 대상의 값이 창에 나옵니다.\r
+  - 모서리: {t:m.edgeLength}. 원이나 호 모서리는 {t:m.diameter}(∅)와 {t:m.radius}(R)도 나옵니다.\r
+  - 면: {t:m.faceArea}\r
+  - 점: 좌표(X, Y, Z)\r
+- 두 대상을 클릭하면 {t:m.minDistance}가 나오고, 화면에도 치수선으로 표시됩니다. 두 점 사이는 {t:m.dx}·{t:m.dy}·{t:m.dz} 거리도 따로 나옵니다.\r
+- 평평한 면 두 개, 곧은 모서리 두 개, 또는 곧은 모서리와 평평한 면을 클릭하면 사이 각도({t:m.angle})가 나옵니다.\r
+- 물체 전체를 재려면 창 위쪽에서 {t:m.filterBody}를 선택한 뒤 물체를 클릭합니다. {t:m.size}(가로 × 세로 × 높이), {t:m.volume}, {t:m.surface}가 나옵니다. 물체를 한두 개 선택한 채로 도구를 열면 바로 물체를 잽니다.\r
+- 객체 스냅({k:osnap})이 켜져 있으면 꼭짓점, 중점, 원 중심, 면 중심에 마우스를 가져갈 때 그 점에 붙습니다 ([객체 스냅](help:snap-osnap)). 정확한 점끼리 재려면 표시가 보일 때 클릭합니다.\r
+- 세 번째로 클릭하면 새로 재기 시작합니다. 빈 곳을 클릭해도 처음부터 다시 잽니다. Ctrl+Z는 마지막에 클릭한 대상을 취소합니다.\r
+- 새로 재기 시작하면 앞의 측정은 창 아래의 {t:m.history} 목록에 쌓입니다(최대 200개, 최근 것이 위). 목록의 줄을 누르면 그 측정이 3D 화면에 다시 보이고, 같은 줄을 한 번 더 누르면 풀립니다. 물체를 고치면 다시 보인 측정은 새 값으로 다시 잽니다. 다시 재지 못하면 흐린 값은 이전 값이라는 알림이 나오고, 대상 물체를 지웠으면 다시 볼 수 없습니다. {t:m.clearHistory}를 누르면 목록이 비워집니다. 목록은 이 도구를 쓰는 동안만 있고 파일이나 되돌리기에는 남지 않습니다.\r
+- 길이 단위는 3D 물체에서 mm, 3D 건설에서 m입니다.\r
+- {m:dimInfo}를 켜 두면 선택한 물체의 가로·세로·높이가 화면에 계속 표시됩니다.\r
+- 잰 값을 모델에 남기려면 [3D 치수](help:obj-annotate)를 씁니다.\r
+- 명령줄에서는 \`dist\` 또는 \`mea\`를 입력해도 됩니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- 부피가 나오지 않습니다. 면을 클릭하면 면 넓이만 나옵니다. {t:m.filterBody}로 바꾼 뒤 물체를 클릭합니다.\r
+- 각도가 나오지 않습니다. 곡면이나 굽은 모서리 사이의 각도는 계산하지 않습니다. 평평한 면이나 곧은 모서리를 선택합니다.\r
+- 꼭짓점을 재려 했는데 모서리 길이가 나왔습니다. 점 표시가 나타날 때까지 꼭짓점에 더 가까이 가서 클릭합니다.\r
 `,W=`---
 id: obj-mirror
 title: 대칭 복사
@@ -2868,47 +2868,47 @@ order: 230
 - 나눌 솔리드 자신의 면을 클릭해도 분할 평면이 되지 않습니다. 다른 물체의 면이나 [작업 평면](help:obj-workplane)을 클릭하거나, {t:split.draw}로 평면을 정합니다.
 - 곡면은 분할 평면으로 선택할 수 없습니다. {t:msg.flatFaceOnly}라는 알림이 뜨면 평평한 면을 선택합니다.
 - {t:split.by3}에서 세 점이 한 줄에 있으면 평면을 만들 수 없습니다.
-`,se=`---
-id: obj-subtract
-title: 빼기
-분류: 3D 물체 도구
-난이도: 기초
-workspace: 공통
-keywords: 빼기, 빼, 파내, 파기, 파, 홈, 오목, 깎아 내, 도려, 구멍 모양, subtract, cut out, carve, minus, remove, 차집합, 파내기, 홈 파기, 뚫기, 도려내기, 음각, 불리언, 뺴기, 뻬기, boolean, difference
-commands: subtract, union, intersect, hole
-howto: subtract
-context: subtract
-order: 150
----
-
-## 무엇
-
-남길 물체에서 겹쳐 놓은 다른 물체의 모양만큼 파내는 불리언 도구입니다. 홈, 네모난 구멍, 글자 새기기처럼 모양을 깎아 낼 때 씁니다.
-
-## 하는 순서
-
-1. 빼낼 모양(예: 원기둥)을 남길 물체에 겹쳐 놓습니다.
-2. {m:subtract} 단추를 누릅니다.
-3. 남길 물체를 클릭합니다. 여러 개를 남기려면 Shift를 누른 채 클릭하거나 끌어서 상자로 고릅니다.
-4. 빼낼 물체를 클릭하고 적용 (Enter)을 누릅니다.
-
-## 팁
-
-- 남길 물체도 여러 개 고를 수 있습니다. Shift 또는 Ctrl을 누른 채 클릭하면 고른 것을 더하거나 뺍니다. 누르지 않고 클릭하거나 상자로 끌면 그 물체를 고르고 바로 빼낼 물체 단계로 넘어갑니다.
-- 빼낼 물체는 여러 개를 한꺼번에 선택할 수 있습니다. 같은 간격의 홈은 하나를 [패턴](help:obj-pattern)으로 늘어놓은 뒤 한 번에 뺍니다.
-- 물체를 미리 Shift를 누른 채 선택해 두고 {c:subtract}를 누르면, 먼저 선택한 물체가 {t:role.keep}, 나머지가 {t:role.cutters}가 됩니다. 이때도 적용 (Enter)을 눌러야 빠집니다.
-- 역할을 거꾸로 선택했으면 도구 창의 {t:opt.swapRoles} 단추를 누릅니다.
-- 빼낸 물체는 보통 사라집니다. 같은 모양으로 여러 번 파내려면 도구 창의 {t:opt.keepTools}를 켭니다. [일반 메뉴](help:start-level)에서는 이 칸이 {t:ac.advanced} 안에 접혀 있습니다.
-- {c:toggleLeft} 창에서 남긴 물체의 단계 목록을 펼치면 빼기 단계가 보입니다. {t:step.restore} 단추를 누르면 빼기를 삭제하고 빼낸 물체를 되살립니다.
-- 물체가 많아 계산이 오래 걸리면 진행 표시줄이 나오고, 취소 단추로 멈출 수 있습니다.
-- 둥근 구멍 하나는 [구멍](help:obj-hole) 도구가 더 빠릅니다.
-
-## 자주 하는 실수
-
-- 빼낼 물체가 남길 물체에 닿아 있지 않으면 선택할 수 없습니다. 먼저 겹치게 이동합니다.
-- 남길 물체와 빼낼 물체를 거꾸로 클릭하면 반대 결과가 나옵니다. 적용하기 전에 창의 {t:role.keep} 목록을 확인하고, 거꾸로 되었으면 {t:opt.swapRoles}를 누릅니다.
-- 빼고 난 물체가 둘 이상으로 떨어졌으면 [분리](help:obj-group)로 각각의 물체로 나눕니다.
-- 오류가 나면 [합치기·빼기가 안 될 때](help:faq-boolean-fail)를 봅니다.
+`,se=`---\r
+id: obj-subtract\r
+title: 빼기\r
+분류: 3D 물체 도구\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: 빼기, 빼, 파내, 파기, 파, 홈, 오목, 깎아 내, 도려, 구멍 모양, subtract, cut out, carve, minus, remove, 차집합, 파내기, 홈 파기, 뚫기, 도려내기, 음각, 불리언, 뺴기, 뻬기, boolean, difference\r
+commands: subtract, union, intersect, hole\r
+howto: subtract\r
+context: subtract\r
+order: 150\r
+---\r
+\r
+## 무엇\r
+\r
+남길 물체에서 겹쳐 놓은 다른 물체의 모양만큼 파내는 불리언 도구입니다. 홈, 네모난 구멍, 글자 새기기처럼 모양을 깎아 낼 때 씁니다.\r
+\r
+## 하는 순서\r
+\r
+1. 빼낼 모양(예: 원기둥)을 남길 물체에 겹쳐 놓습니다.\r
+2. {m:subtract} 단추를 누릅니다.\r
+3. 남길 물체를 클릭합니다. 여러 개를 남기려면 Shift를 누른 채 클릭하거나 끌어서 상자로 고릅니다.\r
+4. 빼낼 물체를 클릭하고 적용 (Enter)을 누릅니다.\r
+\r
+## 팁\r
+\r
+- 남길 물체도 여러 개 고를 수 있습니다. Shift 또는 Ctrl을 누른 채 클릭하면 고른 것을 더하거나 뺍니다. 누르지 않고 클릭하거나 상자로 끌면 그 물체를 고르고 바로 빼낼 물체 단계로 넘어갑니다.\r
+- 빼낼 물체는 여러 개를 한꺼번에 선택할 수 있습니다. 같은 간격의 홈은 하나를 [패턴](help:obj-pattern)으로 늘어놓은 뒤 한 번에 뺍니다.\r
+- 물체를 미리 Shift를 누른 채 선택해 두고 {c:subtract}를 누르면, 먼저 선택한 물체가 {t:role.keep}, 나머지가 {t:role.cutters}가 됩니다. 이때도 적용 (Enter)을 눌러야 빠집니다.\r
+- 역할을 거꾸로 선택했으면 도구 창의 {t:opt.swapRoles} 단추를 누릅니다.\r
+- 빼낸 물체는 보통 사라집니다. 같은 모양으로 여러 번 파내려면 도구 창의 {t:opt.keepTools}를 켭니다. [일반 메뉴](help:start-level)에서는 이 칸이 {t:ac.advanced} 안에 접혀 있습니다.\r
+- {c:toggleLeft} 창에서 남긴 물체의 단계 목록을 펼치면 빼기 단계가 보입니다. {t:step.restore} 단추를 누르면 빼기를 삭제하고 빼낸 물체를 되살립니다.\r
+- 물체가 많아 계산이 오래 걸리면 진행 표시줄이 나오고, 취소 단추로 멈출 수 있습니다.\r
+- 둥근 구멍 하나는 [구멍](help:obj-hole) 도구가 더 빠릅니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- 빼낼 물체가 남길 물체에 닿아 있지 않으면 선택할 수 없습니다. 먼저 겹치게 이동합니다.\r
+- 남길 물체와 빼낼 물체를 거꾸로 클릭하면 반대 결과가 나옵니다. 적용하기 전에 창의 {t:role.keep} 목록을 확인하고, 거꾸로 되었으면 {t:opt.swapRoles}를 누릅니다.\r
+- 빼고 난 물체가 둘 이상으로 떨어졌으면 [분리](help:obj-group)로 각각의 물체로 나눕니다.\r
+- 오류가 나면 [합치기·빼기가 안 될 때](help:faq-boolean-fail)를 봅니다.\r
 `,ce=`---
 id: obj-sweep
 title: 경로 밀기·파이프
@@ -3000,48 +3000,48 @@ order: 21
 - {c:editText} 기능은 문자 도구로 만든 스케치에만 됩니다. 다른 스케치를 선택하면 {t:msg.pickText}라는 안내가 나옵니다.
 - 돌출할 때 거리를 물체 두께보다 깊게 밀면 글자 모양으로 뚫립니다. 새기는 깊이는 두께보다 얕게 정합니다.
 - 3D 건설의 메뉴에는 {c:text}가 없습니다. 명령 창에 \`text\`를 입력하면 쓸 수 있습니다.
-`,ue=`---
-id: obj-to-face
-title: 면까지 늘리기
-분류: 3D 물체 도구
-난이도: 중급
-workspace: 공통
-keywords: 면까지 늘리기, 면까지, 면 늘리기, 면 줄이기, 기준면, 빠른 늘리기, 기준면 늘리기, 높이 맞추기, 벽 높이 맞추기, 지붕까지, 지붕 밑까지, 보까지, 기둥 높이, 벽 위쪽, 다른 면까지, 닿을 때까지 늘리기, extend to face, up to face, extend face, to face, trim to face, extend wall
-commands: toFace, presspull, tweak
-howto: toFace
-context: toFace
-order: 215
----
-
-## 무엇
-
-물체의 면을 다른 면에 닿을 때까지 늘리거나 줄이는 도구입니다. 3D 건설에서는 벽이나 기둥의 위쪽을 지붕이나 보 밑에 맞출 때도 씁니다. 처음 만나는 면까지 바로 늘리는 방식과, 기준이 될 면을 먼저 고르는 방식이 있습니다.
-
-## 하는 순서
-
-1. {m:toFace} 단추를 누릅니다.
-2. 창에서 {t:opt.toFaceQuick}를 선택합니다.
-3. 늘릴 면을 클릭합니다. 3D 건설에서는 늘릴 벽이나 기둥을 클릭합니다.
-4. 그 면이 늘어나는 쪽으로 처음 만나는 면까지 늘어납니다. 다른 면을 이어서 클릭하거나 Esc로 끝냅니다.
-
-## 팁
-
-- {t:opt.toFaceEdges}는 기준면을 먼저 고르는 방식입니다. {t:tf.step.faces} 단계에서 기준이 될 면을 하나 이상 클릭하고 Enter나 오른쪽 클릭으로 확정한 뒤, {t:tf.step.cut} 단계에서 면을 클릭하면 그 기준면까지 늘어나거나 줄어듭니다.
-- 기준면은 한 물체에서만 고를 수 있고, 늘릴 면과 같은 면은 기준면이 될 수 없습니다.
-- 평평한 면만 늘릴 수 있습니다. 기준면과 만나지 않거나 기준면이 물체 뒤쪽까지 지나가면 늘어나지 않고 이유가 알림으로 나옵니다.
-- 일부만 기준면에 닿으면 닿는 부분만 맞추고 나머지는 그대로 둡니다. 이때 일부만 맞췄다는 알림이 나옵니다.
-- 한 번 늘릴 때마다 되돌리기 한 단계입니다. 면을 고르기만 한 것은 되돌리기에 쌓이지 않습니다.
-- 3D 건설에서 벽이나 기둥을 늘리면 맞춘 면과의 관계가 남고, 속성 창에 {t:tf.prop.top}과 맞춘 대상이 나옵니다. 맞춘 면이 바뀌거나 지워지면 {t:tf.keep}, {t:tf.restore}, {t:tf.refit} 가운데 하나를 고르게 묻습니다. {t:tf.prop.detach}를 누르면 관계를 뗍니다.
-- 면을 단순히 밀고 당기려면 [밀고 당기기](help:obj-presspull)를 씁니다.
-- {t:group.modify} 메뉴에 있고, 일반 메뉴와 고급 메뉴 모두 쓸 수 있습니다.
-- 영어 이름은 Up to Face입니다.
-
-## 자주 하는 실수
-
-- {t:msg.toFaceFlat}라는 알림이 뜹니다. 곡면은 늘릴 수 없으므로 평평한 면을 클릭합니다.
-- {t:msg.toFaceNoMeet}라는 알림이 뜹니다. 늘리는 방향에 기준면이 없는 경우입니다. 기준면을 직접 고르는 {t:opt.toFaceEdges}를 씁니다.
-- {t:msg.toFaceParts}라는 알림이 뜹니다. 3D 건설에서는 벽, 기둥, 일반 물체의 면만 늘릴 수 있습니다.
-- 기준면을 여러 물체에서 고르려 하면 {t:msg.toFaceOneBody}라는 알림이 뜹니다. 한 물체의 면만 고릅니다.
+`,ue=`---\r
+id: obj-to-face\r
+title: 면까지 늘리기\r
+분류: 3D 물체 도구\r
+난이도: 중급\r
+workspace: 공통\r
+keywords: 면까지 늘리기, 면까지, 면 늘리기, 면 줄이기, 기준면, 빠른 늘리기, 기준면 늘리기, 높이 맞추기, 벽 높이 맞추기, 지붕까지, 지붕 밑까지, 보까지, 기둥 높이, 벽 위쪽, 다른 면까지, 닿을 때까지 늘리기, extend to face, up to face, extend face, to face, trim to face, extend wall\r
+commands: toFace, presspull, tweak\r
+howto: toFace\r
+context: toFace\r
+order: 215\r
+---\r
+\r
+## 무엇\r
+\r
+물체의 면을 다른 면에 닿을 때까지 늘리거나 줄이는 도구입니다. 3D 건설에서는 벽이나 기둥의 위쪽을 지붕이나 보 밑에 맞출 때도 씁니다. 처음 만나는 면까지 바로 늘리는 방식과, 기준이 될 면을 먼저 고르는 방식이 있습니다.\r
+\r
+## 하는 순서\r
+\r
+1. {m:toFace} 단추를 누릅니다.\r
+2. 창에서 {t:opt.toFaceQuick}를 선택합니다.\r
+3. 늘릴 면을 클릭합니다. 3D 건설에서는 늘릴 벽이나 기둥을 클릭합니다.\r
+4. 그 면이 늘어나는 쪽으로 처음 만나는 면까지 늘어납니다. 다른 면을 이어서 클릭하거나 Esc로 끝냅니다.\r
+\r
+## 팁\r
+\r
+- {t:opt.toFaceEdges}는 기준면을 먼저 고르는 방식입니다. {t:tf.step.faces} 단계에서 기준이 될 면을 하나 이상 클릭하고 Enter나 오른쪽 클릭으로 확정한 뒤, {t:tf.step.cut} 단계에서 면을 클릭하면 그 기준면까지 늘어나거나 줄어듭니다.\r
+- 기준면은 한 물체에서만 고를 수 있고, 늘릴 면과 같은 면은 기준면이 될 수 없습니다.\r
+- 평평한 면만 늘릴 수 있습니다. 기준면과 만나지 않거나 기준면이 물체 뒤쪽까지 지나가면 늘어나지 않고 이유가 알림으로 나옵니다.\r
+- 일부만 기준면에 닿으면 닿는 부분만 맞추고 나머지는 그대로 둡니다. 이때 일부만 맞췄다는 알림이 나옵니다.\r
+- 한 번 늘릴 때마다 되돌리기 한 단계입니다. 면을 고르기만 한 것은 되돌리기에 쌓이지 않습니다.\r
+- 3D 건설에서 벽이나 기둥을 늘리면 맞춘 면과의 관계가 남고, 속성 창에 {t:tf.prop.top}과 맞춘 대상이 나옵니다. 맞춘 면이 바뀌거나 지워지면 {t:tf.keep}, {t:tf.restore}, {t:tf.refit} 가운데 하나를 고르게 묻습니다. {t:tf.prop.detach}를 누르면 관계를 뗍니다.\r
+- 면을 단순히 밀고 당기려면 [밀고 당기기](help:obj-presspull)를 씁니다.\r
+- {t:group.modify} 메뉴에 있고, 일반 메뉴와 고급 메뉴 모두 쓸 수 있습니다.\r
+- 영어 이름은 Up to Face입니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- {t:msg.toFaceFlat}라는 알림이 뜹니다. 곡면은 늘릴 수 없으므로 평평한 면을 클릭합니다.\r
+- {t:msg.toFaceNoMeet}라는 알림이 뜹니다. 늘리는 방향에 기준면이 없는 경우입니다. 기준면을 직접 고르는 {t:opt.toFaceEdges}를 씁니다.\r
+- {t:msg.toFaceParts}라는 알림이 뜹니다. 3D 건설에서는 벽, 기둥, 일반 물체의 면만 늘릴 수 있습니다.\r
+- 기준면을 여러 물체에서 고르려 하면 {t:msg.toFaceOneBody}라는 알림이 뜹니다. 한 물체의 면만 고릅니다.\r
 `,de=`---
 id: obj-tweak
 title: 점·선·면 이동·두께 주기·면 채우기
@@ -3701,45 +3701,45 @@ order: 20
 - 회전축으로 곡선을 클릭하면 축은 직선이나 보조선만 된다는 알림이 뜹니다. X가 0인 곧은 세로선을 클릭합니다.
 - 단면이 이미 선택된 상태에서 영역을 다시 클릭하면 선택이 풀립니다. 색이 칠해져 있으면 바로 축을 클릭합니다.
 - 속 비우기에서 밑면을 클릭하면 바닥이 뚫린 통이 됩니다. 입구인 윗면을 선택합니다.
-`,Fe=`---
-id: input-autoapply
-title: 값 칸 자동 적용·Esc
-분류: 스냅과 입력
-난이도: 기초
-workspace: 공통
-keywords: 값 칸, 숫자 칸, 자동 적용, 바로 적용, Enter 안 눌러도, Enter 없이, 0.5초, 값 입력, 입력 칸, 칸 떠나기, Esc 되돌리기, Esc 취소, 값 취소, 입력 취소, 되돌리기 한 번, 속성 값 바꾸기, 한 번 쓰는 도구, auto apply, apply, enter, escape, esc, number field, value field, undo one step
-howto: autoApply
-order: 95
----
-
-## 무엇
-
-도구 창과 속성 창의 숫자 칸에 값을 쓰면 Enter를 누르지 않아도 적용되는 규칙입니다. 모든 값 칸이 같은 규칙을 따릅니다.
-
-## 하는 순서
-
-1. 숫자 칸을 클릭하거나 Tab으로 들어갑니다. 칸의 내용이 모두 선택되므로 그대로 쓰면 값이 바뀝니다.
-2. 값을 씁니다. 계산식도 쓸 수 있습니다 ([계산식](help:input-calc)).
-3. 마지막 글자를 쓰고 0.5초 쉬면 칸이 스스로 값을 적용합니다. 칸에서 나가거나(Tab, 다른 곳 클릭) Enter를 눌러도 적용됩니다.
-4. 취소하려면 Esc를 누릅니다. 이 칸에 들어온 뒤 적용된 값은, 칸이 스스로 적용한 것까지 모두 원래 값으로 돌아갑니다.
-
-## 팁
-
-- 한글을 조합하는 중에는 자동 적용되지 않습니다.
-- 자동으로 적용될 때는 알림이나 붉은 칸이 나오지 않습니다. 칸이 받을 수 없는 값이면 Enter를 누르거나 칸을 떠날 때 이유가 나옵니다.
-- 칸에 쓰는 동안은 \`10*2\`나 \`10mm\`처럼 쓴 글자가 그대로 남습니다. 칸을 떠나거나 Enter를 누르면 적용된 값이 보입니다.
-- 한 칸에 들어가 있는 동안 적용된 것은 되돌리기 한 단계입니다. 숫자를 여러 번 고쳐 써도 Ctrl+Z 한 번으로 그 칸에 들어오기 전으로 돌아갑니다.
-- Esc로 취소한 값은 Ctrl+Y로 다시 살릴 수 없습니다.
-- 한 번 쓰고 끝나는 도구(예: [모깎기](help:obj-fillet), [모따기](help:obj-chamfer))는 값을 적용하면 도구가 끝나고 창이 닫힙니다.
-- Enter는 값을 적용하고 도구의 다음 단계로 넘어가기도 합니다.
-- 커서 옆에 뜨는 값 칸과 글자를 쓰는 칸은 이 규칙의 대상이 아닙니다.
-- 칸을 클릭하면 모든 내용이 선택되고, 이미 칸 안에 있을 때의 클릭은 커서만 옮깁니다.
-
-## 자주 하는 실수
-
-- 값을 쓰다가 Esc를 눌렀더니 이미 적용된 값도 사라졌습니다. 이는 정상 동작입니다. 값을 남기려면 Enter를 누릅니다.
-- 쓰는 중에 값이 바뀌어 놀랐습니다. 0.5초 동안 키를 누르지 않으면 적용됩니다. 쓸 값을 정하고 입력합니다.
-- 값이 적용되지 않습니다. 칸이 받을 수 없는 값이면 자동 적용은 조용히 기다립니다. Enter를 눌러 이유를 확인합니다.
+`,Fe=`---\r
+id: input-autoapply\r
+title: 값 칸 자동 적용·Esc\r
+분류: 스냅과 입력\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: 값 칸, 숫자 칸, 자동 적용, 바로 적용, Enter 안 눌러도, Enter 없이, 0.5초, 값 입력, 입력 칸, 칸 떠나기, Esc 되돌리기, Esc 취소, 값 취소, 입력 취소, 되돌리기 한 번, 속성 값 바꾸기, 한 번 쓰는 도구, auto apply, apply, enter, escape, esc, number field, value field, undo one step\r
+howto: autoApply\r
+order: 95\r
+---\r
+\r
+## 무엇\r
+\r
+도구 창과 속성 창의 숫자 칸에 값을 쓰면 Enter를 누르지 않아도 적용되는 규칙입니다. 모든 값 칸이 같은 규칙을 따릅니다.\r
+\r
+## 하는 순서\r
+\r
+1. 숫자 칸을 클릭하거나 Tab으로 들어갑니다. 칸의 내용이 모두 선택되므로 그대로 쓰면 값이 바뀝니다.\r
+2. 값을 씁니다. 계산식도 쓸 수 있습니다 ([계산식](help:input-calc)).\r
+3. 마지막 글자를 쓰고 0.5초 쉬면 칸이 스스로 값을 적용합니다. 칸에서 나가거나(Tab, 다른 곳 클릭) Enter를 눌러도 적용됩니다.\r
+4. 취소하려면 Esc를 누릅니다. 이 칸에 들어온 뒤 적용된 값은, 칸이 스스로 적용한 것까지 모두 원래 값으로 돌아갑니다.\r
+\r
+## 팁\r
+\r
+- 한글을 조합하는 중에는 자동 적용되지 않습니다.\r
+- 자동으로 적용될 때는 알림이나 붉은 칸이 나오지 않습니다. 칸이 받을 수 없는 값이면 Enter를 누르거나 칸을 떠날 때 이유가 나옵니다.\r
+- 칸에 쓰는 동안은 \`10*2\`나 \`10mm\`처럼 쓴 글자가 그대로 남습니다. 칸을 떠나거나 Enter를 누르면 적용된 값이 보입니다.\r
+- 한 칸에 들어가 있는 동안 적용된 것은 되돌리기 한 단계입니다. 숫자를 여러 번 고쳐 써도 Ctrl+Z 한 번으로 그 칸에 들어오기 전으로 돌아갑니다.\r
+- Esc로 취소한 값은 Ctrl+Y로 다시 살릴 수 없습니다.\r
+- 한 번 쓰고 끝나는 도구(예: [모깎기](help:obj-fillet), [모따기](help:obj-chamfer))는 값을 적용하면 도구가 끝나고 창이 닫힙니다.\r
+- Enter는 값을 적용하고 도구의 다음 단계로 넘어가기도 합니다.\r
+- 커서 옆에 뜨는 값 칸과 글자를 쓰는 칸은 이 규칙의 대상이 아닙니다.\r
+- 칸을 클릭하면 모든 내용이 선택되고, 이미 칸 안에 있을 때의 클릭은 커서만 옮깁니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- 값을 쓰다가 Esc를 눌렀더니 이미 적용된 값도 사라졌습니다. 이는 정상 동작입니다. 값을 남기려면 Enter를 누릅니다.\r
+- 쓰는 중에 값이 바뀌어 놀랐습니다. 0.5초 동안 키를 누르지 않으면 적용됩니다. 쓸 값을 정하고 입력합니다.\r
+- 값이 적용되지 않습니다. 칸이 받을 수 없는 값이면 자동 적용은 조용히 기다립니다. Enter를 눌러 이유를 확인합니다.\r
 `,Ie='---\nid: input-calc\ntitle: 계산식\n분류: 스냅과 입력\n난이도: 중급\nworkspace: 공통\nkeywords: 계산식, 계산, 수식, 사칙연산, 엑셀, 엑셀 함수, 등호, 분수, 제곱근, 반올림, 계산기, 식, 함수, 루트, 제곱, 거듭제곱, 삼각함수, 사인, 코사인, 라디안, 단위 섞기, 단위 변환, 더하기, 빼기, 곱하기, 나누기, 빗변, 숫자 칸, formula, calculate, calculation, expression, arithmetic, excel, calculator, square root\ncommands: toggleCommand\nhowto: calc\norder: 90\n---\n\n## 무엇\n\n숫자나 크기를 넣는 칸에는 숫자 대신 계산식을 쓸 수 있습니다. `=`로 시작하면 엑셀과 같은 이름의 함수도 쓸 수 있습니다.\n\n## 하는 순서\n\n1. 숫자나 크기를 넣는 칸(속성 창, 도구 창, 명령 창, 커서 옆 값 칸, 환경 설정)에 식을 바로 입력합니다: `10/3`, `(20+5)*2`, `2^3`. 곱하기는 `*` 또는 `×`, 나누기는 `/` 또는 `÷`를 씁니다.\n2. 단위를 섞어도 됩니다: `3m+20cm`. 단위를 쓰지 않은 수는 그 칸의 단위(mm 또는 m)입니다.\n3. `=`로 시작하면 엑셀 함수를 쓸 수 있습니다: `=ROUND(10/3,2)`, `=SQRT(2)*10`, `=SUM(10,20,30)`, `=MAX(5,8)`, `=IF(5>3,1,0)`, `=PI()`.\n4. 삼각함수는 엑셀처럼 라디안입니다: `=SIN(RADIANS(30))`. 도 단위로 바로 쓰려면 `=SIND(30)`, `=COSD(60)`, `=TAND(45)`를 씁니다.\n5. 입력하는 동안 칸 아래에 `= 3.333`처럼 결과가 보입니다. 잘못된 식은 빨간 글씨로 이유가 나오고 값은 그대로입니다.\n6. 명령 창의 점도 칸마다 식을 쓸 수 있습니다: `@10/3,5*2` 또는 `=@SQRT(200)<45`. 도구가 없을 때 명령 창은 계산기로 동작합니다.\n\n## 팁\n\n- 쓸 수 있는 함수: `SUM`, `PRODUCT`, `AVERAGE`, `MIN`, `MAX`, `ROUND`, `ROUNDUP`, `ROUNDDOWN`, `TRUNC`, `INT`, `ABS`, `SIGN`, `SQRT`, `POWER`, `MOD`, `PI`, `SIN`, `COS`, `TAN`, `ASIN`, `ACOS`, `ATAN`, `ATAN2`, `RADIANS`, `DEGREES`, `SIND`, `COSD`, `TAND`, `HYPOT`, `EXP`, `LN`, `LOG10`, `LOG`, `CEILING`, `FLOOR`, `IF`, `AND`, `OR`, `NOT`, `TRUE`, `FALSE`. 함수 이름은 대문자와 소문자를 가리지 않습니다.\n- `=HYPOT(30,40)`은 가로 30, 세로 40인 직사각형의 대각선 길이 50을 줍니다.\n- `=`로 시작하는 식에서는 비교(`=`, `<>`, `<`, `>`, `<=`, `>=`)와 백분율(`50%`는 0.5)도 씁니다.\n- 붙일 수 있는 단위는 `mm`, `cm`, `m`, `in`, `"`(인치)입니다. `°`나 `deg`를 붙여도 값은 바뀌지 않습니다.\n- 거듭제곱은 학교 수학처럼 계산합니다: `-2^2`는 -4, `2^3^2`는 2의 9제곱입니다.\n- 도구가 없을 때 명령줄에 `10/3`을 입력하고 Enter를 누르면 `= 3.333333`처럼 소수 여섯째 자리까지 답이 나옵니다.\n- 좌표를 입력하는 방법은 [좌표·길이 입력](help:input-coords)에, 명령줄 쓰는 법은 [명령줄](help:input-cmdline)에 있습니다.\n\n## 자주 하는 실수\n\n- 곱하기를 `x`로 썼습니다. `*`나 `×`를 씁니다.\n- `=` 없이 함수를 썼습니다 (`SQRT(2)`). 함수는 `=`로 시작하는 식에서만 씁니다.\n- `=PI`처럼 괄호를 뺐습니다. `=PI()`로 씁니다.\n- `=SIN(30)`이 0.5가 나오지 않습니다. 라디안으로 계산하기 때문입니다. `=SIND(30)`을 씁니다.\n- 숫자 칸 하나에 `3,5`를 쓰면 3.5로, `1,000`은 1000으로 읽습니다. 소수점은 `.`을 씁니다. 명령줄의 점에서는 쉼표가 X와 Y를 나눕니다.\n',Le=`---
 id: input-cmdline
 title: 명령줄·자동완성
@@ -4045,6 +4045,7 @@ order: 10
 - 처음에는 {t:osnap.tangent}과 {t:osnap.parallel}을 뺀 모든 스냅이 켜져 있습니다.
 - {c:settings} → {t:set.units} 탭의 {t:set.objectSnap} 칸도 {k:osnap} 키와 같은 스위치입니다.
 - 객체 스냅은 [격자 스냅](help:snap-grid)과 [수평·수직 고정](help:snap-ortho)보다 먼저 적용됩니다.
+- 축소해서 보면 스냅 표시는 중심과 꼭짓점 위주로 줄고, 작은 모따기·모깎기의 점은 확대해야 나타납니다. Alt 키를 누르고 있으면 확대하지 않아도 잡힙니다.
 - 스냅점에 멈추어 줄을 맞추는 방법은 [스냅 추적](help:snap-track)에, 기준점에서 떨어진 점을 찍는 방법은 [기준점에서](help:snap-from)에 있습니다.
 
 ## 자주 하는 실수
@@ -4138,13 +4139,13 @@ order: 20
 ## 팁
 
 - 점선의 색은 방향을 나타냅니다. X축은 빨강, Y축은 초록, Z축은 파랑이고, 그 밖의 방향(기울어진 면의 방향, 극좌표 각도 등)은 보라색입니다.
-- 스케치나 도구의 작업 평면 위에서는 그 평면의 두 축 방향 점선만 나옵니다. 작업 평면이 없는 3D 공간에서는 X·Y·Z축 방향 점선이 나오고, 기울어진 지붕이나 회전한 벽 위의 점에서는 그 면의 방향 점선도 나옵니다.
-- 두 점에서 나온 점선이 만나는 곳은 {t:osnap.intersection}으로 잡힙니다. {t:osnap.intersection}이 켜져 있으면 점선과 선이 만나는 곳도 잡힙니다.
-- 점은 7개까지 잡아 둘 수 있고, 더 잡으면 가장 먼저 잡은 점이 풀립니다. 잡아 둔 점은 클릭해도 남고, 도구를 끝내거나 바꾸면 모두 풀립니다.
+- 스케치나 도구의 작업 평면 위에서는 그 평면의 두 축 방향 점선만 나옵니다. 작업 평면이 없는 3D 공간에서는 X·Y·Z축 방향 점선만 나오며, 점은 바닥이 아니라 점선 위의 그 높이에 놓입니다.
+- 두 점에서 나온 점선이 만나는 곳은 {t:osnap.intersection}으로 잡힙니다. 3D 공간에서는 높이가 다른 점들도 X·Y·Z 위치를 서로 가져와 직각으로 만나는 곳이 잡히고, 커서 옆에 “추적점 2개와 직교”처럼 나옵니다. {t:osnap.intersection}이 켜져 있으면 점선과 선이 만나는 곳도 잡힙니다.
+- 점은 3개까지 잡아 둡니다. 더 잡으면 가장 먼저 잡은 점이 풀리고, 점을 놓으면 모두 풀려 + 표시도 없어집니다.
 - 점선 위에서 Shift 키를 누르고 있으면 그 점선에 고정됩니다. Shift 키를 놓으면 풀립니다.
 - 점을 찍는 동안 화살표 키 →, ←, ↑를 누르면 앞 점에서 X·Y·Z축 방향으로 고정됩니다. 작업 평면 위에서는 → ←가 그 평면의 두 축입니다. 같은 키를 다시 누르거나 ↓ 키를 누르면 풀립니다. 이 고정은 {c:otrack}이 꺼져 있어도 됩니다.
 - 거리는 커서 옆 {t:dyn.dist} 칸이나 명령줄에 입력합니다. 계산식도 됩니다.
-- {c:snapSettings} 창의 {t:otrack.dirHead}에서 {t:otrack.dir.polar}를 선택하면 {t:grid.angular}마다 방향이 더해집니다 (15°보다 작으면 45°마다). 처음에는 {t:otrack.dir.ortho}입니다.
+- {c:snapSettings} 창의 {t:otrack.dirHead}에서 {t:otrack.dir.polar}를 선택하면 {t:grid.angular}마다 방향이 더해지고 (15°보다 작으면 45°마다), 기울어진 지붕이나 회전한 벽 위의 점에서는 그 면의 방향도 나옵니다. 처음에는 {t:otrack.dir.ortho}입니다.
 - 상태 표시줄의 {c:otrack} 칸을 오른쪽 클릭하면 {c:snapSettings} 창이 열립니다.
 - 한 점만 잠깐 따라가려면 [임시 추적점](help:snap-temp-track)을 씁니다. 앞 점과 가로·세로만 맞추려면 [수평·수직 고정](help:snap-ortho)이 간단합니다.
 
@@ -4335,54 +4336,54 @@ order: 40
 - 곡선이 있는 대지에는 꼭짓점 손잡이가 없습니다. {c:pathEdit}으로 점과 손잡이를 이동합니다.
 - 다른 대지와 겹치게 끌었더니 두 대지가 하나로 합쳐졌습니다. 겹친 대지는 하나로 합쳐지며, Ctrl+Z로 되돌릴 수 있습니다. 두 대지 모두 평탄화되어 있으면 어느 높이를 남길지 묻습니다.
 - 대지를 삭제하면 그 대지를 채운 물 높이도 삭제됩니다. 대지 위에 건물이 있거나 평탄화가 있으면 먼저 묻습니다. 건물은 그대로 땅 전체에 남고, [건설 진행 상황](help:arch-flow)의 다음 단계도 막히지 않습니다. 평탄화를 삭제하면 이미 세운 건물은 지금 땅 그대로 둔 것으로 봅니다.
-`,Ye=`---
-id: site-map
-title: 건설 지역 정하기
-분류: 땅과 대지
-난이도: 기초
-workspace: 3D 건설
-keywords: 건설 지역, 지역 정하, 지도, 위치, 주소, 우리 학교, 동네, 항공사진, 행정구역, 검색, map, location, address, aerial, region, 건설지역, 공사할 땅, 땅 고르기, 위성사진, 브이월드, 인증키, 높이 자료, 지형, 높이 파일, 수치표고모델, 시도, 시군구, 읍면동, vworld, site location, terrain, height file
-commands: siteMap, terrainView, grade, bringInside
-howto: siteMap
-context: siteMap
-order: 10
----
-
-## 무엇
-
-3D 건설에서 모든 작업이 놓일 땅(건설 지역)을 지도에서 사각형으로 선택하는 창입니다. 선택한 범위의 항공사진과 땅 높이(지형)가 문서에 들어오고, 그 위에 대지·건물·토목 구조물을 만듭니다.
-
-## 하는 순서
-
-1. {m:siteMap} 단추를 누릅니다.
-2. 주소나 장소 이름으로 찾거나, {t:site.region0} → {t:site.region1} → {t:site.region2} 순서로 선택합니다.
-3. 지도를 끌어 이동하고, 공사할 땅을 사각형으로 끌어 그립니다.
-4. {t:site.confirm}를 누르면 항공사진과 땅 높이가 들어옵니다.
-5. 항공사진을 보려면 브이월드 인증키(무료)가 필요합니다: {t:site.openSettings}.
-
-## 팁
-
-- 땅이 아직 없는 문서로 3D 건설에 들어가면 이 창이 저절로 열립니다. 그냥 닫으면 지도 없이 50 × 50 m 평평한 땅에서 시작합니다.
-- 찾기 결과를 누르면 지도가 그곳으로 이동됩니다. 행정구역 목록은 선택할 때마다 지도를 그 지역으로 이동하고 다음 목록을 채웁니다. {t:site.region3} 목록은 리가 있는 곳에서만 보입니다.
-- 지도는 끌어서 이동하고 마우스 휠이나 {t:site.zoomIn}·{t:site.zoomOut} 단추로 확대·축소합니다.
-- 사각형을 그린 뒤에는 모서리·변을 끌어 크기를, 안쪽을 끌어 위치를 바꿉니다. 처음부터 다시 그리려면 {t:site.redraw}를 누릅니다.
-- 오른쪽의 {t:opt.sideW}·{t:opt.sideH} 칸에 길이를 직접 입력해도 사각형이 그 크기로 바뀝니다. 한 변은 5 m 이상이고, 가장 긴 변은 기본 2000 m입니다. 더 넓은 땅이 필요하면 환경 설정의 {t:set.siteMax}를 늘립니다(컴퓨터 메모리에 따라 한도가 정해집니다).
-- {t:hs.title}는 {t:hs.auto}이면 공개 높이 자료(약 30 m 간격)를 함께 받습니다. 더 정밀한 자료(.asc 격자, x y z 점 목록)가 있으면 {t:hs.file}를 선택하고 {t:tf.coords}를 맞춥니다. 영역은 그대로 두고 높이만 바꾸려면 {t:hs.applyNow}를 누릅니다.
-- {t:tv.depth}는 땅 아래 흙덩이(지층 단면)를 얼마나 깊게 그릴지 정합니다(1 ~ 200 m, 기본 10 m).
-- 인증키가 없거나 인터넷이 막혀 있으면 {t:site.other}을 씁니다. {t:site.file}는 직접 찍었거나 써도 되는 사진과 그 실제 가로 길이로, {t:site.plain}은 가로·세로 길이만으로 땅을 만듭니다. {t:site.plain}을 누르면 창 위쪽의 {t:opt.sideW}·{t:opt.sideH} 칸이 그 땅의 크기가 되고, {t:site.plain} 바로 아래에 나오는 {t:site.confirm} 단추로 정합니다.
-- 인증키가 없을 때 지도 위에 보이는 {t:site.openSettings} 단추를 누르면 환경 설정의 지도 쪽이 열리고, 키를 받는 세 단계가 적혀 있습니다. 받은 키는 {t:set.vworldKey} 칸에 넣습니다.
-- 브이월드 이용약관에 따라 항공사진은 파일에 저장되지 않습니다. 파일에는 땅의 위치와 크기만 남고, 파일을 열 때 항공사진을 다시 받습니다. 인터넷이 없으면 사진 없이 흙·풀 색 땅으로 보이며, 땅의 높이와 물체 위치는 그대로입니다. 높이가 처음 들어오면 {c:terrainView} 창이 함께 열립니다. 자세한 보기 방법은 [지형 보기·등고선](help:site-terrain-view)에 있습니다.
-- 나중에 건설 지역을 다시 정해도 지어 둔 물체는 땅 위 제자리에 남고, [평탄화](help:site-grade)와 물 높이도 그대로 남습니다. 도로·교량·터널 같은 토목 구조물은 새 땅에 저절로 다시 맞춰집니다.
-
-- 영역 밖에 놓인 물체를 고르면 물체 옆의 작은 단추 줄에 {c:bringInside} 단추가 나옵니다. 누르면 가까운 빈자리로 옮겨 줍니다. 아무것도 고르지 않고 실행하면 영역 밖의 물체 모두가 대상입니다.
-
-## 자주 하는 실수
-
-- {t:site.confirm}가 눌리지 않습니다. 지도에 사각형을 먼저 그려야 하고, 브이월드에 연결되어 있어야 합니다. 연결이 안 되면 {t:site.retry}을 누르거나 {t:site.other}을 씁니다.
-- 새 영역 밖에 물체가 남는다는 알림이 뜹니다. 모두 들어갈 수 있으면 {t:site.bring}가 나오며, 누르면 배치를 유지한 채 물체 전체가 새 영역 가운데로 옮겨집니다. 들어갈 수 없으면 {t:site.bring}는 없고 {t:site.grow}를 누르면 물체가 모두 들어가도록 영역이 커지고, {t:site.keep}를 누르면 그대로 정합니다.
-- 항공사진은 받았는데 땅이 평평합니다. 높이 자료를 받지 못한 경우입니다. 이 창을 다시 열어 영역을 다시 정하거나 {t:hs.title}에서 높이 파일을 가져옵니다.
-- 높이 파일이 땅과 겹치지 않는다고 나옵니다. {t:tf.coords}가 파일과 맞지 않는 경우가 많습니다. 다른 좌표계를 선택하거나 {t:tf.centre}를 선택합니다.
-- Google 지도 화면을 찍은 사진은 쓸 수 없습니다. 브이월드 지도나 직접 찍은 사진만 씁니다.
+`,Ye=`---\r
+id: site-map\r
+title: 건설 지역 정하기\r
+분류: 땅과 대지\r
+난이도: 기초\r
+workspace: 3D 건설\r
+keywords: 건설 지역, 지역 정하, 지도, 위치, 주소, 우리 학교, 동네, 항공사진, 행정구역, 검색, map, location, address, aerial, region, 건설지역, 공사할 땅, 땅 고르기, 위성사진, 브이월드, 인증키, 높이 자료, 지형, 높이 파일, 수치표고모델, 시도, 시군구, 읍면동, vworld, site location, terrain, height file\r
+commands: siteMap, terrainView, grade, bringInside\r
+howto: siteMap\r
+context: siteMap\r
+order: 10\r
+---\r
+\r
+## 무엇\r
+\r
+3D 건설에서 모든 작업이 놓일 땅(건설 지역)을 지도에서 사각형으로 선택하는 창입니다. 선택한 범위의 항공사진과 땅 높이(지형)가 문서에 들어오고, 그 위에 대지·건물·토목 구조물을 만듭니다.\r
+\r
+## 하는 순서\r
+\r
+1. {m:siteMap} 단추를 누릅니다.\r
+2. 주소나 장소 이름으로 찾거나, {t:site.region0} → {t:site.region1} → {t:site.region2} 순서로 선택합니다.\r
+3. 지도를 끌어 이동하고, 공사할 땅을 사각형으로 끌어 그립니다.\r
+4. {t:site.confirm}를 누르면 항공사진과 땅 높이가 들어옵니다.\r
+5. 항공사진을 보려면 브이월드 인증키(무료)가 필요합니다: {t:site.openSettings}.\r
+\r
+## 팁\r
+\r
+- 땅이 아직 없는 문서로 3D 건설에 들어가면 이 창이 저절로 열립니다. 그냥 닫으면 지도 없이 50 × 50 m 평평한 땅에서 시작합니다.\r
+- 찾기 결과를 누르면 지도가 그곳으로 이동됩니다. 행정구역 목록은 선택할 때마다 지도를 그 지역으로 이동하고 다음 목록을 채웁니다. {t:site.region3} 목록은 리가 있는 곳에서만 보입니다.\r
+- 지도는 끌어서 이동하고 마우스 휠이나 {t:site.zoomIn}·{t:site.zoomOut} 단추로 확대·축소합니다.\r
+- 사각형을 그린 뒤에는 모서리·변을 끌어 크기를, 안쪽을 끌어 위치를 바꿉니다. 처음부터 다시 그리려면 {t:site.redraw}를 누릅니다.\r
+- 오른쪽의 {t:opt.sideW}·{t:opt.sideH} 칸에 길이를 직접 입력해도 사각형이 그 크기로 바뀝니다. 한 변은 5 m 이상이고, 가장 긴 변은 기본 2000 m입니다. 더 넓은 땅이 필요하면 환경 설정의 {t:set.siteMax}를 늘립니다(컴퓨터 메모리에 따라 한도가 정해집니다).\r
+- {t:hs.title}는 {t:hs.auto}이면 공개 높이 자료(약 30 m 간격)를 함께 받습니다. 더 정밀한 자료(.asc 격자, x y z 점 목록)가 있으면 {t:hs.file}를 선택하고 {t:tf.coords}를 맞춥니다. 영역은 그대로 두고 높이만 바꾸려면 {t:hs.applyNow}를 누릅니다.\r
+- {t:tv.depth}는 땅 아래 흙덩이(지층 단면)를 얼마나 깊게 그릴지 정합니다(1 ~ 200 m, 기본 10 m).\r
+- 인증키가 없거나 인터넷이 막혀 있으면 {t:site.other}을 씁니다. {t:site.file}는 직접 찍었거나 써도 되는 사진과 그 실제 가로 길이로, {t:site.plain}은 가로·세로 길이만으로 땅을 만듭니다. {t:site.plain}을 누르면 창 위쪽의 {t:opt.sideW}·{t:opt.sideH} 칸이 그 땅의 크기가 되고, {t:site.plain} 바로 아래에 나오는 {t:site.confirm} 단추로 정합니다.\r
+- 인증키가 없을 때 지도 위에 보이는 {t:site.openSettings} 단추를 누르면 환경 설정의 지도 쪽이 열리고, 키를 받는 세 단계가 적혀 있습니다. 받은 키는 {t:set.vworldKey} 칸에 넣습니다.\r
+- 브이월드 이용약관에 따라 항공사진은 파일에 저장되지 않습니다. 파일에는 땅의 위치와 크기만 남고, 파일을 열 때 항공사진을 다시 받습니다. 인터넷이 없으면 사진 없이 흙·풀 색 땅으로 보이며, 땅의 높이와 물체 위치는 그대로입니다. 높이가 처음 들어오면 {c:terrainView} 창이 함께 열립니다. 자세한 보기 방법은 [지형 보기·등고선](help:site-terrain-view)에 있습니다.\r
+- 나중에 건설 지역을 다시 정해도 지어 둔 물체는 땅 위 제자리에 남고, [평탄화](help:site-grade)와 물 높이도 그대로 남습니다. 도로·교량·터널 같은 토목 구조물은 새 땅에 저절로 다시 맞춰집니다.\r
+\r
+- 영역 밖에 놓인 물체를 고르면 물체 옆의 작은 단추 줄에 {c:bringInside} 단추가 나옵니다. 누르면 가까운 빈자리로 옮겨 줍니다. 아무것도 고르지 않고 실행하면 영역 밖의 물체 모두가 대상입니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- {t:site.confirm}가 눌리지 않습니다. 지도에 사각형을 먼저 그려야 하고, 브이월드에 연결되어 있어야 합니다. 연결이 안 되면 {t:site.retry}을 누르거나 {t:site.other}을 씁니다.\r
+- 새 영역 밖에 물체가 남는다는 알림이 뜹니다. 모두 들어갈 수 있으면 {t:site.bring}가 나오며, 누르면 배치를 유지한 채 물체 전체가 새 영역 가운데로 옮겨집니다. 들어갈 수 없으면 {t:site.bring}는 없고 {t:site.grow}를 누르면 물체가 모두 들어가도록 영역이 커지고, {t:site.keep}를 누르면 그대로 정합니다.\r
+- 항공사진은 받았는데 땅이 평평합니다. 높이 자료를 받지 못한 경우입니다. 이 창을 다시 열어 영역을 다시 정하거나 {t:hs.title}에서 높이 파일을 가져옵니다.\r
+- 높이 파일이 땅과 겹치지 않는다고 나옵니다. {t:tf.coords}가 파일과 맞지 않는 경우가 많습니다. 다른 좌표계를 선택하거나 {t:tf.centre}를 선택합니다.\r
+- Google 지도 화면을 찍은 사진은 쓸 수 없습니다. 브이월드 지도나 직접 찍은 사진만 씁니다.\r
 `,Xe=`---
 id: site-scope
 title: 작업 범위
@@ -4473,46 +4474,46 @@ order: 20
 - 항공사진이나 {t:tv.base}·{t:tv.cadastral}가 나오지 않습니다. 브이월드 인증키가 없거나 인터넷이 끊긴 경우입니다. 연결된 뒤 {t:tv.retry}를 누릅니다. 지도에서 정하지 않은 땅(사진 파일·평평한 땅)에는 가져온 사진만 깔 수 있습니다.
 - {c:dropGround}를 눌러도 아무것도 바뀌지 않습니다. 물체를 먼저 선택해야 합니다.
 - 경사진 땅에서 큰 물체를 내려놓으면 한쪽이 땅에 묻히거나 뜹니다. 물체 가운데 아래 한 점의 높이에 맞추기 때문입니다. 큰 건물은 먼저 [평탄화](help:site-grade)합니다.
-`,Qe=`---
-id: site-underlay
-title: 밑그림으로 대지·건물 외곽선 만들기
-분류: 땅과 대지
-난이도: 중급
-workspace: 3D 건설
-keywords: 밑그림, 3D 건설 밑그림, 도면 사진, 배치도, 평면도 사진, 사진으로 대지 만들기, 사진으로 외곽선, 대지로 만들기, 건물 외곽선으로 만들기, 그림으로 대지, 그림에서 영역 선택, 색 찍기, 허용 범위, 밝기 경계, 이어진 곳만, 선택 반전, 부드럽게, 단순화, 직각 정리, 안티 앨리어싱, 그림 넣기, 대지 위에 그림, underlay, image to site, image to outline, trace site, trace building, site from picture, tolerance, threshold
-commands: underlayMenu, archUnderlay, imageToSite, imageToOutline
-context: underlayMenu, archUnderlay, imageToSite, imageToOutline
-order: 55
----
-
-## 무엇
-
-그림 파일(배치도나 평면도 사진)을 대지나 층 바닥에 평평하게 깔고, 그림에서 클릭한 영역의 테두리로 대지나 건물 외곽선을 만드는 도구입니다. 그림은 {t:cmd.archUnderlay}으로 깔아 따라 그릴 수도 있습니다.
-
-## 하는 순서
-
-1. 3D 건설에서 {m:underlayMenu}의 목록을 열고 {c:imageToSite}를 선택합니다. 건물 외곽선은 {c:imageToOutline}입니다.
-2. {t:img.olStepPic} 단계에서 {t:img.olNewPic}로 그림 파일을 고르거나, {t:img.olPicList}에서 {t:img.olUsePic}를 누릅니다. 건물 외곽선은 먼저 건물을 넣을 대지를 클릭합니다.
-3. {t:img.olStepRegion} 단계에서 그림의 원하는 영역을 클릭합니다. 영역은 그림 위에 색이 칠해지고 테두리가 그려집니다. Shift를 누르고 클릭하면 영역이 더해집니다.
-4. 필요하면 다듬기 설정을 바꿉니다. 영역이 마음에 들면 Enter를 눌러 만듭니다.
-
-## 팁
-
-- {t:img.olBy}이 {t:img.olByColor}이면 클릭한 곳의 색과 비슷한 색을 {t:img.olTolerance}만큼 같은 영역으로 봅니다. {t:img.olContiguous}을 켜면 클릭한 곳과 이어진 부분만, 끄면 그림 전체에서 비슷한 색을 모두 고릅니다.
-- {t:img.olByLight}를 선택하면 {t:img.olThreshold}보다 어두운지 밝은지로 정하고, 클릭한 곳과 같은 쪽을 고릅니다.
-- {t:img.olInvert}은 선택한 영역의 바깥을 고릅니다.
-- {t:img.smooth}는 테두리의 계단을 펴고, {t:img.olSimplify}는 점 수를 줄입니다. {t:img.olSquare}는 90°에서 5° 안으로 벗어난 모서리를 정확한 직각으로 맞추고, 그림의 가로세로와 거의 나란한 변은 나란하게 맞춥니다. 건물 평면에 알맞습니다.
-- {t:img.antiAlias}을 켜면 경계를 픽셀 사이까지 계산해 계단 없이 땁니다.
-- 그림의 투명도, 밝기, 대비 같은 보기 설정도 같은 창에서 바꿉니다. 바꿀 때마다 되돌리기 한 단계입니다.
-- 그림의 실제 크기가 정해져 있어야 외곽선이 실제 크기로 만들어집니다. 길이로 크기를 정하는 방법은 [밑그림](help:obj-image-underlay)에서 같습니다.
-- 건물 외곽선은 대지 밖으로 나간 부분이 있으면 대지 안만 만들고 알려 줍니다. 대지와 겹치지 않으면 만들지 않습니다. 대지가 먼저 없으면 {t:img.olNoSite}라는 알림이 뜹니다.
-- 3D 건설에서만 쓸 수 있습니다. 3D 물체의 밑그림은 [밑그림](help:obj-image-underlay)을 봅니다.
-
-## 자주 하는 실수
-
-- {t:img.olNone}라는 알림이 뜹니다. 클릭한 곳이 영역으로 잡히지 않았습니다. {t:img.olTolerance}를 늘리거나 다른 곳을 클릭합니다.
-- {t:img.olOutside}라는 알림이 뜹니다. 그림 안쪽을 클릭합니다.
-- {t:img.olNotSite}라는 알림이 뜹니다. 건물 외곽선은 대지 안을 클릭해 대지를 먼저 고릅니다.
+`,Qe=`---\r
+id: site-underlay\r
+title: 밑그림으로 대지·건물 외곽선 만들기\r
+분류: 땅과 대지\r
+난이도: 중급\r
+workspace: 3D 건설\r
+keywords: 밑그림, 3D 건설 밑그림, 도면 사진, 배치도, 평면도 사진, 사진으로 대지 만들기, 사진으로 외곽선, 대지로 만들기, 건물 외곽선으로 만들기, 그림으로 대지, 그림에서 영역 선택, 색 찍기, 허용 범위, 밝기 경계, 이어진 곳만, 선택 반전, 부드럽게, 단순화, 직각 정리, 안티 앨리어싱, 그림 넣기, 대지 위에 그림, underlay, image to site, image to outline, trace site, trace building, site from picture, tolerance, threshold\r
+commands: underlayMenu, archUnderlay, imageToSite, imageToOutline\r
+context: underlayMenu, archUnderlay, imageToSite, imageToOutline\r
+order: 55\r
+---\r
+\r
+## 무엇\r
+\r
+그림 파일(배치도나 평면도 사진)을 대지나 층 바닥에 평평하게 깔고, 그림에서 클릭한 영역의 테두리로 대지나 건물 외곽선을 만드는 도구입니다. 그림은 {t:cmd.archUnderlay}으로 깔아 따라 그릴 수도 있습니다.\r
+\r
+## 하는 순서\r
+\r
+1. 3D 건설에서 {m:underlayMenu}의 목록을 열고 {c:imageToSite}를 선택합니다. 건물 외곽선은 {c:imageToOutline}입니다.\r
+2. {t:img.olStepPic} 단계에서 {t:img.olNewPic}로 그림 파일을 고르거나, {t:img.olPicList}에서 {t:img.olUsePic}를 누릅니다. 건물 외곽선은 먼저 건물을 넣을 대지를 클릭합니다.\r
+3. {t:img.olStepRegion} 단계에서 그림의 원하는 영역을 클릭합니다. 영역은 그림 위에 색이 칠해지고 테두리가 그려집니다. Shift를 누르고 클릭하면 영역이 더해집니다.\r
+4. 필요하면 다듬기 설정을 바꿉니다. 영역이 마음에 들면 Enter를 눌러 만듭니다.\r
+\r
+## 팁\r
+\r
+- {t:img.olBy}이 {t:img.olByColor}이면 클릭한 곳의 색과 비슷한 색을 {t:img.olTolerance}만큼 같은 영역으로 봅니다. {t:img.olContiguous}을 켜면 클릭한 곳과 이어진 부분만, 끄면 그림 전체에서 비슷한 색을 모두 고릅니다.\r
+- {t:img.olByLight}를 선택하면 {t:img.olThreshold}보다 어두운지 밝은지로 정하고, 클릭한 곳과 같은 쪽을 고릅니다.\r
+- {t:img.olInvert}은 선택한 영역의 바깥을 고릅니다.\r
+- {t:img.smooth}는 테두리의 계단을 펴고, {t:img.olSimplify}는 점 수를 줄입니다. {t:img.olSquare}는 90°에서 5° 안으로 벗어난 모서리를 정확한 직각으로 맞추고, 그림의 가로세로와 거의 나란한 변은 나란하게 맞춥니다. 건물 평면에 알맞습니다.\r
+- {t:img.antiAlias}을 켜면 경계를 픽셀 사이까지 계산해 계단 없이 땁니다.\r
+- 그림의 투명도, 밝기, 대비 같은 보기 설정도 같은 창에서 바꿉니다. 바꿀 때마다 되돌리기 한 단계입니다.\r
+- 그림의 실제 크기가 정해져 있어야 외곽선이 실제 크기로 만들어집니다. 길이로 크기를 정하는 방법은 [밑그림](help:obj-image-underlay)에서 같습니다.\r
+- 건물 외곽선은 대지 밖으로 나간 부분이 있으면 대지 안만 만들고 알려 줍니다. 대지와 겹치지 않으면 만들지 않습니다. 대지가 먼저 없으면 {t:img.olNoSite}라는 알림이 뜹니다.\r
+- 3D 건설에서만 쓸 수 있습니다. 3D 물체의 밑그림은 [밑그림](help:obj-image-underlay)을 봅니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- {t:img.olNone}라는 알림이 뜹니다. 클릭한 곳이 영역으로 잡히지 않았습니다. {t:img.olTolerance}를 늘리거나 다른 곳을 클릭합니다.\r
+- {t:img.olOutside}라는 알림이 뜹니다. 그림 안쪽을 클릭합니다.\r
+- {t:img.olNotSite}라는 알림이 뜹니다. 건물 외곽선은 대지 안을 클릭해 대지를 먼저 고릅니다.\r
 `,$e=`---
 id: arch-ceiling
 title: 천장·천장 보기·위 잘라 보기
@@ -5206,51 +5207,51 @@ order: 30
 - 점이 3개보다 적거나 너무 작은 외곽선은 정해지지 않습니다.
 - {t:ol.clear} 단추를 누르면 그 층의 자동 바닥판도 함께 삭제됩니다.
 - 그리는 도중에 작업 층을 바꾸면 찍던 점이 사라지고 새 층의 외곽선으로 바뀝니다.
-`,mt=`---
-id: build-quake-model
-title: 모형 탭과 모형 내진 구조물
-분류: 건물 세우기
-난이도: 중급
-workspace: 3D 건설
-keywords: 모형 내진 구조물, 모형 내진, 내진 구조물, 내진, 내진 설계, 지진, 흔들림, 지진 모형, 모형 탭, 모형 메뉴, 모형, 기초판, 층 바닥, 카프라, 보강재, 빨대, 수수깡, 고무줄, 면끈, 쇠구슬, 서랍 레일, 리니어 가이드, 끈 잇기, 재료 수량, 재료 금액, 수량 금액, 수행평가, 모형 만들기, 건물 모형, quake, seismic, earthquake, model tab, quake model, kapla, straw, string, bill, cost, kit
-commands: quakeParts, move, align, drop, measure
-howto: quakeParts
-context: quakeParts
-order: 110
----
-
-## 무엇
-
-빨대, 카프라, 보강재 같은 재료로 지진에 버티는 작은 건물 모형을 설계하는 도구입니다. 재료는 실제 크기(mm)로 놓이고, 재료별 수량과 금액이 표로 나옵니다. 모형은 건물과 섞이지 않도록 3D 건설의 모형 전용 탭에서 다룹니다.
-
-## 하는 순서
-
-1. 3D 건설의 메뉴 줄에서 {t:quake.tab} 탭을 누르고 {m:quakeParts}을 누릅니다. 모형 탭이 없으면 탭 막대 맨 끝에 만들어지고 그 탭으로 이동합니다.
-2. 물체 창 옆에 열린 부품 목록에서 놓을 재료 줄을 누릅니다. 줄은 {t:quake.group.board}, {t:quake.group.rod}, {t:quake.group.tie}, {t:quake.group.weight} 묶음으로 나뉘어 있습니다.
-3. 3D 화면에서 놓을 곳을 클릭합니다. R은 90° 회전, T는 눕히기·세우기, 끝내려면 Esc입니다. 막대 재료는 L 키로 두 점을 잇는 방식으로 바꿀 수 있습니다.
-4. 끈과 고무줄은 두 점을 차례로 클릭해 잇습니다. 먼 점을 이으면 이어 쓴 개수로 셉니다.
-5. 속성 창 옆의 {t:car.panel.bill} 표에서 재료별 수량과 금액을 확인합니다.
-
-## 팁
-
-- 재료는 {t:quake.item.base.board}, {t:quake.item.floorBoard.sheet}, {t:quake.item.kapla.block}, {t:quake.item.stiffener.strip}, 여러 종류의 빨대, {t:quake.item.sorghum.stick}, 고무줄, {t:quake.item.cotton.string}, {t:quake.item.ball.10}, {t:quake.item.rail.246}입니다.
-- {t:car.panel.bill} 표는 재료마다 {t:car.panel.used}, {t:car.panel.need}, {t:car.panel.cost}을 보여 주고 맨 아래에 {t:car.panel.total}를 보여 줍니다. 모형 탭의 재료만 셉니다.
-- 부품 목록 맨 아래의 {t:car.edit.title}에서 재료의 {t:car.edit.price}, {t:car.edit.free}, 크기를 바꿀 수 있습니다. 같은 칸 구성은 [모형자동차 부품](help:obj-car-parts)과 같습니다.
-- 모형 탭은 mm 단위이고 0.5 mm 간격으로 움직입니다. 땅과 지형, 층은 보이지 않고 모형 전용 바닥판(600 mm, 칸 10 mm)이 부품 범위에 맞춰 깔립니다. 작업 높이는 0입니다.
-- 모형 탭에는 땅, 지형, 층이 없고 건물의 층 조작에 모형이 섞이지 않습니다. 이동, 정렬, 바닥에 놓기, 측정은 모형 탭에서도 씁니다. 메뉴의 {t:quake.tab} 탭에 이 도구들이 함께 있습니다.
-- 건물 전용 도구를 쓰면 건물 탭으로 돌아가 실행됩니다. 모형 탭을 지우면 그 안의 부품도 함께 사라지므로, 부품이 있으면 확인 창이 먼저 뜹니다.
-- 모형 탭은 건물 탭과 되돌리기 기록이 따로입니다. 건물 쪽 작업을 되돌려도 모형은 그대로입니다.
-- 모형 탭은 맨 앞에 둘 수 없고 항상 맨 끝에 있습니다. 탭이 20개로 가득 차면 {t:quake.tabFull}라는 알림이 뜹니다. 안 쓰는 탭을 지웁니다.
-- 선 모양 재료(보강재, 빨대, 수수깡, 고무줄, 면끈, 카프라)끼리는 겹쳐 놓을 수 있습니다. 판, 쇠구슬, 서랍 레일과는 겹칠 수 없습니다.
-- 처음 놓은 모형 부품이 작아 보이면 화면이 그 부품에 자동으로 맞춰집니다. 아니면 {c:fitSel} 단추로 선택한 부품에 맞춥니다.
-- 탭 다루기는 [탭](help:start-tabs)을 봅니다.
-
-## 자주 하는 실수
-
-- 부품이 건물 쪽에 놓입니다. 모형 탭이 아닌 탭에서 도구를 열었는지 확인합니다. 모형 도구는 모형 탭으로 이동해서 놓습니다.
-- {t:quake.tabFull}가 뜹니다. 탭을 지워 자리를 만든 뒤 다시 합니다.
-- 재료가 겹친다는 문구가 나옵니다. 판, 쇠구슬, 서랍 레일과 닿는 곳은 맞닿게만 놓고 겹치지 않게 옮깁니다.
-- 수량 표가 비어 있습니다. 모형 탭에서 재료를 놓아야 수량이 나옵니다.
+`,mt=`---\r
+id: build-quake-model\r
+title: 모형 탭과 모형 내진 구조물\r
+분류: 건물 세우기\r
+난이도: 중급\r
+workspace: 3D 건설\r
+keywords: 모형 내진 구조물, 모형 내진, 내진 구조물, 내진, 내진 설계, 지진, 흔들림, 지진 모형, 모형 탭, 모형 메뉴, 모형, 기초판, 층 바닥, 카프라, 보강재, 빨대, 수수깡, 고무줄, 면끈, 쇠구슬, 서랍 레일, 리니어 가이드, 끈 잇기, 재료 수량, 재료 금액, 수량 금액, 수행평가, 모형 만들기, 건물 모형, quake, seismic, earthquake, model tab, quake model, kapla, straw, string, bill, cost, kit\r
+commands: quakeParts, move, align, drop, measure\r
+howto: quakeParts\r
+context: quakeParts\r
+order: 110\r
+---\r
+\r
+## 무엇\r
+\r
+빨대, 카프라, 보강재 같은 재료로 지진에 버티는 작은 건물 모형을 설계하는 도구입니다. 재료는 실제 크기(mm)로 놓이고, 재료별 수량과 금액이 표로 나옵니다. 모형은 건물과 섞이지 않도록 3D 건설의 모형 전용 탭에서 다룹니다.\r
+\r
+## 하는 순서\r
+\r
+1. 3D 건설의 메뉴 줄에서 {t:quake.tab} 탭을 누르고 {m:quakeParts}을 누릅니다. 모형 탭이 없으면 탭 막대 맨 끝에 만들어지고 그 탭으로 이동합니다.\r
+2. 물체 창 옆에 열린 부품 목록에서 놓을 재료 줄을 누릅니다. 줄은 {t:quake.group.board}, {t:quake.group.rod}, {t:quake.group.tie}, {t:quake.group.weight} 묶음으로 나뉘어 있습니다.\r
+3. 3D 화면에서 놓을 곳을 클릭합니다. R은 90° 회전, T는 눕히기·세우기, 끝내려면 Esc입니다. 막대 재료는 L 키로 두 점을 잇는 방식으로 바꿀 수 있습니다.\r
+4. 끈과 고무줄은 두 점을 차례로 클릭해 잇습니다. 먼 점을 이으면 이어 쓴 개수로 셉니다.\r
+5. 속성 창 옆의 {t:car.panel.bill} 표에서 재료별 수량과 금액을 확인합니다.\r
+\r
+## 팁\r
+\r
+- 재료는 {t:quake.item.base.board}, {t:quake.item.floorBoard.sheet}, {t:quake.item.kapla.block}, {t:quake.item.stiffener.strip}, 여러 종류의 빨대, {t:quake.item.sorghum.stick}, 고무줄, {t:quake.item.cotton.string}, {t:quake.item.ball.10}, {t:quake.item.rail.246}입니다.\r
+- {t:car.panel.bill} 표는 재료마다 {t:car.panel.used}, {t:car.panel.need}, {t:car.panel.cost}을 보여 주고 맨 아래에 {t:car.panel.total}를 보여 줍니다. 모형 탭의 재료만 셉니다.\r
+- 부품 목록 맨 아래의 {t:car.edit.title}에서 재료의 {t:car.edit.price}, {t:car.edit.free}, 크기를 바꿀 수 있습니다. 같은 칸 구성은 [모형자동차 부품](help:obj-car-parts)과 같습니다.\r
+- 모형 탭은 mm 단위이고 0.5 mm 간격으로 움직입니다. 땅과 지형, 층은 보이지 않고 모형 전용 바닥판(600 mm, 칸 10 mm)이 부품 범위에 맞춰 깔립니다. 작업 높이는 0입니다.\r
+- 모형 탭에는 땅, 지형, 층이 없고 건물의 층 조작에 모형이 섞이지 않습니다. 이동, 정렬, 바닥에 놓기, 측정은 모형 탭에서도 씁니다. 메뉴의 {t:quake.tab} 탭에 이 도구들이 함께 있습니다.\r
+- 건물 전용 도구를 쓰면 건물 탭으로 돌아가 실행됩니다. 모형 탭을 지우면 그 안의 부품도 함께 사라지므로, 부품이 있으면 확인 창이 먼저 뜹니다.\r
+- 모형 탭은 건물 탭과 되돌리기 기록이 따로입니다. 건물 쪽 작업을 되돌려도 모형은 그대로입니다.\r
+- 모형 탭은 맨 앞에 둘 수 없고 항상 맨 끝에 있습니다. 탭이 20개로 가득 차면 {t:quake.tabFull}라는 알림이 뜹니다. 안 쓰는 탭을 지웁니다.\r
+- 선 모양 재료(보강재, 빨대, 수수깡, 고무줄, 면끈, 카프라)끼리는 겹쳐 놓을 수 있습니다. 판, 쇠구슬, 서랍 레일과는 겹칠 수 없습니다.\r
+- 처음 놓은 모형 부품이 작아 보이면 화면이 그 부품에 자동으로 맞춰집니다. 아니면 {c:fitSel} 단추로 선택한 부품에 맞춥니다.\r
+- 탭 다루기는 [탭](help:start-tabs)을 봅니다.\r
+\r
+## 자주 하는 실수\r
+\r
+- 부품이 건물 쪽에 놓입니다. 모형 탭이 아닌 탭에서 도구를 열었는지 확인합니다. 모형 도구는 모형 탭으로 이동해서 놓습니다.\r
+- {t:quake.tabFull}가 뜹니다. 탭을 지워 자리를 만든 뒤 다시 합니다.\r
+- 재료가 겹친다는 문구가 나옵니다. 판, 쇠구슬, 서랍 레일과 닿는 곳은 맞닿게만 놓고 겹치지 않게 옮깁니다.\r
+- 수량 표가 비어 있습니다. 모형 탭에서 재료를 놓아야 수량이 나옵니다.\r
 `,ht=`---
 id: arch-railing
 title: 난간 세우기
@@ -8506,52 +8507,52 @@ The {t:level.basic} | {t:level.advanced} switch at the right of the menu bar set
 - If a menu described in the help does not have the tool, check whether the {t:level.basic} menus are on. At {t:level.basic} the same tool can be on another tab.
 - If a tool window lacks an option, click {t:ac.advanced} to open the folded options.
 - Switching to {t:level.advanced} does not change your objects. Only the menus and tool windows change.
-`,Fn=`---
-id: start-modes
-title: 3D Object and 3D Building
-분류: 시작하기
-난이도: 기초
-workspace: 공통
-keywords: mode, modes, switch mode, kind of work, 3D object, 3D building, object modeling, building modeling, architecture, building, 3D print, start screen, home, new, new file, new document
-commands: home, new, sendToBuilding
-context: home, new
-order: 20
----
-
-## What
-
-NukCAD has two kinds of work. {t:mode.print} makes hand-sized objects in millimetres; {t:mode.arch} puts buildings and civil works on land from a map, in metres.
-
-## Steps
-
-1. On the start screen, click the {t:start.print} or the {t:start.arch} card.
-2. To go to the other kind while working, click the {t:mode.short.print} | {t:mode.short.arch} switch at the right of the menu bar.
-3. Both pieces of work stay open when you switch. Click again to come back to where you were: the level and work scope, {t:ab.allLevels}, the hidden levels, the grid step and the camera come back as you left them.
-4. To start an empty document of the same kind, use {c:new} ({k:new}).
-5. To go back to the start screen, click the NukCAD button at the top left, then {c:home}.
-
-## Tips
-
-| | {t:mode.short.print} | {t:mode.short.arch} |
-|---|---|---|
-| Unit | mm | m |
-| Size | up to 2,000 mm | 2 m and larger |
-| Menus | {t:group.transform}, {t:group.primitives}, {t:group.sketch}, {t:group.modify}, {t:group.parts} … | {t:group.site}, {t:group.civil}, {t:group.build}, {t:lib.group}, {t:flow.group.finish}, {t:archui.tab.model} |
-| Floor grid | the printer plate (200 × 200 mm by default) | the site, or a 100 × 100 m plate without one |
-| Main result | STL and 3MF for 3D printing, technical drawings | floor plans and elevations, scaled-down 3D prints |
-
-- To take an object from 3D Object into 3D Building, use the {c:sendToBuilding} button on the menu bar: [Send to Building](help:more-send-to-building).
-- In 3D Building, double-click a door, window or piece of furniture to edit that object alone in 3D Object (you are asked first).
-- The start screen shows a {t:start.recent} block (the last 10 files you opened, in 2 columns) and an {t:start.saves} block (recovery copies of unsaved work). Click a recent file card to open it again; a file on this PC is marked {t:recent.local}. A file on the assignment server opens only while you are logged in to that server with that account. Click an autosave card (tooltip {t:start.recoverOpen}) to bring the work back, or its × to discard it: [saving](help:start-save). On a PC installed for students the start screen has neither block; open the recovery copies from {t:cmd.autosaves} in the NukCAD menu.
-- The {c:open} button under the cards opens a file directly. A 3D Building file opens in 3D Building.
-- For typing sizes and units, see [units and sizes](help:start-units).
-
-## Common mistakes
-
-- {c:home} closes both pieces of work. If there are unsaved changes you are asked first. Save what you need before going there.
-- The switch does not move objects. To put a 3D Object part into a building, use {c:sendToBuilding}.
-- Saving writes only the work you are looking at. To keep both, save each one.
-- In 3D Building a plain number is in metres. Type 30 cm as \`0.3\` or \`30cm\`.
+`,Fn=`---\r
+id: start-modes\r
+title: 3D Object and 3D Building\r
+분류: 시작하기\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: mode, modes, switch mode, kind of work, 3D object, 3D building, object modeling, building modeling, architecture, building, 3D print, start screen, home, new, new file, new document\r
+commands: home, new, sendToBuilding\r
+context: home, new\r
+order: 20\r
+---\r
+\r
+## What\r
+\r
+NukCAD has two kinds of work. {t:mode.print} makes hand-sized objects in millimetres; {t:mode.arch} puts buildings and civil works on land from a map, in metres.\r
+\r
+## Steps\r
+\r
+1. On the start screen, click the {t:start.print} or the {t:start.arch} card.\r
+2. To go to the other kind while working, click the {t:mode.short.print} | {t:mode.short.arch} switch at the right of the menu bar.\r
+3. Both pieces of work stay open when you switch. Click again to come back to where you were: the level and work scope, {t:ab.allLevels}, the hidden levels, the grid step and the camera come back as you left them.\r
+4. To start an empty document of the same kind, use {c:new} ({k:new}).\r
+5. To go back to the start screen, click the NukCAD button at the top left, then {c:home}.\r
+\r
+## Tips\r
+\r
+| | {t:mode.short.print} | {t:mode.short.arch} |\r
+|---|---|---|\r
+| Unit | mm | m |\r
+| Size | up to 2,000 mm | 2 m and larger |\r
+| Menus | {t:group.transform}, {t:group.primitives}, {t:group.sketch}, {t:group.modify}, {t:group.parts} … | {t:group.site}, {t:group.civil}, {t:group.build}, {t:lib.group}, {t:flow.group.finish}, {t:archui.tab.model} |\r
+| Floor grid | the printer plate (200 × 200 mm by default) | the site, or a 100 × 100 m plate without one |\r
+| Main result | STL and 3MF for 3D printing, technical drawings | floor plans and elevations, scaled-down 3D prints |\r
+\r
+- To take an object from 3D Object into 3D Building, use the {c:sendToBuilding} button on the menu bar: [Send to Building](help:more-send-to-building).\r
+- In 3D Building, double-click a door, window or piece of furniture to edit that object alone in 3D Object (you are asked first).\r
+- The start screen shows a {t:start.recent} block (the last 10 files you opened, in 2 columns) and an {t:start.saves} block (recovery copies of unsaved work). Click a recent file card to open it again; a file on this PC is marked {t:recent.local}. A file on the assignment server opens only while you are logged in to that server with that account. Click an autosave card (tooltip {t:start.recoverOpen}) to bring the work back, or its × to discard it: [saving](help:start-save). On a PC installed for students the start screen has neither block; open the recovery copies from {t:cmd.autosaves} in the NukCAD menu.\r
+- The {c:open} button under the cards opens a file directly. A 3D Building file opens in 3D Building.\r
+- For typing sizes and units, see [units and sizes](help:start-units).\r
+\r
+## Common mistakes\r
+\r
+- {c:home} closes both pieces of work. If there are unsaved changes you are asked first. Save what you need before going there.\r
+- The switch does not move objects. To put a 3D Object part into a building, use {c:sendToBuilding}.\r
+- Saving writes only the work you are looking at. To keep both, save each one.\r
+- In 3D Building a plain number is in metres. Type 30 cm as \`0.3\` or \`30cm\`.\r
 `,In=`---
 id: start-new-window
 title: New and Open in a new window
@@ -8643,48 +8644,48 @@ Opens a NukCAD file you saved, or brings 3D and 2D files from other programs int
 - The web version cannot import DWG. Save it as DXF in the CAD program you used and import that.
 - Meshes with more than 3,000,000 triangles are not read. Reduce them in the program they came from.
 - If a file does not open, see [when a file does not open](help:faq-file-open).
-`,Rn=`---
-id: start-save
-title: Save
-분류: 시작하기
-난이도: 기초
-workspace: 공통
-keywords: save, save as, saving, save file, keep, copy, new name, where to save, nkx, autosave, recover, recovery, lost work, not saved, Ctrl+S, store, store my model, keep my work, save my work
-commands: save, saveAs, autosaves
-howto: save
-context: save, saveAs
-order: 40
----
-
-## What
-
-Saves your work as a NukCAD file (.nkx). When you open the file again, the objects and their steps come back and you can go on editing them.
-
-## Steps
-
-1. Press Ctrl+S, or click the NukCAD button at the top left → {c:save}.
-2. The first time, select a place and a name.
-3. To keep a separate copy use {c:saveAs} (Ctrl+Shift+S).
-
-## Tips
-
-- The save button right next to the NukCAD button on the menu bar does the same.
-- After the first save, {k:save} writes over the same file each time. A message with the file name confirms it.
-- A • after the file name on the NukCAD button means there are unsaved changes.
-- New work that has no name yet is offered a name such as \`3D_Object_date_time\`.
-- The file keeps the view too: the camera's place, direction, projection and zoom, and in 3D Construction the level and work scope worked on and the time of day of the lighting. Opening the file brings them back. {c:otrack} (F11), {t:grid.ortho} (F8) and the grid snap are not saved. Only turning the view never makes changes to save.
-- In a browser that has no window for selecting where to save, the file goes to the downloads folder.
-- Save to a USB stick or a cloud drive folder to open the work on another computer: [open and import](help:start-open).
-- The {t:set.autosave} setting keeps a recovery copy of unsaved work on this computer, every 5 minutes by default. If the program closes suddenly, click the card in the {t:start.saves} block of the start screen (tooltip {t:start.recoverOpen}). On a PC installed for students, open it from {t:cmd.autosaves} in the NukCAD menu; recovery copies are kept for one hour only. Change the interval under {c:settings} → {t:set.options}. Work dropped on {c:new}, {c:open} or {c:home} loses its recovery copy too.
-- To recover or discard autosaved copies of unsaved work, use {c:autosaves} (on the command line \`autosaves\` or \`recover\`).
-- An STL for 3D printing is an export, not a save: [export and 3D printing](help:start-export).
-
-## Common mistakes
-
-- Do not rely on recovery copies. They stay on this computer only, and the oldest ones can be removed. Save your work to a file with {c:save}.
-- An STL alone cannot be edited step by step later. Save the work you want to change as .nkx.
-- Saving writes only the kind of work you are looking at. Save 3D Object and 3D Building work separately: [3D Object and 3D Building](help:start-modes).
-- Closing the save window saves nothing. If the • after the file name is still there, save again.
+`,Rn=`---\r
+id: start-save\r
+title: Save\r
+분류: 시작하기\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: save, save as, saving, save file, keep, copy, new name, where to save, nkx, autosave, recover, recovery, lost work, not saved, Ctrl+S, store, store my model, keep my work, save my work\r
+commands: save, saveAs, autosaves\r
+howto: save\r
+context: save, saveAs\r
+order: 40\r
+---\r
+\r
+## What\r
+\r
+Saves your work as a NukCAD file (.nkx). When you open the file again, the objects and their steps come back and you can go on editing them.\r
+\r
+## Steps\r
+\r
+1. Press Ctrl+S, or click the NukCAD button at the top left → {c:save}.\r
+2. The first time, select a place and a name.\r
+3. To keep a separate copy use {c:saveAs} (Ctrl+Shift+S).\r
+\r
+## Tips\r
+\r
+- The save button right next to the NukCAD button on the menu bar does the same.\r
+- After the first save, {k:save} writes over the same file each time. A message with the file name confirms it.\r
+- A • after the file name on the NukCAD button means there are unsaved changes.\r
+- New work that has no name yet is offered a name such as \`3D_Object_date_time\`.\r
+- The file keeps the view too: the camera's place, direction, projection and zoom, and in 3D Construction the level and work scope worked on and the time of day of the lighting. Opening the file brings them back. {c:otrack} (F11), {t:grid.ortho} (F8) and the grid snap are not saved. Only turning the view never makes changes to save.\r
+- In a browser that has no window for selecting where to save, the file goes to the downloads folder.\r
+- Save to a USB stick or a cloud drive folder to open the work on another computer: [open and import](help:start-open).\r
+- The {t:set.autosave} setting keeps a recovery copy of unsaved work on this computer, every 5 minutes by default. If the program closes suddenly, click the card in the {t:start.saves} block of the start screen (tooltip {t:start.recoverOpen}). On a PC installed for students, open it from {t:cmd.autosaves} in the NukCAD menu; recovery copies are kept for one hour only. Change the interval under {c:settings} → {t:set.options}. Work dropped on {c:new}, {c:open} or {c:home} loses its recovery copy too.\r
+- To recover or discard autosaved copies of unsaved work, use {c:autosaves} (on the command line \`autosaves\` or \`recover\`).\r
+- An STL for 3D printing is an export, not a save: [export and 3D printing](help:start-export).\r
+\r
+## Common mistakes\r
+\r
+- Do not rely on recovery copies. They stay on this computer only, and the oldest ones can be removed. Save your work to a file with {c:save}.\r
+- An STL alone cannot be edited step by step later. Save the work you want to change as .nkx.\r
+- Saving writes only the kind of work you are looking at. Save 3D Object and 3D Building work separately: [3D Object and 3D Building](help:start-modes).\r
+- Closing the save window saves nothing. If the • after the file name is still there, save again.\r
 `,zn=`---
 id: start-screen
 title: Screen layout
@@ -9059,57 +9060,57 @@ The kind of work sets the unit: {t:mode.short.print} uses mm and {t:mode.short.a
 - Units such as \`km\` or \`ft\` are not read. Use mm, cm, m or in.
 - There is no setting that changes mm to m. The kind of work sets the unit.
 - If an imported STL is about 10 or 25.4 times too big or too small, the file has another unit. Change the {t:imp.unit} while placing it.
-`,qn=`---
-id: start-view
-title: Moving the view
-분류: 시작하기
-난이도: 기초
-workspace: 공통
-keywords: move the cube, orbit cube position, orbit cube size, cube corner, roll 90, set home view, view, orbit, rotate view, turn view, pan, move view, zoom, zoom in, zoom out, wheel, mouse, right drag, middle button, orbit cube, home view, fit, fit all, zoom to selection, look at, front, top, side, isometric, direction, orthographic, perspective, projection, visual style, x-ray, wireframe, orbit centre, pivot, plan view, section, ceiling view, Alt+P, Alt+S, Alt+C
-commands: fit, fitSel, faceView, viewIso, viewTop, viewFront, viewRight, projection, visual, orbit, pan, zoomMode
-context: fit, fitSel, faceView, viewIso, viewTop, viewBottom, viewFront, viewBack, viewRight, viewLeft, projection, visual, orbit, pan, zoomMode
-order: 90
----
-
-## What
-
-Turn, move and zoom the 3D view to see your objects from the direction you want. Use the mouse, the orbit cube at the top right and the view bar below it. Changing the view never moves the objects.
-
-## Steps
-
-1. Drag with the right mouse button to orbit. The view turns about the point under the cursor where the drag starts, and a small mark shows that point.
-2. Drag with the middle button (the wheel) to pan; the point you grabbed stays under the cursor. A right drag with Shift or Ctrl held pans too.
-3. Roll the wheel to zoom in and out at the cursor.
-4. To fit every object in the view, press {k:fit} ({c:fit}) or double-click the middle button.
-5. Click a face, edge or corner of the orbit cube to turn the view to that direction. The house button beside the cube goes back to the {t:nav.home}.
-6. To fill the view with what is selected, click {c:fitSel} on the view bar; to look straight at a selected face, click {c:faceView}.
-
-## Tips
-
-- The view bar holds the {t:view.ortho} | {t:view.persp} switch, {c:pan}, {c:orbit}, {c:zoomMode}, the {t:nav.zoomTitle} (%), {c:fit}, {c:fitSel}, {c:faceView}, {c:visual}, {t:vis.menu}, {c:grid}, {c:dimInfo} and {c:screenshot}. In 3D Build it also holds {c:contours} and {c:cutAway}, and {c:terrainView} on the Advanced menus.
-- Orbit centre: with nothing under the cursor, the view turns about the middle of what is selected, then about the middle of the visible model. To always turn about the selected things, select {t:ux.set.pivot.selection} under {c:settings} → {t:set.options} → {t:ux.set.pivot}.
-- {c:faceView} asks you to click a face when none is selected. Flat and curved faces both work.
-- With the {c:pan}, {c:orbit} or {c:zoomMode} button on, a left drag does that action. Esc switches it off.
-- Click the {t:nav.zoomTitle} (%) to set it exactly with a slider or a number. 100% means the grid plate just fills the height of the view.
-- Type standard directions in the command line: \`top\` ({c:viewTop}), \`bottom\` ({c:viewBottom}), \`front\` ({c:viewFront}), \`back\` ({c:viewBack}), \`right\` ({c:viewRight}), \`left\` ({c:viewLeft}), \`iso\` ({c:viewIso}). Each also fits everything in the view.
-- With the {t:set.keymap.blender} or {t:set.keymap.fusion} shortcut style, the numpad turns the view: 7 top, 1 front, 3 right, with Ctrl the opposite side, 0 isometric, 5 toggles the projection, . fits the selection.
-- The {t:view.ortho} view shows sizes without distortion; the {t:view.persp} view looks as the eye sees. Set the one used at start under {c:settings} → {t:set.options} → {t:set.projection}.
-- {c:visual}: select {t:vis.shadedEdges}, {t:vis.shaded}, {t:vis.wire}, {t:vis.xrayEdges} or {t:vis.xray}. X-ray shows parts hidden inside.
-- Drag the orbit cube to orbit. Drag the move grip beside it to put the cube where you like; set down near a corner, it sticks to that corner, and set down away from the corners it stays there. In 3D Building the cube has north, east, south and west around it (north is +Y).
-- Right-click the orbit cube, or press and hold it on a phone or tablet, to open the {t:nav.cubeMenu}. In it choose {t:nav.homeView}, {c:fit}, {c:fitSel}, {t:nav.perspView} or {t:nav.orthoView}, and change the cube's corner and its size ({t:nav.size.small}, {t:nav.size.medium}, {t:nav.size.large}). {t:nav.cubeAnywhere} makes the cube follow the mouse and set down where you click; Esc or a right click cancels.
-- {t:nav.setHome} makes the direction you look from the home view. The house button beside the cube and the menu's {t:nav.homeView} then go back to it. {t:nav.resetHome} restores the first home view (an isometric view showing front, right and top). The isometric command ({c:viewIso}) does not change the home view and always uses the first isometric view.
-- While you look straight at a face, small triangle buttons appear around the cube that go to the neighbouring face above, below, left and right. The arrows at the cube's top right turn the view 90° clockwise or anticlockwise. Hovering over the cube shows the face, edge or corner you point at.
-- Change the cube size, the zoom per wheel notch and the orbit speed under {c:settings} → {t:set.options}: {t:set.cubeSize}, {t:set.wheelZoom}, {t:set.orbitSpeed}.
-- On a phone or tablet, drag with one finger to orbit, with two fingers to pan, and spread or pinch two fingers to zoom. Hold and release is the same as a right click: [Using your fingers](help:start-touch).
-- 3D Building has views that cut the building: {c:planView} ({k:planView}) cuts one level and looks from above, {c:archSection} ({k:archSection}) cuts the building upright and looks from the side, and {c:ceilingView} ({k:ceilingView}) looks up at one level's ceiling. Press the same key again or Esc to leave: [ceiling view and cut away](help:arch-ceiling).
-- In 3D Building, changing the work scope to another building or level moves the view so it is in sight. To stop this, switch off {t:ux.set.scopeFit} under {c:settings} → {t:set.options}.
-
-## Common mistakes
-
-- If your objects are out of sight, press {k:fit}. Hidden objects do not come back with it: [hide and show](help:start-hide), [when objects are not visible](help:faq-lost-view).
-- With the {c:pan} or {c:orbit} button left on, clicks do not select objects. Press Esc to switch it off.
-- A right click without dragging does not orbit: it opens a menu, or works as Enter in tools you keep using, such as lines and walls.
-- In the {t:view.persp} view lengths are hard to compare by eye. Use the {t:view.ortho} view when matching sizes.
+`,qn=`---\r
+id: start-view\r
+title: Moving the view\r
+분류: 시작하기\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: move the cube, orbit cube position, orbit cube size, cube corner, roll 90, set home view, view, orbit, rotate view, turn view, pan, move view, zoom, zoom in, zoom out, wheel, mouse, right drag, middle button, orbit cube, home view, fit, fit all, zoom to selection, look at, front, top, side, isometric, direction, orthographic, perspective, projection, visual style, x-ray, wireframe, orbit centre, pivot, plan view, section, ceiling view, Alt+P, Alt+S, Alt+C\r
+commands: fit, fitSel, faceView, viewIso, viewTop, viewFront, viewRight, projection, visual, orbit, pan, zoomMode\r
+context: fit, fitSel, faceView, viewIso, viewTop, viewBottom, viewFront, viewBack, viewRight, viewLeft, projection, visual, orbit, pan, zoomMode\r
+order: 90\r
+---\r
+\r
+## What\r
+\r
+Turn, move and zoom the 3D view to see your objects from the direction you want. Use the mouse, the orbit cube at the top right and the view bar below it. Changing the view never moves the objects.\r
+\r
+## Steps\r
+\r
+1. Drag with the right mouse button to orbit. The view turns about the point under the cursor where the drag starts, and a small mark shows that point.\r
+2. Drag with the middle button (the wheel) to pan; the point you grabbed stays under the cursor. A right drag with Shift or Ctrl held pans too.\r
+3. Roll the wheel to zoom in and out at the cursor.\r
+4. To fit every object in the view, press {k:fit} ({c:fit}) or double-click the middle button.\r
+5. Click a face, edge or corner of the orbit cube to turn the view to that direction. The house button beside the cube goes back to the {t:nav.home}.\r
+6. To fill the view with what is selected, click {c:fitSel} on the view bar; to look straight at a selected face, click {c:faceView}.\r
+\r
+## Tips\r
+\r
+- The view bar holds the {t:view.ortho} | {t:view.persp} switch, {c:pan}, {c:orbit}, {c:zoomMode}, the {t:nav.zoomTitle} (%), {c:fit}, {c:fitSel}, {c:faceView}, {c:visual}, {t:vis.menu}, {c:grid}, {c:dimInfo} and {c:screenshot}. In 3D Build it also holds {c:contours} and {c:cutAway}, and {c:terrainView} on the Advanced menus.\r
+- Orbit centre: with nothing under the cursor, the view turns about the middle of what is selected, then about the middle of the visible model. To always turn about the selected things, select {t:ux.set.pivot.selection} under {c:settings} → {t:set.options} → {t:ux.set.pivot}.\r
+- {c:faceView} asks you to click a face when none is selected. Flat and curved faces both work.\r
+- With the {c:pan}, {c:orbit} or {c:zoomMode} button on, a left drag does that action. Esc switches it off.\r
+- Click the {t:nav.zoomTitle} (%) to set it exactly with a slider or a number. 100% means the grid plate just fills the height of the view.\r
+- Type standard directions in the command line: \`top\` ({c:viewTop}), \`bottom\` ({c:viewBottom}), \`front\` ({c:viewFront}), \`back\` ({c:viewBack}), \`right\` ({c:viewRight}), \`left\` ({c:viewLeft}), \`iso\` ({c:viewIso}). Each also fits everything in the view.\r
+- With the {t:set.keymap.blender} or {t:set.keymap.fusion} shortcut style, the numpad turns the view: 7 top, 1 front, 3 right, with Ctrl the opposite side, 0 isometric, 5 toggles the projection, . fits the selection.\r
+- The {t:view.ortho} view shows sizes without distortion; the {t:view.persp} view looks as the eye sees. Set the one used at start under {c:settings} → {t:set.options} → {t:set.projection}.\r
+- {c:visual}: select {t:vis.shadedEdges}, {t:vis.shaded}, {t:vis.wire}, {t:vis.xrayEdges} or {t:vis.xray}. X-ray shows parts hidden inside.\r
+- Drag the orbit cube to orbit. Drag the move grip beside it to put the cube where you like; set down near a corner, it sticks to that corner, and set down away from the corners it stays there. In 3D Building the cube has north, east, south and west around it (north is +Y).\r
+- Right-click the orbit cube, or press and hold it on a phone or tablet, to open the {t:nav.cubeMenu}. In it choose {t:nav.homeView}, {c:fit}, {c:fitSel}, {t:nav.perspView} or {t:nav.orthoView}, and change the cube's corner and its size ({t:nav.size.small}, {t:nav.size.medium}, {t:nav.size.large}). {t:nav.cubeAnywhere} makes the cube follow the mouse and set down where you click; Esc or a right click cancels.\r
+- {t:nav.setHome} makes the direction you look from the home view. The house button beside the cube and the menu's {t:nav.homeView} then go back to it. {t:nav.resetHome} restores the first home view (an isometric view showing front, right and top). The isometric command ({c:viewIso}) does not change the home view and always uses the first isometric view.\r
+- While you look straight at a face, small triangle buttons appear around the cube that go to the neighbouring face above, below, left and right. The arrows at the cube's top right turn the view 90° clockwise or anticlockwise. Hovering over the cube shows the face, edge or corner you point at.\r
+- Change the cube size, the zoom per wheel notch and the orbit speed under {c:settings} → {t:set.options}: {t:set.cubeSize}, {t:set.wheelZoom}, {t:set.orbitSpeed}.\r
+- On a phone or tablet, drag with one finger to orbit, with two fingers to pan, and spread or pinch two fingers to zoom. Hold and release is the same as a right click: [Using your fingers](help:start-touch).\r
+- 3D Building has views that cut the building: {c:planView} ({k:planView}) cuts one level and looks from above, {c:archSection} ({k:archSection}) cuts the building upright and looks from the side, and {c:ceilingView} ({k:ceilingView}) looks up at one level's ceiling. Press the same key again or Esc to leave: [ceiling view and cut away](help:arch-ceiling).\r
+- In 3D Building, changing the work scope to another building or level moves the view so it is in sight. To stop this, switch off {t:ux.set.scopeFit} under {c:settings} → {t:set.options}.\r
+\r
+## Common mistakes\r
+\r
+- If your objects are out of sight, press {k:fit}. Hidden objects do not come back with it: [hide and show](help:start-hide), [when objects are not visible](help:faq-lost-view).\r
+- With the {c:pan} or {c:orbit} button left on, clicks do not select objects. Press Esc to switch it off.\r
+- A right click without dragging does not orbit: it opens a menu, or works as Enter in tools you keep using, such as lines and walls.\r
+- In the {t:view.persp} view lengths are hard to compare by eye. Use the {t:view.ortho} view when matching sizes.\r
 `,Jn=`---
 id: start-windows
 title: Working with windows
@@ -9336,44 +9337,44 @@ Place the materials of a model car (foam board, kapla, bolts and nuts, straws, s
 - A message says the gearbox shape data could not be received. Check your internet connection and place it again. The assembly window may show {t:gear.retry} for the same reason.
 - Resizing a part is refused. Each part allows only some sizes, so follow the message and change only the length or make it smaller.
 - Deleting a part used as a tool of Subtract is refused. For Subtract turn on {t:opt.keepTools}.
-`,$n=`---
-id: obj-chamfer
-title: Chamfer
-분류: 3D 물체 도구
-난이도: 기초
-workspace: 공통
-keywords: chamfer, bevel, bevel edges, cut corner, angled edge, slanted edge, chamfre, champher
-commands: chamfer, fillet, chamfer2d
-howto: chamfer
-context: chamfer
-order: 190
----
-
-## What
-
-Cuts the edges of a solid at a slant, the same distance back on both sides. Use it to take off sharp edges, or to widen an opening so a part slides in easily.
-
-## Steps
-
-1. Click {m:chamfer}.
-2. Click the edges to cut (several are fine).
-3. Drag the size arrow and let go, or type the size and press Enter.
-
-## Tips
-
-- The {t:opt.distance} field in the window is how far the cut goes back from the edge. It starts at 1 mm (0.1 m in 3D Building Modeling).
-- Clicking a selected edge again drops it, and Ctrl+Z drops the last edge selected.
-- If one object is selected when {c:chamfer} opens, the window has a button that selects all of its edges at once.
-- Select the object, click it again to select an edge (Shift: more edges), then click {c:chamfer}: the tool starts with those edges.
-- Letting go of the arrow only sets the value. Applying (Enter) ends the tool and closes its window. A click on empty space away from the object applies and ends the tool too.
-- A straight edge is checked, and if the result is wrong it is made another way, cutting away or filling edge by edge. If the body would still split in two or more, it is not applied.
-- For rounded edges use [Fillet](help:obj-fillet); for the corner between two lines in a sketch use {c:chamfer2d}.
-
-## Common mistakes
-
-- A distance that is too large gives the error {t:err.chamfer-failed} and nothing is applied. The arrow stops at half the object's thinnest size.
-- Clicking an edge of another object lets go of the earlier edges and starts again with that object. Select edges of one object at a time.
-- To take a chamfer back, press Ctrl+Z, or delete the chamfer step in the list of steps in the {c:toggleLeft} window.
+`,$n=`---\r
+id: obj-chamfer\r
+title: Chamfer\r
+분류: 3D 물체 도구\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: chamfer, bevel, bevel edges, cut corner, angled edge, slanted edge, chamfre, champher\r
+commands: chamfer, fillet, chamfer2d\r
+howto: chamfer\r
+context: chamfer\r
+order: 190\r
+---\r
+\r
+## What\r
+\r
+Cuts the edges of a solid at a slant, the same distance back on both sides. Use it to take off sharp edges, or to widen an opening so a part slides in easily.\r
+\r
+## Steps\r
+\r
+1. Click {m:chamfer}.\r
+2. Click the edges to cut (several are fine).\r
+3. Drag the size arrow and let go, or type the size and press Enter.\r
+\r
+## Tips\r
+\r
+- The {t:opt.distance} field in the window is how far the cut goes back from the edge. It starts at 1 mm (0.1 m in 3D Building Modeling).\r
+- Clicking a selected edge again drops it, and Ctrl+Z drops the last edge selected.\r
+- If one object is selected when {c:chamfer} opens, the window has a button that selects all of its edges at once.\r
+- Select the object, click it again to select an edge (Shift: more edges), then click {c:chamfer}: the tool starts with those edges.\r
+- Letting go of the arrow only sets the value. Applying (Enter) ends the tool and closes its window. A click on empty space away from the object applies and ends the tool too.\r
+- A straight edge is checked, and if the result is wrong it is made another way, cutting away or filling edge by edge. If the body would still split in two or more, it is not applied.\r
+- For rounded edges use [Fillet](help:obj-fillet); for the corner between two lines in a sketch use {c:chamfer2d}.\r
+\r
+## Common mistakes\r
+\r
+- A distance that is too large gives the error {t:err.chamfer-failed} and nothing is applied. The arrow stops at half the object's thinnest size.\r
+- Clicking an edge of another object lets go of the earlier edges and starts again with that object. Select edges of one object at a time.\r
+- To take a chamfer back, press Ctrl+Z, or delete the chamfer step in the list of steps in the {c:toggleLeft} window.\r
 `,er=`---
 id: obj-curve-edit
 title: Edit Curve
@@ -9419,52 +9420,52 @@ Reshapes a line by dragging its points and handles, like the direct selection to
 - Deleting points that would leave too few is refused; those points stay.
 - A curved road that bends more sharply than half its width is refused. Shorten the handles for a gentler curve.
 - Walls, roads and similar objects that have been tilted do not open in Edit Curve.
-`,tr=`---
-id: obj-dimension
-title: 2D dimensions
-분류: 3D 물체 도구
-난이도: 중급
-workspace: 공통
-keywords: dimension, dim, sketch dimension, driving dimension, length, diameter, radius, angle, arc length, ordinate, jogged radius, leader, note, reference dimension, dimension info, overall size, width depth height, dimention
-commands: dimension, dimArc, dimOrdinate, dimJogged, leader, dimInfo, annotate
-context: dimension, dimArc, dimOrdinate, dimJogged, leader, dimInfo
-order: 260
----
-
-## What
-
-Puts length, diameter, radius and angle dimensions on the lines, circles and arcs of a sketch. Typing a value into a dimension resizes the sketch to match. {c:dimInfo} shows the overall width, depth and height of the selected objects.
-
-## Steps
-
-1. Click {m:dimension}.
-2. Click the line, circle or arc of a sketch to dimension. If the sketch is not being edited, editing it starts.
-3. Click where the dimension line goes.
-4. Type the value you want right away and press Enter: the sketch is resized to match. Pressing Enter without a value keeps the size as it is.
-5. Go on with the next dimension, or press Esc to end the tool.
-
-## Tips
-
-- What you click decides the dimension: one line gives its length, a circle its diameter, an arc its radius, and two lines the angle between them. Clicking two points in turn (ends, middles, centres) gives the distance between them.
-- For lengths, select the direction in the window: {t:opt.aligned}, {t:opt.horizontal} or {t:opt.vertical}.
-- To change the value of a dimension later, double-click its text and type the new value.
-- For a dimension that only informs and never changes the sketch, switch on {t:ks.ref} in the window right after placing it. A length can also get the {t:ks.symSq} or {t:ks.symT} symbol in front.
-- The tabs at the top of the window give other dimensions.
-  - {t:tab.dimArc} ({c:dimArc}): click an arc to give its length.
-  - {t:tab.dimOrdinate} ({c:dimOrdinate}): click near the end or centre of a line, then move the cursor sideways for the Y value or up or down for the X value.
-  - {t:tab.dimJogged} ({c:dimJogged}): gives the radius of a large circle or arc with a jogged line.
-  - {t:tab.leader} ({c:leader}): click the arrow point, then where the text goes. Write the text in the {t:opt.text} field of the window.
-- Switch on {m:dimInfo} to see the width, depth and height of the selected objects in the view. Turn it off with the {t:tg.off} button of the {c:dimInfo} label shown in the view.
-- {c:dimArc}, {c:dimOrdinate}, {c:dimJogged}, {c:leader} and {c:dimInfo} are on the {t:level.advanced} menus. See [Basic and Advanced menus](help:start-level).
-- 2D Dimension and 3D Dimension differ. A 2D dimension sits in a sketch, and changing its value changes the sketch. A 3D dimension only shows a size on a 3D object and changes nothing. {c:dimension}, {c:dimArc}, {c:dimOrdinate}, {c:dimJogged} and {c:leader} are 2D; {c:annotate} is 3D.
-- To put dimensions on a 3D object itself, use [3D Dimension](help:obj-annotate); to only measure, use [Measure](help:obj-measure).
-
-## Common mistakes
-
-- The edges of a 3D object cannot be dimensioned with this tool. If {t:msg.clickSketchLine} appears, click a line of a sketch or use [3D Dimension](help:obj-annotate).
-- A reference dimension only shows the size, so its value cannot be changed.
-- Clicking something that does not fit the tab shows {t:msg.dimWrongKind}. For example, {c:dimArc} needs an arc.
-- Angle dimensions take only values above 0° and below 180°.
+`,tr=`---\r
+id: obj-dimension\r
+title: 2D dimensions\r
+분류: 3D 물체 도구\r
+난이도: 중급\r
+workspace: 공통\r
+keywords: dimension, dim, sketch dimension, driving dimension, length, diameter, radius, angle, arc length, ordinate, jogged radius, leader, note, reference dimension, dimension info, overall size, width depth height, dimention\r
+commands: dimension, dimArc, dimOrdinate, dimJogged, leader, dimInfo, annotate\r
+context: dimension, dimArc, dimOrdinate, dimJogged, leader, dimInfo\r
+order: 260\r
+---\r
+\r
+## What\r
+\r
+Puts length, diameter, radius and angle dimensions on the lines, circles and arcs of a sketch. Typing a value into a dimension resizes the sketch to match. {c:dimInfo} shows the overall width, depth and height of the selected objects.\r
+\r
+## Steps\r
+\r
+1. Click {m:dimension}.\r
+2. Click the line, circle or arc of a sketch to dimension. If the sketch is not being edited, editing it starts.\r
+3. Click where the dimension line goes.\r
+4. Type the value you want right away and press Enter: the sketch is resized to match. Pressing Enter without a value keeps the size as it is.\r
+5. Go on with the next dimension, or press Esc to end the tool.\r
+\r
+## Tips\r
+\r
+- What you click decides the dimension: one line gives its length, a circle its diameter, an arc its radius, and two lines the angle between them. Clicking two points in turn (ends, middles, centres) gives the distance between them.\r
+- For lengths, select the direction in the window: {t:opt.aligned}, {t:opt.horizontal} or {t:opt.vertical}.\r
+- To change the value of a dimension later, double-click its text and type the new value.\r
+- For a dimension that only informs and never changes the sketch, switch on {t:ks.ref} in the window right after placing it. A length can also get the {t:ks.symSq} or {t:ks.symT} symbol in front.\r
+- The tabs at the top of the window give other dimensions.\r
+  - {t:tab.dimArc} ({c:dimArc}): click an arc to give its length.\r
+  - {t:tab.dimOrdinate} ({c:dimOrdinate}): click near the end or centre of a line, then move the cursor sideways for the Y value or up or down for the X value.\r
+  - {t:tab.dimJogged} ({c:dimJogged}): gives the radius of a large circle or arc with a jogged line.\r
+  - {t:tab.leader} ({c:leader}): click the arrow point, then where the text goes. Write the text in the {t:opt.text} field of the window.\r
+- Switch on {m:dimInfo} to see the width, depth and height of the selected objects in the view. Turn it off with the {t:tg.off} button of the {c:dimInfo} label shown in the view.\r
+- {c:dimArc}, {c:dimOrdinate}, {c:dimJogged}, {c:leader} and {c:dimInfo} are on the {t:level.advanced} menus. See [Basic and Advanced menus](help:start-level).\r
+- 2D Dimension and 3D Dimension differ. A 2D dimension sits in a sketch, and changing its value changes the sketch. A 3D dimension only shows a size on a 3D object and changes nothing. {c:dimension}, {c:dimArc}, {c:dimOrdinate}, {c:dimJogged} and {c:leader} are 2D; {c:annotate} is 3D.\r
+- To put dimensions on a 3D object itself, use [3D Dimension](help:obj-annotate); to only measure, use [Measure](help:obj-measure).\r
+\r
+## Common mistakes\r
+\r
+- The edges of a 3D object cannot be dimensioned with this tool. If {t:msg.clickSketchLine} appears, click a line of a sketch or use [3D Dimension](help:obj-annotate).\r
+- A reference dimension only shows the size, so its value cannot be changed.\r
+- Clicking something that does not fit the tab shows {t:msg.dimWrongKind}. For example, {c:dimArc} needs an arc.\r
+- Angle dimensions take only values above 0° and below 180°.\r
 `,nr=`---
 id: obj-drawing-sheet
 title: Drawing sheet, title block and export
@@ -9698,93 +9699,93 @@ Makes an identical copy of the selected objects. {c:duplicate} makes an independ
 - Ctrl+D with nothing selected only shows a message. Click the object first.
 - A hole drilled into one linked copy appeared in all of them. To change only one copy, click {c:unlink} first.
 - Ctrl+C alone makes nothing appear. Press Ctrl+V to place the copy.
-`,or=`---
-id: obj-extrude
-title: Extrude
-분류: 3D 물체 도구
-난이도: 기초
-workspace: 공통
-keywords: extrude, extrusion, pad, thickness, height, raise, pull up, make 3D, symmetric, both sides, flip, cut, pocket, groove, engrave, emboss, text extrude, ext, extude, extrud, add height, solid from a sketch, sketch to solid
-commands: extrude, presspull, closeOpen
-context: extrude
-order: 17
----
-
-## What
-
-Gives a closed area of a sketch thickness to make a solid. Use it to stand up a shape drawn on the ground as a new object, to push a shape drawn on a face into the object as a groove, or to engrave or raise letters.
-
-## Steps
-
-1. Draw a sketch with a closed shape ([Draw a sketch and make it 3D](help:obj-sketch)).
-2. Click {m:extrude}.
-3. Click the closed area to extrude. Click more areas of the same sketch to select several.
-4. Drag the arrow to set the height, or type the height in the {t:opt.distance} field of the window.
-5. Let go of the arrow, or press Enter, to make it.
-
-## Tips
-
-- With the sketch selected or being edited, {c:extrude} selects its area at once. With several areas, every area except the holes inside is selected; click an area to take it out or put it back.
-- The arrow can be dragged from anywhere on the empty view, not only on the arrow itself. With [grid snap](help:snap-grid) on, it moves in grid steps.
-- Type a number in the {t:opt.distance} field of the window or in the command line and press Enter: it is made at that height at once. Typed before an area is selected, the number only sets the height. The first height is 10 mm in 3D objects.
-- With {t:opt.symmetric} on, half the distance goes to each side of the sketch plane.
-- {t:opt.flip} reverses the direction; typing a negative distance does the same.
-- The first {t:role.target} is {t:op.passAll}: the extruded shape acts on every object it passes through at once. To act on one object only, choose it in the list.
-- Select the result: {t:op.new}, {t:op.union}, {t:op.subtract} or {t:op.intersect}; select the object to merge with or cut in {t:role.target}.
-- A sketch drawn on a face of an object takes that object as its {t:role.target}. Pulling outwards gives {t:op.union}; pushing inwards gives {t:op.subtract} and cuts a groove.
-- After selecting the area, click a face of another object to make that object the {t:role.target}.
-- Clicking letters made with {c:text} selects all of them at once ([Text](help:obj-text)).
-- An extrude made as a new object can be changed later: select it and edit the {t:opt.distance} field in the Properties window.
-- Clicking a face of an object with no area selected switches to [Press/Pull](help:obj-presspull) and moves that face directly.
-- Before it is made, Ctrl+Z takes back the last drag or the last selected area.
-
-## Common mistakes
-
-- Lines without a closed area cannot be extruded. Join the line ends or use {c:closeOpen}.
-- The distance cannot be 0. In 3D objects it ranges from -2000 to 2000 mm.
-- With {t:op.union}, {t:op.subtract} or {t:op.intersect}, if you do not choose a {t:role.target}, it is {t:op.passAll}. When the shape passes through no object, {t:op.passNone} appears and nothing is done. Choose the target yourself.
-- When the preview has an error, nothing is made and {t:msg.fixErrorFirst} is shown. Try another distance or direction.
-- One extrude takes areas of one sketch only. Clicking an area of another sketch lets go of the earlier areas and takes that sketch instead.
-`,sr=`---
-id: obj-fillet
-title: Fillet
-분류: 3D 물체 도구
-난이도: 기초
-workspace: 공통
-keywords: round, rounded, fillet, edge, smooth, round edges, rounded corner, radius, soften edges, filet, filler
-commands: fillet, chamfer, fillet2d
-howto: fillet
-context: fillet
-order: 180
----
-
-## What
-
-Rounds the edges of a solid with a set radius. Use it to soften edges you touch, or to make 3D prints less likely to chip.
-
-## Steps
-
-1. Click {m:fillet}.
-2. Click the edges to round (several are fine).
-3. Drag the size arrow and let go, or type the radius and press Enter.
-
-## Tips
-
-- Clicking a selected edge again drops it. Ctrl+Z drops the last edge selected.
-- If one object is selected when {c:fillet} opens, the window has a button that selects all of its edges at once. Press it again to let them all go.
-- Select the object, click it again to select an edge (Shift: more edges), then click {c:fillet}: the tool starts with those edges.
-- The radius starts at 1 mm (0.1 m in 3D Building Modeling). Number fields take a value such as \`2.5\` or a [calculation](help:input-calc).
-- Letting go of the arrow only sets the value; the tool stays open. You can also type a number in the value box that shows for a moment after you let go.
-- Applying (Enter) ends the tool and closes its window. A click on empty space away from the object applies and ends the tool too. Open the tool again for the next edges.
-- A fillet can be switched off or deleted in the list of steps in the {c:toggleLeft} window. Selecting the rounded face and using [partial delete](help:obj-partial-delete) also makes the edge sharp again.
-- A straight edge is checked, and if the result is wrong it is made another way, cutting away or filling edge by edge. If the body would still split in two or more, it is not applied.
-- To round the corner between two lines in a sketch, use {c:fillet2d}.
-
-## Common mistakes
-
-- A radius that is too large gives the error {t:err.fillet-failed} and nothing is applied. The arrow stops at half the object's thinnest size, so stay below that.
-- Only the edges of one object can be selected at a time. Clicking an edge of another object lets go of the earlier edges and starts again with that object.
-- Clicking the middle of a face selects nothing. Click right on the edge line.
+`,or=`---\r
+id: obj-extrude\r
+title: Extrude\r
+분류: 3D 물체 도구\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: extrude, extrusion, pad, thickness, height, raise, pull up, make 3D, symmetric, both sides, flip, cut, pocket, groove, engrave, emboss, text extrude, ext, extude, extrud, add height, solid from a sketch, sketch to solid\r
+commands: extrude, presspull, closeOpen\r
+context: extrude\r
+order: 17\r
+---\r
+\r
+## What\r
+\r
+Gives a closed area of a sketch thickness to make a solid. Use it to stand up a shape drawn on the ground as a new object, to push a shape drawn on a face into the object as a groove, or to engrave or raise letters.\r
+\r
+## Steps\r
+\r
+1. Draw a sketch with a closed shape ([Draw a sketch and make it 3D](help:obj-sketch)).\r
+2. Click {m:extrude}.\r
+3. Click the closed area to extrude. Click more areas of the same sketch to select several.\r
+4. Drag the arrow to set the height, or type the height in the {t:opt.distance} field of the window.\r
+5. Let go of the arrow, or press Enter, to make it.\r
+\r
+## Tips\r
+\r
+- With the sketch selected or being edited, {c:extrude} selects its area at once. With several areas, every area except the holes inside is selected; click an area to take it out or put it back.\r
+- The arrow can be dragged from anywhere on the empty view, not only on the arrow itself. With [grid snap](help:snap-grid) on, it moves in grid steps.\r
+- Type a number in the {t:opt.distance} field of the window or in the command line and press Enter: it is made at that height at once. Typed before an area is selected, the number only sets the height. The first height is 10 mm in 3D objects.\r
+- With {t:opt.symmetric} on, half the distance goes to each side of the sketch plane.\r
+- {t:opt.flip} reverses the direction; typing a negative distance does the same.\r
+- The first {t:role.target} is {t:op.passAll}: the extruded shape acts on every object it passes through at once. To act on one object only, choose it in the list.\r
+- Select the result: {t:op.new}, {t:op.union}, {t:op.subtract} or {t:op.intersect}; select the object to merge with or cut in {t:role.target}.\r
+- A sketch drawn on a face of an object takes that object as its {t:role.target}. Pulling outwards gives {t:op.union}; pushing inwards gives {t:op.subtract} and cuts a groove.\r
+- After selecting the area, click a face of another object to make that object the {t:role.target}.\r
+- Clicking letters made with {c:text} selects all of them at once ([Text](help:obj-text)).\r
+- An extrude made as a new object can be changed later: select it and edit the {t:opt.distance} field in the Properties window.\r
+- Clicking a face of an object with no area selected switches to [Press/Pull](help:obj-presspull) and moves that face directly.\r
+- Before it is made, Ctrl+Z takes back the last drag or the last selected area.\r
+\r
+## Common mistakes\r
+\r
+- Lines without a closed area cannot be extruded. Join the line ends or use {c:closeOpen}.\r
+- The distance cannot be 0. In 3D objects it ranges from -2000 to 2000 mm.\r
+- With {t:op.union}, {t:op.subtract} or {t:op.intersect}, if you do not choose a {t:role.target}, it is {t:op.passAll}. When the shape passes through no object, {t:op.passNone} appears and nothing is done. Choose the target yourself.\r
+- When the preview has an error, nothing is made and {t:msg.fixErrorFirst} is shown. Try another distance or direction.\r
+- One extrude takes areas of one sketch only. Clicking an area of another sketch lets go of the earlier areas and takes that sketch instead.\r
+`,sr=`---\r
+id: obj-fillet\r
+title: Fillet\r
+분류: 3D 물체 도구\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: round, rounded, fillet, edge, smooth, round edges, rounded corner, radius, soften edges, filet, filler\r
+commands: fillet, chamfer, fillet2d\r
+howto: fillet\r
+context: fillet\r
+order: 180\r
+---\r
+\r
+## What\r
+\r
+Rounds the edges of a solid with a set radius. Use it to soften edges you touch, or to make 3D prints less likely to chip.\r
+\r
+## Steps\r
+\r
+1. Click {m:fillet}.\r
+2. Click the edges to round (several are fine).\r
+3. Drag the size arrow and let go, or type the radius and press Enter.\r
+\r
+## Tips\r
+\r
+- Clicking a selected edge again drops it. Ctrl+Z drops the last edge selected.\r
+- If one object is selected when {c:fillet} opens, the window has a button that selects all of its edges at once. Press it again to let them all go.\r
+- Select the object, click it again to select an edge (Shift: more edges), then click {c:fillet}: the tool starts with those edges.\r
+- The radius starts at 1 mm (0.1 m in 3D Building Modeling). Number fields take a value such as \`2.5\` or a [calculation](help:input-calc).\r
+- Letting go of the arrow only sets the value; the tool stays open. You can also type a number in the value box that shows for a moment after you let go.\r
+- Applying (Enter) ends the tool and closes its window. A click on empty space away from the object applies and ends the tool too. Open the tool again for the next edges.\r
+- A fillet can be switched off or deleted in the list of steps in the {c:toggleLeft} window. Selecting the rounded face and using [partial delete](help:obj-partial-delete) also makes the edge sharp again.\r
+- A straight edge is checked, and if the result is wrong it is made another way, cutting away or filling edge by edge. If the body would still split in two or more, it is not applied.\r
+- To round the corner between two lines in a sketch, use {c:fillet2d}.\r
+\r
+## Common mistakes\r
+\r
+- A radius that is too large gives the error {t:err.fillet-failed} and nothing is applied. The arrow stops at half the object's thinnest size, so stay below that.\r
+- Only the edges of one object can be selected at a time. Clicking an edge of another object lets go of the earlier edges and starts again with that object.\r
+- Clicking the middle of a face selects nothing. Click right on the edge line.\r
 `,cr=`---
 id: obj-group
 title: Group and separate
@@ -10272,51 +10273,51 @@ Changes the colour and the material (plastic, metal, wood, glass …) of the sel
 - {c:material} with nothing selected only shows a message and does not open the material box. Select the object first.
 - The selected colour does not show and the material keeps its own colour: {t:mat.overlay} is off. Turn it on.
 - Sketch line colours are not set here. See [2D line weight and colour](help:obj-line-style).
-`,yr=`---
-id: obj-measure
-title: Measure
-분류: 3D 물체 도구
-난이도: 기초
-workspace: 공통
-keywords: earlier measurements, measurement list, measurement history, clear earlier measurements, measure, distance, length, angle, volume, area, how long, shortest distance, diameter, radius, surface area, size, ruler, how big, dimension info, dist, mea, diminfo, mesure, angle between faces, measure an angle
-commands: measure, dimInfo
-howto: measure
-context: measure
-order: 370
----
-
-## What
-
-Click points, edges, faces or objects to read distances, angles, areas and volumes. The values appear in the tool window; the model does not change.
-
-## Steps
-
-1. Click {m:measure}.
-2. Click two points, edges or faces for the distance or angle.
-3. Click a face or an object for its area and volume.
-
-## Tips
-
-- One click is enough to read one thing:
-  - an edge: its {t:m.edgeLength}; a circle or arc edge also gives its {t:m.diameter} (∅) and {t:m.radius} (R);
-  - a face: its {t:m.faceArea};
-  - a point: its coordinates (X, Y, Z).
-- With two things clicked you get the {t:m.minDistance}, also drawn in the view as a dimension line. Between two points you also get the distances {t:m.dx}, {t:m.dy} and {t:m.dz}.
-- Two flat faces, two straight edges, or a straight edge and a flat face give the angle between them ({t:m.angle}).
-- To measure a whole object, select {t:m.filterBody} at the top of the window and click the object: you get its {t:m.size} (width × depth × height), {t:m.volume} and {t:m.surface}. Opened with one or two objects selected, the tool measures them at once.
-- With object snaps on ({k:osnap}), the cursor sticks to corners, midpoints, circle centres and face centres ([object snaps](help:snap-osnap)). Click while the marker shows to measure between exact points.
-- A third click starts a new measurement. Clicking empty space starts over too. Ctrl+Z lets go of the last thing clicked.
-- When you start measuring again, the earlier measurement goes into the {t:m.history} list under the window (up to 200, newest on top). Click a line to show that measurement again in the 3D view, and click the same line again to let it go. When you change the objects, a measurement shown again is measured anew. If it cannot be measured again, a message says the faded value is the old one, and if its object was deleted it cannot be shown. {t:m.clearHistory} empties the list. The list lasts only while this tool is in use and is not kept in the file or in undo.
-- Lengths are in mm in {t:mode.short.print} and in m in {t:mode.short.arch}.
-- Turn on {m:dimInfo} to keep the width, depth and height of the selected objects shown in the view.
-- To keep a measured value on the model, use a [3D dimension](help:obj-annotate).
-- In the command line, type \`dist\` or \`mea\`.
-
-## Common mistakes
-
-- No volume appears. Clicking a face gives only its area. Switch to {t:m.filterBody} and click the object.
-- No angle appears. Angles between curved faces or curved edges are not worked out. Select flat faces or straight edges.
-- You wanted a corner but got an edge length. Move closer to the corner until the point marker shows, then click.
+`,yr=`---\r
+id: obj-measure\r
+title: Measure\r
+분류: 3D 물체 도구\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: earlier measurements, measurement list, measurement history, clear earlier measurements, measure, distance, length, angle, volume, area, how long, shortest distance, diameter, radius, surface area, size, ruler, how big, dimension info, dist, mea, diminfo, mesure, angle between faces, measure an angle\r
+commands: measure, dimInfo\r
+howto: measure\r
+context: measure\r
+order: 370\r
+---\r
+\r
+## What\r
+\r
+Click points, edges, faces or objects to read distances, angles, areas and volumes. The values appear in the tool window; the model does not change.\r
+\r
+## Steps\r
+\r
+1. Click {m:measure}.\r
+2. Click two points, edges or faces for the distance or angle.\r
+3. Click a face or an object for its area and volume.\r
+\r
+## Tips\r
+\r
+- One click is enough to read one thing:\r
+  - an edge: its {t:m.edgeLength}; a circle or arc edge also gives its {t:m.diameter} (∅) and {t:m.radius} (R);\r
+  - a face: its {t:m.faceArea};\r
+  - a point: its coordinates (X, Y, Z).\r
+- With two things clicked you get the {t:m.minDistance}, also drawn in the view as a dimension line. Between two points you also get the distances {t:m.dx}, {t:m.dy} and {t:m.dz}.\r
+- Two flat faces, two straight edges, or a straight edge and a flat face give the angle between them ({t:m.angle}).\r
+- To measure a whole object, select {t:m.filterBody} at the top of the window and click the object: you get its {t:m.size} (width × depth × height), {t:m.volume} and {t:m.surface}. Opened with one or two objects selected, the tool measures them at once.\r
+- With object snaps on ({k:osnap}), the cursor sticks to corners, midpoints, circle centres and face centres ([object snaps](help:snap-osnap)). Click while the marker shows to measure between exact points.\r
+- A third click starts a new measurement. Clicking empty space starts over too. Ctrl+Z lets go of the last thing clicked.\r
+- When you start measuring again, the earlier measurement goes into the {t:m.history} list under the window (up to 200, newest on top). Click a line to show that measurement again in the 3D view, and click the same line again to let it go. When you change the objects, a measurement shown again is measured anew. If it cannot be measured again, a message says the faded value is the old one, and if its object was deleted it cannot be shown. {t:m.clearHistory} empties the list. The list lasts only while this tool is in use and is not kept in the file or in undo.\r
+- Lengths are in mm in {t:mode.short.print} and in m in {t:mode.short.arch}.\r
+- Turn on {m:dimInfo} to keep the width, depth and height of the selected objects shown in the view.\r
+- To keep a measured value on the model, use a [3D dimension](help:obj-annotate).\r
+- In the command line, type \`dist\` or \`mea\`.\r
+\r
+## Common mistakes\r
+\r
+- No volume appears. Clicking a face gives only its area. Switch to {t:m.filterBody} and click the object.\r
+- No angle appears. Angles between curved faces or curved edges are not worked out. Select flat faces or straight edges.\r
+- You wanted a corner but got an edge length. Move closer to the corner until the point marker shows, then click.\r
 `,br=`---
 id: obj-mirror
 title: Mirror
@@ -11129,47 +11130,47 @@ Cuts one solid with a plane into two objects that can be moved apart. Use it to 
 - Clicking a face of the solid being split does not make a cutting plane. Click a face of another object or a [work plane](help:obj-workplane), or set the plane with {t:split.draw}.
 - Curved faces cannot be the cutting plane. If {t:msg.flatFaceOnly} appears, select a flat face.
 - With {t:split.by3}, three points in one line make no plane.
-`,Lr=`---
-id: obj-subtract
-title: Subtract objects
-분류: 3D 물체 도구
-난이도: 기초
-workspace: 공통
-keywords: subtract, cut out, carve, minus, remove, boolean, difference, cut away, pocket, groove, engrave, hollow out, substract, carve out, cut one shape from another
-commands: subtract, union, intersect, hole
-howto: subtract
-context: subtract
-order: 150
----
-
-## What
-
-A Boolean tool that carves the shape of overlapping objects out of the object you keep. Use it for grooves, square holes, engraved letters and any other cut-out shape.
-
-## Steps
-
-1. Put the cutting shape (e.g. a cylinder) so it overlaps the object to keep.
-2. Click {m:subtract}.
-3. Click the object to keep. To keep several, Shift-click or drag a box around them.
-4. Click the object to cut away and Apply (Enter).
-
-## Tips
-
-- Several objects to keep can be chosen too. Shift-click or Ctrl-click adds or removes one. A plain click or a box takes that object and goes straight to the cutters step.
-- Several cutting objects can be selected at once. For evenly spaced grooves, lay out one cutter with a [pattern](help:obj-pattern) and subtract them all in one go.
-- If you select objects with Shift before clicking {c:subtract}, the first one selected becomes {t:role.keep} and the others {t:role.cutters}. Apply (Enter) still has to be pressed.
-- If the roles are the wrong way round, click {t:opt.swapRoles} in the tool window.
-- When there are many objects and the work takes long, a progress bar shows and a cancel button stops it.
-- The cutting objects normally disappear. To cut the same shape several times, switch on {t:opt.keepTools} in the tool window. With the [Basic menus](help:start-level) it is folded under {t:ac.advanced}.
-- Open the kept object's list of steps in the {c:toggleLeft} window to see the subtract step. The {t:step.restore} button removes the subtraction and brings the cutting objects back.
-- For a single round hole, the [Hole](help:obj-hole) tool is quicker.
-
-## Common mistakes
-
-- A cutting object that does not touch the kept object cannot be selected. Move it so they overlap first.
-- Clicking the two objects the wrong way round gives the opposite result. Check the {t:role.keep} list before applying, and click {t:opt.swapRoles} if needed.
-- If the result falls apart into separate pieces, use [Separate](help:obj-group) to make each piece its own object.
-- If an error appears, see [when merge or subtract fails](help:faq-boolean-fail).
+`,Lr=`---\r
+id: obj-subtract\r
+title: Subtract objects\r
+분류: 3D 물체 도구\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: subtract, cut out, carve, minus, remove, boolean, difference, cut away, pocket, groove, engrave, hollow out, substract, carve out, cut one shape from another\r
+commands: subtract, union, intersect, hole\r
+howto: subtract\r
+context: subtract\r
+order: 150\r
+---\r
+\r
+## What\r
+\r
+A Boolean tool that carves the shape of overlapping objects out of the object you keep. Use it for grooves, square holes, engraved letters and any other cut-out shape.\r
+\r
+## Steps\r
+\r
+1. Put the cutting shape (e.g. a cylinder) so it overlaps the object to keep.\r
+2. Click {m:subtract}.\r
+3. Click the object to keep. To keep several, Shift-click or drag a box around them.\r
+4. Click the object to cut away and Apply (Enter).\r
+\r
+## Tips\r
+\r
+- Several objects to keep can be chosen too. Shift-click or Ctrl-click adds or removes one. A plain click or a box takes that object and goes straight to the cutters step.\r
+- Several cutting objects can be selected at once. For evenly spaced grooves, lay out one cutter with a [pattern](help:obj-pattern) and subtract them all in one go.\r
+- If you select objects with Shift before clicking {c:subtract}, the first one selected becomes {t:role.keep} and the others {t:role.cutters}. Apply (Enter) still has to be pressed.\r
+- If the roles are the wrong way round, click {t:opt.swapRoles} in the tool window.\r
+- When there are many objects and the work takes long, a progress bar shows and a cancel button stops it.\r
+- The cutting objects normally disappear. To cut the same shape several times, switch on {t:opt.keepTools} in the tool window. With the [Basic menus](help:start-level) it is folded under {t:ac.advanced}.\r
+- Open the kept object's list of steps in the {c:toggleLeft} window to see the subtract step. The {t:step.restore} button removes the subtraction and brings the cutting objects back.\r
+- For a single round hole, the [Hole](help:obj-hole) tool is quicker.\r
+\r
+## Common mistakes\r
+\r
+- A cutting object that does not touch the kept object cannot be selected. Move it so they overlap first.\r
+- Clicking the two objects the wrong way round gives the opposite result. Check the {t:role.keep} list before applying, and click {t:opt.swapRoles} if needed.\r
+- If the result falls apart into separate pieces, use [Separate](help:obj-group) to make each piece its own object.\r
+- If an error appears, see [when merge or subtract fails](help:faq-boolean-fail).\r
 `,Rr=`---
 id: obj-sweep
 title: Sweep and pipe
@@ -11558,7 +11559,7 @@ Subtracting a slightly smaller copy from an object leaves it hollow. Unlike [She
 - If the copy does not overlap the block, {c:subtract} says it cannot be selected. Check the alignment from step 5.
 - If {c:smartScale} from step 4 is still open, clicking the block in step 5 makes the block the object being resized. Close it with Esc first.
 - When a Boolean does not work, see [When Union or Subtract fails](help:faq-boolean-fail).
-`,Zr="---\nid: rec-house-model\ntitle: House model\n분류: 3D 물체 예제\n난이도: 중급\nworkspace: 3D 물체\nkeywords: house, house model, home, cottage, hut, building model, gable roof, pitched roof, roof, wedge, chimney, door, window, miniature, printable house\ncommands: box, mirror3d, subtract, wedge, union\norder: 110\n---\n\n## What\n\nMakes a house model at a good size for a 3D printer (64 × 44 × 56 mm). The main block is a box, the gable roof is one wedge joined to its [mirror](help:obj-mirror) copy, the door and windows are 2 mm deep recesses cut with [Subtract](help:obj-subtract), and the chimney is a small box pushed into the roof.\n\n## Steps\n\n1. Click {m:box} and place it on the floor. In the Properties window set {t:param.x} `60`, {t:param.y} `40`, {t:param.z} `35` and {t:panel.position} X, Y and Z to `0`. This is the main block.\n2. Place another box and set {t:param.x} `12`, {t:param.y} `4`, {t:param.z} `20` and {t:panel.position} X `0`, Y `-20`, Z `0`. This is the door, half sunk into the front wall (Y −20).\n3. Place another box and set {t:param.x} `10`, {t:param.y} `4`, {t:param.z} `10` and {t:panel.position} X `18`, Y `-20`, Z `14`. With the window selected, click {m:mirror3d}, select the {t:opt.planeYZ} plane with {t:opt.mirrorAt} at {t:opt.atOrigin} and click {t:btn.apply} for the left window.\n4. Click {m:subtract}, click the main block, then click the door and both windows and press Enter.\n5. Click {m:wedge}, place it on the floor and set {t:param.x} `32`, {t:param.y} `44`, {t:param.z} `20` and {t:panel.position} X `16`, Y `0`, Z `35`. This is the right half of the roof, with its high side in the middle of the house (X 0).\n6. With the wedge selected, click {c:mirror3d} and mirror it on the {t:opt.planeYZ} plane with {t:opt.mirrorAt} at {t:opt.atOrigin}, then click {t:btn.apply} for the left half of the roof.\n7. Place another box and set {t:param.x} `6`, {t:param.y} `6`, {t:param.z} `18` and {t:panel.position} X `-15`, Y `8`, Z `38`. This is the chimney; its lower part is buried in the roof.\n8. Press {k:selectAll} to select everything and click {m:union}.\n\n## Tips\n\n- A wedge is high on its −X side and slopes down towards +X, so at X `16` its high side is in the middle. The roof height is the wedge's {t:param.z}; the eaves are its {t:param.x} minus half the wall width (30), so 2 mm.\n- A {c:prism} with {t:param.n} `3` laid down also makes a roof, but it is an equilateral triangle with a fixed slope. Two wedges let you set the height and the eaves separately.\n- To make windows you can see through, first hollow the block with {c:shell} (open the bottom face, 2 mm thick), then make the window boxes `6` or more in {t:param.y} so they go right through the wall.\n- Square recesses can also be cut with {c:hole}: select {t:mo.holeRect}, click the wall and type {t:mo.holeWidth}, {t:mo.holeLength} and {t:opt.holeDepth} `2`.\n- For many windows, repeat one with {c:rectPattern} and subtract them all at once.\n- To scale the finished house in proportion, switch on {t:opt.keepRatio} in [Resize Handles](help:obj-smart-scale). To put it on land in the building workspace, use [Send to Building](help:more-send-to-building).\n\n## Common mistakes\n\n- A wedge at X `-16` has its high side outwards and the roof becomes a V. Put it at X `16` so the high side is in the middle, and make the other half by mirroring.\n- Merging everything before subtracting glues the door and window boxes onto the house. Subtract first, then merge the roof and chimney.\n- If the door or window boxes do not touch the wall, Subtract says they cannot be selected. Set their Y to the front wall (`-20`).\n- With {t:opt.mirrorAt} left at {t:opt.atSide}, the copy appears next to the original. Select {t:opt.atOrigin}.\n",Qr="---\nid: rec-knot\ntitle: Knot shapes: a chain of linked rings\n분류: 3D 물체 예제\n난이도: 중급\nworkspace: 3D 물체\nkeywords: knot, knots, chain, chain link, linked rings, interlocking rings, trefoil, twisted, rope, braid, torus, donut, ring chain, knotted\ncommands: torus, duplicate, rectPattern, group, helix, pipe\norder: 150\n---\n\n## What\n\nA true knot such as a trefoil needs a closed path that bends through space and passes over itself. Sketches in NukCAD always lie on one plane and there is no tool for space curves (3D splines), so such a knot path cannot be drawn and wrapped with [Sweep or Pipe](help:obj-sweep). Instead, flat rings threaded through each other make a chain that cannot come apart, and twisted rope is made with {c:helix}. The example is a chain of six rings, about 114 mm long, each ring 29 mm across.\n\n## Steps\n\n1. In a new document, type `torus 12 2.5` in the command line (ring radius 12, tube radius 2.5). In the Properties window set {t:panel.position} Z to `12`. This flat ring floats 12 mm above the floor.\n2. With the ring selected, press {k:duplicate} to {c:duplicate} it.\n3. In the copy's Properties window set {t:panel.rotation} X to `90` and {t:panel.position} to X `17`, Y `2.5`, Z `14.5`. The standing ring now passes through the hole of the flat ring.\n4. Turn the view and check that the two rings are threaded and do not touch. The smallest gap is 2 mm.\n5. Click the flat ring, hold Shift and click the standing ring, then click {m:rectPattern}. Set {t:opt.count} X to `3` and {t:opt.spacing} X to `34`, and press Enter.\n6. Press {k:selectAll} to select everything and click {m:group} to make one group.\n\n## Tips\n\n- For a longer chain, raise {t:opt.count} X in step 5. Every 34 mm adds one flat and one standing ring.\n- The rings do not touch, so the print is a real chain whose links move. The flat rings float, so switch on supports in the slicer.\n- Twisted rope: place a {m:helix} with {t:opt.coilRadius} `6`, {t:opt.pitch} `16`, {t:opt.turns} `3`, {t:opt.wireSize} `4`. Put a copy at the same {t:panel.position} and set its {t:panel.rotation} Z to `180`: the two strands wind between each other. Place a `cylinder 5 52` at the same position and {c:union} all three for a twisted column.\n- {c:pipe} takes the edges of an object as its path, not only sketch lines, and some edges bend through space. For example, two cylinders of radius 20 and 12 crossed at a right angle and merged with {c:union} meet in a closed edge bent like a saddle, which can be selected as the path of {c:pipe}. Depending on the edge, the pipe may not be made.\n- To change the size, change every value by the same factor. Twice the size is `torus 24 5`, Z `24` in step 1, X `34`, Y `5`, Z `29` in step 3 and spacing `68` in step 5.\n- Related tools: [Primitives](help:obj-primitives), [Duplicate](help:obj-duplicate), [Pattern](help:obj-pattern), [Machine parts](help:obj-parts).\n\n## Common mistakes\n\n- The rings do not touch, so {c:union} says they are not touching. To move them together, group them with {c:group} as in step 6.\n- If the position in step 3 is not exact, the rings cut into each other or are not threaded. A duplicate appears next to the original, so type all of X, Y and Z again.\n- A figure eight or knot-like line drawn in a sketch and wrapped with {c:pipe} crosses itself on one plane, so the tube runs into itself. It does not become a knot and may not be made at all.\n- {c:rotX} turns a ring about its middle, which moves it away from the values of step 3. Type the angle in {t:panel.rotation} in the Properties window instead.\n",$r=`---
+`,Zr="---\r\nid: rec-house-model\r\ntitle: House model\r\n분류: 3D 물체 예제\r\n난이도: 중급\r\nworkspace: 3D 물체\r\nkeywords: house, house model, home, cottage, hut, building model, gable roof, pitched roof, roof, wedge, chimney, door, window, miniature, printable house\r\ncommands: box, mirror3d, subtract, wedge, union\r\norder: 110\r\n---\r\n\r\n## What\r\n\r\nMakes a house model at a good size for a 3D printer (64 × 44 × 56 mm). The main block is a box, the gable roof is one wedge joined to its [mirror](help:obj-mirror) copy, the door and windows are 2 mm deep recesses cut with [Subtract](help:obj-subtract), and the chimney is a small box pushed into the roof.\r\n\r\n## Steps\r\n\r\n1. Click {m:box} and place it on the floor. In the Properties window set {t:param.x} `60`, {t:param.y} `40`, {t:param.z} `35` and {t:panel.position} X, Y and Z to `0`. This is the main block.\r\n2. Place another box and set {t:param.x} `12`, {t:param.y} `4`, {t:param.z} `20` and {t:panel.position} X `0`, Y `-20`, Z `0`. This is the door, half sunk into the front wall (Y −20).\r\n3. Place another box and set {t:param.x} `10`, {t:param.y} `4`, {t:param.z} `10` and {t:panel.position} X `18`, Y `-20`, Z `14`. With the window selected, click {m:mirror3d}, select the {t:opt.planeYZ} plane with {t:opt.mirrorAt} at {t:opt.atOrigin} and click {t:btn.apply} for the left window.\r\n4. Click {m:subtract}, click the main block, then click the door and both windows and press Enter.\r\n5. Click {m:wedge}, place it on the floor and set {t:param.x} `32`, {t:param.y} `44`, {t:param.z} `20` and {t:panel.position} X `16`, Y `0`, Z `35`. This is the right half of the roof, with its high side in the middle of the house (X 0).\r\n6. With the wedge selected, click {c:mirror3d} and mirror it on the {t:opt.planeYZ} plane with {t:opt.mirrorAt} at {t:opt.atOrigin}, then click {t:btn.apply} for the left half of the roof.\r\n7. Place another box and set {t:param.x} `6`, {t:param.y} `6`, {t:param.z} `18` and {t:panel.position} X `-15`, Y `8`, Z `38`. This is the chimney; its lower part is buried in the roof.\r\n8. Press {k:selectAll} to select everything and click {m:union}.\r\n\r\n## Tips\r\n\r\n- A wedge is high on its −X side and slopes down towards +X, so at X `16` its high side is in the middle. The roof height is the wedge's {t:param.z}; the eaves are its {t:param.x} minus half the wall width (30), so 2 mm.\r\n- A {c:prism} with {t:param.n} `3` laid down also makes a roof, but it is an equilateral triangle with a fixed slope. Two wedges let you set the height and the eaves separately.\r\n- To make windows you can see through, first hollow the block with {c:shell} (open the bottom face, 2 mm thick), then make the window boxes `6` or more in {t:param.y} so they go right through the wall.\r\n- Square recesses can also be cut with {c:hole}: select {t:mo.holeRect}, click the wall and type {t:mo.holeWidth}, {t:mo.holeLength} and {t:opt.holeDepth} `2`.\r\n- For many windows, repeat one with {c:rectPattern} and subtract them all at once.\r\n- To scale the finished house in proportion, switch on {t:opt.keepRatio} in [Resize Handles](help:obj-smart-scale). To put it on land in the building workspace, use [Send to Building](help:more-send-to-building).\r\n\r\n## Common mistakes\r\n\r\n- A wedge at X `-16` has its high side outwards and the roof becomes a V. Put it at X `16` so the high side is in the middle, and make the other half by mirroring.\r\n- Merging everything before subtracting glues the door and window boxes onto the house. Subtract first, then merge the roof and chimney.\r\n- If the door or window boxes do not touch the wall, Subtract says they cannot be selected. Set their Y to the front wall (`-20`).\r\n- With {t:opt.mirrorAt} left at {t:opt.atSide}, the copy appears next to the original. Select {t:opt.atOrigin}.\r\n",Qr="---\nid: rec-knot\ntitle: Knot shapes: a chain of linked rings\n분류: 3D 물체 예제\n난이도: 중급\nworkspace: 3D 물체\nkeywords: knot, knots, chain, chain link, linked rings, interlocking rings, trefoil, twisted, rope, braid, torus, donut, ring chain, knotted\ncommands: torus, duplicate, rectPattern, group, helix, pipe\norder: 150\n---\n\n## What\n\nA true knot such as a trefoil needs a closed path that bends through space and passes over itself. Sketches in NukCAD always lie on one plane and there is no tool for space curves (3D splines), so such a knot path cannot be drawn and wrapped with [Sweep or Pipe](help:obj-sweep). Instead, flat rings threaded through each other make a chain that cannot come apart, and twisted rope is made with {c:helix}. The example is a chain of six rings, about 114 mm long, each ring 29 mm across.\n\n## Steps\n\n1. In a new document, type `torus 12 2.5` in the command line (ring radius 12, tube radius 2.5). In the Properties window set {t:panel.position} Z to `12`. This flat ring floats 12 mm above the floor.\n2. With the ring selected, press {k:duplicate} to {c:duplicate} it.\n3. In the copy's Properties window set {t:panel.rotation} X to `90` and {t:panel.position} to X `17`, Y `2.5`, Z `14.5`. The standing ring now passes through the hole of the flat ring.\n4. Turn the view and check that the two rings are threaded and do not touch. The smallest gap is 2 mm.\n5. Click the flat ring, hold Shift and click the standing ring, then click {m:rectPattern}. Set {t:opt.count} X to `3` and {t:opt.spacing} X to `34`, and press Enter.\n6. Press {k:selectAll} to select everything and click {m:group} to make one group.\n\n## Tips\n\n- For a longer chain, raise {t:opt.count} X in step 5. Every 34 mm adds one flat and one standing ring.\n- The rings do not touch, so the print is a real chain whose links move. The flat rings float, so switch on supports in the slicer.\n- Twisted rope: place a {m:helix} with {t:opt.coilRadius} `6`, {t:opt.pitch} `16`, {t:opt.turns} `3`, {t:opt.wireSize} `4`. Put a copy at the same {t:panel.position} and set its {t:panel.rotation} Z to `180`: the two strands wind between each other. Place a `cylinder 5 52` at the same position and {c:union} all three for a twisted column.\n- {c:pipe} takes the edges of an object as its path, not only sketch lines, and some edges bend through space. For example, two cylinders of radius 20 and 12 crossed at a right angle and merged with {c:union} meet in a closed edge bent like a saddle, which can be selected as the path of {c:pipe}. Depending on the edge, the pipe may not be made.\n- To change the size, change every value by the same factor. Twice the size is `torus 24 5`, Z `24` in step 1, X `34`, Y `5`, Z `29` in step 3 and spacing `68` in step 5.\n- Related tools: [Primitives](help:obj-primitives), [Duplicate](help:obj-duplicate), [Pattern](help:obj-pattern), [Machine parts](help:obj-parts).\n\n## Common mistakes\n\n- The rings do not touch, so {c:union} says they are not touching. To move them together, group them with {c:group} as in step 6.\n- If the position in step 3 is not exact, the rings cut into each other or are not threaded. A duplicate appears next to the original, so type all of X, Y and Z again.\n- A figure eight or knot-like line drawn in a sketch and wrapped with {c:pipe} crosses itself on one plane, so the tube runs into itself. It does not become a knot and may not be made at all.\n- {c:rotX} turns a ring about its middle, which moves it away from the values of step 3. Type the angle in {t:panel.rotation} in the Properties window instead.\n",$r=`---
 id: rec-nameplate
 title: Name tag
 분류: 3D 물체 예제
@@ -12306,6 +12307,7 @@ Object snaps pull the cursor onto exact points such as the end of a line, the mi
 - At first every snap except {t:osnap.tangent} and {t:osnap.parallel} is on.
 - The {t:set.objectSnap} box in {c:settings} → {t:set.units} is the same switch as {k:osnap}.
 - Object snaps come before [grid snap](help:snap-grid) and [ortho](help:snap-ortho).
+- Zoomed out, the snap marks thin out to centers and corners, and the points of small chamfers and fillets show once you zoom in. Hold Alt to snap to them without zooming in.
 - To line up with snap points by resting on them, see [snap tracking](help:snap-track); for a point at an offset from a base point, see [From](help:snap-from).
 
 ## Common mistakes
@@ -12399,13 +12401,13 @@ Snap tracking selects up a snap point (an endpoint, midpoint, centre and so on) 
 ## Tips
 
 - The colour of a path shows its direction: the X axis is red, Y green and Z blue; other directions (the lines of a sloped face, polar angles and so on) are purple.
-- On a sketch or a tool's work plane only the two axes of that plane are offered. In free 3D space with no work plane you get X, Y and Z paths, and a point on a sloped roof or a turned wall also gets the face's own directions.
-- Where paths from two points meet, the point is taken as an {t:osnap.intersection}. With {t:osnap.intersection} on, a path meeting a line gives a point too.
-- Up to 7 points can be selected up; selecting up more lets go of the oldest. Selected-up points stay through clicks and are all let go when the tool ends or changes.
+- On a sketch or a tool's work plane only the two axes of that plane are offered. In free 3D space with no work plane only X, Y and Z paths are offered, and the point goes on the path at its own height, not down on the floor.
+- Where paths from two points meet, the point is taken as an {t:osnap.intersection}. In free 3D space points at different heights work together too: the place that takes X, Y and Z from them is taken, and the cursor note says how many points it is square to. With {t:osnap.intersection} on, a path meeting a line gives a point too.
+- Three points are kept at most: one more lets go of the oldest, and placing a point lets go of them all and their + marks.
 - Hold Shift on a path to lock onto it; release Shift to let go.
 - While selecting points, the arrow keys →, ← and ↑ lock the direction from the previous point to X, Y and Z. On a work plane → and ← are the plane's two axes. Press the same key again, or ↓, to let go. This lock works with {c:otrack} off as well.
 - Type the distance in the {t:dyn.dist} field next to the cursor or in the command line. Calculations work too.
-- In the {c:snapSettings} window, select {t:otrack.dir.polar} under {t:otrack.dirHead} to add a direction at every {t:grid.angular} step (every 45° when the step is smaller than 15°). The first setting is {t:otrack.dir.ortho}.
+- In the {c:snapSettings} window, select {t:otrack.dir.polar} under {t:otrack.dirHead} to add a direction at every {t:grid.angular} step (every 45° when the step is smaller than 15°); a point on a sloped roof or a turned wall then also gets the face's own directions. The first setting is {t:otrack.dir.ortho}.
 - A right click on the {c:otrack} button in the status bar opens the {c:snapSettings} window.
 - To follow just one point for a moment, use a [temporary track point](help:snap-temp-track). To keep only across or up from the previous point, [ortho](help:snap-ortho) is simpler.
 
@@ -12596,54 +12598,54 @@ The tool that reshapes a site you drew by dragging its corners, and edits its cu
 - A site with curves has no corner handles. Move its points and handles with {c:pathEdit}.
 - Two sites became one after a drag. Overlapping sites are joined; Ctrl+Z separates them again. When both are graded, you are asked which height stays.
 - Deleting a site deletes the water level filling it. With buildings on it, or with grading, you are asked first. The buildings stay where they are on the whole land, and the next steps of [Construction progress](help:arch-flow) do not wait. With its grading deleted, a building already built counts as left on the ground as it is.
-`,Ti=`---
-id: site-map
-title: Set the site location
-분류: 땅과 대지
-난이도: 기초
-workspace: 3D 건설
-keywords: map, location, address, aerial, region, site location, choose site, construction area, aerial photo, satellite, V-World, vworld, API key, heights, terrain, height file, elevation model, DEM, province, city, search
-commands: siteMap, terrainView, grade, bringInside
-howto: siteMap
-context: siteMap
-order: 10
----
-
-## What
-
-The window where you select the land everything in 3D Building stands on, as a rectangle on a map. The aerial photo and the ground heights (terrain) of that rectangle come into the document; sites, buildings and civil structures are then made on it.
-
-## Steps
-
-1. Click {m:siteMap}.
-2. Search for an address or place, or select {t:site.region0} → {t:site.region1} → {t:site.region2}.
-3. Drag the map, then drag a rectangle over the land.
-4. Click {t:site.confirm} to bring in the aerial photo and the ground heights.
-5. Aerial photos need a free VWorld key: {t:site.openSettings}.
-
-## Tips
-
-- Entering 3D Building with a document that has no land yet opens this window by itself. Closing it starts on flat land of 50 × 50 m without a map.
-- Clicking a search result moves the map there. Each choice in the area lists moves the map to that area and fills the next list. The {t:site.region3} list only appears where there are villages.
-- Drag to move the map; zoom with the mouse wheel or the {t:site.zoomIn} and {t:site.zoomOut} buttons.
-- After drawing the rectangle, drag a corner or side to resize it and the inside to move it. Click {t:site.redraw} to start over.
-- Typing lengths in the {t:opt.sideW} and {t:opt.sideH} fields on the right resizes the rectangle. A side must be at least 5 m; the longest side is 2000 m by default. For larger land, raise {t:set.siteMax} in Preferences (the limit depends on the computer's memory).
-- Under {t:hs.title}, {t:hs.auto} gets open height data (about 30 m apart) with the photo. For more precise data (an .asc grid or a list of x y z points), select {t:hs.file} and set {t:tf.coords}. To change only the heights and keep the area, click {t:hs.applyNow}.
-- {t:tv.depth} sets how deep the soil block (a cross-section of earth layers) is drawn under the ground (1 to 200 m, 10 m by default).
-- Without a key or an internet connection, use {t:site.other}: {t:site.file} makes the land from a photo you took or may use plus its real width, {t:site.plain} from a width and a height only. With {t:site.plain} selected, the {t:opt.sideW} and {t:opt.sideH} fields at the top of the window are that land's size, and the {t:site.confirm} button right under {t:site.plain} sets it.
-- Without a key, the {t:site.openSettings} button on the map opens the map part of Preferences, which lists three steps to get a key. Enter the key in the {t:set.vworldKey} field.
-- Under V-World's terms the aerial photo is not saved in the file: only where the land is, and the photo is fetched again when the file is opened. Offline the land shows without it; heights and object positions stay the same. When heights arrive for the first time, the {c:terrainView} window opens too. See [terrain view and contours](help:site-terrain-view).
-- Selecting the site location again later keeps everything already built in its place on the earth, and keeps [grading](help:site-grade) and the water level. Civil structures such as roads, bridges and tunnels are fitted to the new ground by themselves.
-
-- When you select an object lying outside the area, a {c:bringInside} button appears in the small button bar beside it. It moves the object to the nearest free place. Run with nothing selected, it takes all objects outside the area.
-
-## Common mistakes
-
-- {t:site.confirm} cannot be clicked. Draw a rectangle on the map first; V-World must also be connected. If it is not, click {t:site.retry} or use {t:site.other}.
-- A notice says objects are outside the new area. if they can all fit, {t:site.bring} appears and moves everything, keeping its layout, to the middle of the new area; if they cannot, {t:site.grow} enlarges the area until they all fit; {t:site.keep} uses the area as drawn.
-- The photo arrived but the ground is flat. The heights did not arrive. Open this window and select the area again, or load a height file under {t:hs.title}.
-- The height file does not overlap the land. Usually {t:tf.coords} does not match the file. Select another coordinate system or {t:tf.centre}.
-- Screenshots of Google Maps may not be used. Use V-World or photos you took yourself.
+`,Ti=`---\r
+id: site-map\r
+title: Set the site location\r
+분류: 땅과 대지\r
+난이도: 기초\r
+workspace: 3D 건설\r
+keywords: map, location, address, aerial, region, site location, choose site, construction area, aerial photo, satellite, V-World, vworld, API key, heights, terrain, height file, elevation model, DEM, province, city, search\r
+commands: siteMap, terrainView, grade, bringInside\r
+howto: siteMap\r
+context: siteMap\r
+order: 10\r
+---\r
+\r
+## What\r
+\r
+The window where you select the land everything in 3D Building stands on, as a rectangle on a map. The aerial photo and the ground heights (terrain) of that rectangle come into the document; sites, buildings and civil structures are then made on it.\r
+\r
+## Steps\r
+\r
+1. Click {m:siteMap}.\r
+2. Search for an address or place, or select {t:site.region0} → {t:site.region1} → {t:site.region2}.\r
+3. Drag the map, then drag a rectangle over the land.\r
+4. Click {t:site.confirm} to bring in the aerial photo and the ground heights.\r
+5. Aerial photos need a free VWorld key: {t:site.openSettings}.\r
+\r
+## Tips\r
+\r
+- Entering 3D Building with a document that has no land yet opens this window by itself. Closing it starts on flat land of 50 × 50 m without a map.\r
+- Clicking a search result moves the map there. Each choice in the area lists moves the map to that area and fills the next list. The {t:site.region3} list only appears where there are villages.\r
+- Drag to move the map; zoom with the mouse wheel or the {t:site.zoomIn} and {t:site.zoomOut} buttons.\r
+- After drawing the rectangle, drag a corner or side to resize it and the inside to move it. Click {t:site.redraw} to start over.\r
+- Typing lengths in the {t:opt.sideW} and {t:opt.sideH} fields on the right resizes the rectangle. A side must be at least 5 m; the longest side is 2000 m by default. For larger land, raise {t:set.siteMax} in Preferences (the limit depends on the computer's memory).\r
+- Under {t:hs.title}, {t:hs.auto} gets open height data (about 30 m apart) with the photo. For more precise data (an .asc grid or a list of x y z points), select {t:hs.file} and set {t:tf.coords}. To change only the heights and keep the area, click {t:hs.applyNow}.\r
+- {t:tv.depth} sets how deep the soil block (a cross-section of earth layers) is drawn under the ground (1 to 200 m, 10 m by default).\r
+- Without a key or an internet connection, use {t:site.other}: {t:site.file} makes the land from a photo you took or may use plus its real width, {t:site.plain} from a width and a height only. With {t:site.plain} selected, the {t:opt.sideW} and {t:opt.sideH} fields at the top of the window are that land's size, and the {t:site.confirm} button right under {t:site.plain} sets it.\r
+- Without a key, the {t:site.openSettings} button on the map opens the map part of Preferences, which lists three steps to get a key. Enter the key in the {t:set.vworldKey} field.\r
+- Under V-World's terms the aerial photo is not saved in the file: only where the land is, and the photo is fetched again when the file is opened. Offline the land shows without it; heights and object positions stay the same. When heights arrive for the first time, the {c:terrainView} window opens too. See [terrain view and contours](help:site-terrain-view).\r
+- Selecting the site location again later keeps everything already built in its place on the earth, and keeps [grading](help:site-grade) and the water level. Civil structures such as roads, bridges and tunnels are fitted to the new ground by themselves.\r
+\r
+- When you select an object lying outside the area, a {c:bringInside} button appears in the small button bar beside it. It moves the object to the nearest free place. Run with nothing selected, it takes all objects outside the area.\r
+\r
+## Common mistakes\r
+\r
+- {t:site.confirm} cannot be clicked. Draw a rectangle on the map first; V-World must also be connected. If it is not, click {t:site.retry} or use {t:site.other}.\r
+- A notice says objects are outside the new area. if they can all fit, {t:site.bring} appears and moves everything, keeping its layout, to the middle of the new area; if they cannot, {t:site.grow} enlarges the area until they all fit; {t:site.keep} uses the area as drawn.\r
+- The photo arrived but the ground is flat. The heights did not arrive. Open this window and select the area again, or load a height file under {t:hs.title}.\r
+- The height file does not overlap the land. Usually {t:tf.coords} does not match the file. Select another coordinate system or {t:tf.centre}.\r
+- Screenshots of Google Maps may not be used. Use V-World or photos you took yourself.\r
 `,Ei=`---
 id: site-scope
 title: Work scope
@@ -15056,49 +15058,49 @@ The tool that builds a bank of earth with a trapezoid section (a levee) along a 
 - Red text says it bends too sharply for its width. The bend is tight for the crest width. Turn less, or make the crest narrower.
 - A line that crosses itself makes nothing. Draw it again without crossings.
 - {c:levee} is not on the menu. The civil tab is on the Advanced menus only: select {t:level.advanced}, or type \`levee\` in the command line.
-`,Ta=`---
-id: civil-my-civil
-title: My civil structures
-분류: 토목
-난이도: 중급
-workspace: 3D 건설
-keywords: my civil structures, mycivil, my civil, own structures, own bridge, own dam, bridge model, structure model, send from 3D objects, send to building, sent objects, place on the ground, library, category, scale, 1:100, update the same object
-commands: myCivil, sendToBuilding, objects
-context: myCivil
-order: 90
----
-
-## What
-
-The tool that places structures you modelled yourself in 3D objects, such as bridges, dams or towers, on the land of 3D construction. Objects sent from 3D objects with {c:sendToBuilding} under the category {t:tc.sort.civil} gather here.
-
-## Steps
-
-1. In 3D objects, click the structure to send (Shift: several).
-2. Click {c:sendToBuilding} on the menu bar of 3D objects.
-3. Select {t:tc.sort.civil} under {t:tc.sort} and set the {t:tc.scale} (\`1:1\` if you built it at real size, \`1:100\` for a 1:100 model).
-4. Select {t:tc.afterPlace} under {t:tc.after} and press Enter.
-5. 3D construction opens with the structure following the cursor: click where it goes on the land. R turns it 90°, Esc ends.
-6. To place it again later, click {m:myCivil} in 3D construction and select the structure.
-
-## Tips
-
-- The structure stands at the ground height where you click. It belongs to no level, so changing a building's ground floor height does not move it, and moving it never snaps it to a floor or changes its level.
-- Press and drag to place several along the dragged line, one every {t:dc.rowGap}; each stands at the ground height where it lands.
-- Change {t:presetParam.w}, {t:presetParam.d} and {t:presetParam.h} in the window to stretch or shrink it. {t:lib.natural} returns to the real size it was sent at. After placing, [Resize Handles](help:obj-smart-scale) also changes its size.
-- When you fix the structure in 3D objects and send it again with {t:tc.howUpdate}, the copies already placed take the new shape and keep where they stand and how far they were stretched.
-- The same structures can also be selected in the {t:lib.group.mine} group of {m:objects}.
-- Your objects are kept in this computer's library, and placed structures are also stored in the file, so they open on other computers too.
-- {t:lib.remove} removes it from the library only. Structures already placed stay.
-- A structure made with a civil tool (road, bridge …) becomes a plain solid without a form with {t:cfit.unlink}, and stays on the land like your own civil structures.
-- The send window is explained in [Send to Building](help:more-send-to-building).
-
-## Common mistakes
-
-- The list is empty. The {t:tc.sort} was not {t:tc.sort.civil} when sending. Send it again with that category, or right-click the object in the My objects window and select {t:tc.mSort}.
-- It came in far too large or too small. A 1:100 model was sent at real size, or the other way round. Select the right {t:tc.scale} and send again with {t:tc.howUpdate} (longest side 1 cm to 2 km).
-- On a slope one side of the structure floats or is buried. Your own civil structures do not cut or fill the ground and do not bend with the terrain. Roads, bridges and dams that must follow the ground are made with [Road](help:civil-road), [Bridge](help:civil-bridge) and [Dam and weir](help:civil-dam).
-- {c:myCivil} is not on the menu. Select {t:level.advanced} at the right of the menu bar.
+`,Ta=`---\r
+id: civil-my-civil\r
+title: My civil structures\r
+분류: 토목\r
+난이도: 중급\r
+workspace: 3D 건설\r
+keywords: my civil structures, mycivil, my civil, own structures, own bridge, own dam, bridge model, structure model, send from 3D objects, send to building, sent objects, place on the ground, library, category, scale, 1:100, update the same object\r
+commands: myCivil, sendToBuilding, objects\r
+context: myCivil\r
+order: 90\r
+---\r
+\r
+## What\r
+\r
+The tool that places structures you modelled yourself in 3D objects, such as bridges, dams or towers, on the land of 3D construction. Objects sent from 3D objects with {c:sendToBuilding} under the category {t:tc.sort.civil} gather here.\r
+\r
+## Steps\r
+\r
+1. In 3D objects, click the structure to send (Shift: several).\r
+2. Click {c:sendToBuilding} on the menu bar of 3D objects.\r
+3. Select {t:tc.sort.civil} under {t:tc.sort} and set the {t:tc.scale} (\`1:1\` if you built it at real size, \`1:100\` for a 1:100 model).\r
+4. Select {t:tc.afterPlace} under {t:tc.after} and press Enter.\r
+5. 3D construction opens with the structure following the cursor: click where it goes on the land. R turns it 90°, Esc ends.\r
+6. To place it again later, click {m:myCivil} in 3D construction and select the structure.\r
+\r
+## Tips\r
+\r
+- The structure stands at the ground height where you click. It belongs to no level, so changing a building's ground floor height does not move it, and moving it never snaps it to a floor or changes its level.\r
+- Press and drag to place several along the dragged line, one every {t:dc.rowGap}; each stands at the ground height where it lands.\r
+- Change {t:presetParam.w}, {t:presetParam.d} and {t:presetParam.h} in the window to stretch or shrink it. {t:lib.natural} returns to the real size it was sent at. After placing, [Resize Handles](help:obj-smart-scale) also changes its size.\r
+- When you fix the structure in 3D objects and send it again with {t:tc.howUpdate}, the copies already placed take the new shape and keep where they stand and how far they were stretched.\r
+- The same structures can also be selected in the {t:lib.group.mine} group of {m:objects}.\r
+- Your objects are kept in this computer's library, and placed structures are also stored in the file, so they open on other computers too.\r
+- {t:lib.remove} removes it from the library only. Structures already placed stay.\r
+- A structure made with a civil tool (road, bridge …) becomes a plain solid without a form with {t:cfit.unlink}, and stays on the land like your own civil structures.\r
+- The send window is explained in [Send to Building](help:more-send-to-building).\r
+\r
+## Common mistakes\r
+\r
+- The list is empty. The {t:tc.sort} was not {t:tc.sort.civil} when sending. Send it again with that category, or right-click the object in the My objects window and select {t:tc.mSort}.\r
+- It came in far too large or too small. A 1:100 model was sent at real size, or the other way round. Select the right {t:tc.scale} and send again with {t:tc.howUpdate} (longest side 1 cm to 2 km).\r
+- On a slope one side of the structure floats or is buried. Your own civil structures do not cut or fill the ground and do not bend with the terrain. Roads, bridges and dams that must follow the ground are made with [Road](help:civil-road), [Bridge](help:civil-bridge) and [Dam and weir](help:civil-dam).\r
+- {c:myCivil} is not on the menu. Select {t:level.advanced} at the right of the menu bar.\r
 `,Ea=`---
 id: civil-overview
 title: Civil works
@@ -15899,60 +15901,60 @@ Saves the 3D view as it is now as one picture file (PNG). Use it to put a pictur
 - The saved file cannot be found. Look in the browser's download list or the downloads folder for a file starting with \`Image_\`.
 - Hidden objects are not in the picture. Show the objects you need first; see [Hide and show](help:start-hide).
 - To capture the menus and windows as well, use your computer's own screen capture instead.
-`,Wa=`---
-id: more-send-to-building
-title: Send to Building
-분류: 그 밖의 기능
-난이도: 중급
-workspace: 공통
-keywords: send to building, send, sendobj, my objects, my civil structures, my building members, 3D objects to 3D construction, move a model, own furniture, category, base point, scale, real size, model scale, 1:100, 1:50, 2:1, factor, goes to, change, update the same object, send again, place now, keep only, sit on the floor, drop to floor, level, door shape, window shape, building member, landscape
-commands: sendToBuilding, myObjects, myCivil, dropFloor
-context: sendToBuilding
-order: 10
----
-
-## What
-
-Turns objects modelled in 3D objects into real size and puts them into the My objects library of 3D construction. The selected bodies are joined into one object, and by the selected category it goes onto a level, into a wall or onto the land. When the same object is fixed and sent again, the copies already placed change with it.
-
-## Steps
-
-1. In 3D objects, click the bodies to send (Shift: several). With nothing selected, every shown body goes.
-2. Click {m:sendToBuilding}.
-3. Check the {t:lib.send.name} and select the {t:tc.sort}. The category marked {t:tc.suggested}, guessed from the name and size, is selected at first.
-4. Under {t:tc.base}, select {t:lib.send.bottom} or {t:lib.send.origin}.
-5. Select or type the {t:tc.scale} and check {t:lib.send.realSize}.
-6. Under {t:tc.after}, select {t:tc.afterPlace} or {t:tc.afterKeep}. When placing now, check {t:tc2.dest}.
-7. Press Enter. With Place now, 3D construction opens and the object follows the cursor. Click where it goes and end with Esc.
-
-## Tips
-
-- The {t:tc.scale} is selected from the list or typed. For a model smaller than the real thing type \`1:50\` (made 50 times larger); for a model larger than real, \`2:1\` (made half as large). \`×2\`, \`2x\`, \`50%\` and \`1/50\` work too, and a plain number (\`50\`) multiplies by that number. The line under the field says how many mm in the building one mm of the 3D object becomes.
-- Each category goes somewhere else:
-
-| Category | Where it goes |
-| --- | --- |
-| {t:tc.sort.furniture}, {t:tc.sort.service}, {t:tc.sort.member}, {t:tc.sort.other} | onto the level being worked on (moves with the level) |
-| {t:tc.sort.opening} | over a wall into the wall (the wall gets a hole), elsewhere onto the level's floor |
-| {t:tc.sort.exterior}, {t:tc.sort.civil} | onto the land (does not move with a level) |
-
-- The {t:tc2.dest} line shows where the object goes, such as \`대지 1 › 건물 A › 2층\`. {t:tc2.change} offers other levels or the land; the current work scope is marked {t:tc2.scopeTag}. With no level being worked on it goes onto the land, and with no 3D construction yet a flat land is made for it.
-- {t:tc.sort.opening} objects are a {t:presetCat.door} or a {t:presetCat.window}. A door starts at the floor, a window 0.9 m above it, and the base point is always the bottom centre. One modelled with its width along y is turned 90° when sent.
-- Objects sent as {t:tc.sort.civil} can also be selected with {m:myCivil} in 3D construction. See [My civil structures](help:civil-my-civil).
-- In 3D construction, furniture, landscape and your own objects dragged to a new place sit on the slab, floor or roof under them (else on the terrain) and take the level at that height. The switch is {t:tc2.floorSnap} in the {c:move} window. {m:dropFloor} brings the selected objects down at once. Your own civil structures always stay on the land and never change level.
-- When bodies sent before are selected again, {t:tc.howUpdate} and {t:tc.howNew} appear at the top. {t:tc.howUpdate} gives My objects and every copy already placed the new shape, keeping where they stand and how far they were stretched; one undo takes it back. The category, scale and base point start as they were last time.
-- Updated with {t:tc.afterKeep} while 3D construction is not open, the placed copies change the next time 3D construction opens.
-- In the My objects window of 3D construction, right-click an object and select {t:tc.mEdit}: 3D objects opens with the bodies it was made from selected (or with the sent object brought in if they are gone). Fix them and send again.
-- Your objects are kept in this computer's library, and placed objects are stored in the file too. Hidden bodies are not sent.
-
-## Common mistakes
-
-- It is 100 times too large or too small in 3D construction. A model was sent at real size, or the other way round. Select the right scale and send again. The longest side must be from 1 cm to 2 km; under 10 cm a note asks whether it is a model.
-- After sending a fix, the placed copies did not change. {t:tc.howNew} makes another object; select {t:tc.howUpdate}.
-- A door shape does not go into the wall. Send it as {t:tc.sort.opening} and click over a wall when placing it.
-- The object landed on the wrong level. Select the level with {t:tc2.change} on the {t:tc2.dest} line, or select the level of the work scope in 3D construction first.
-- It says the object is too complex to send. Send it in parts.
-- 3D construction has no such button. Send from 3D objects.
+`,Wa=`---\r
+id: more-send-to-building\r
+title: Send to Building\r
+분류: 그 밖의 기능\r
+난이도: 중급\r
+workspace: 공통\r
+keywords: send to building, send, sendobj, my objects, my civil structures, my building members, 3D objects to 3D construction, move a model, own furniture, category, base point, scale, real size, model scale, 1:100, 1:50, 2:1, factor, goes to, change, update the same object, send again, place now, keep only, sit on the floor, drop to floor, level, door shape, window shape, building member, landscape\r
+commands: sendToBuilding, myObjects, myCivil, dropFloor\r
+context: sendToBuilding\r
+order: 10\r
+---\r
+\r
+## What\r
+\r
+Turns objects modelled in 3D objects into real size and puts them into the My objects library of 3D construction. The selected bodies are joined into one object, and by the selected category it goes onto a level, into a wall or onto the land. When the same object is fixed and sent again, the copies already placed change with it.\r
+\r
+## Steps\r
+\r
+1. In 3D objects, click the bodies to send (Shift: several). With nothing selected, every shown body goes.\r
+2. Click {m:sendToBuilding}.\r
+3. Check the {t:lib.send.name} and select the {t:tc.sort}. The category marked {t:tc.suggested}, guessed from the name and size, is selected at first.\r
+4. Under {t:tc.base}, select {t:lib.send.bottom} or {t:lib.send.origin}.\r
+5. Select or type the {t:tc.scale} and check {t:lib.send.realSize}.\r
+6. Under {t:tc.after}, select {t:tc.afterPlace} or {t:tc.afterKeep}. When placing now, check {t:tc2.dest}.\r
+7. Press Enter. With Place now, 3D construction opens and the object follows the cursor. Click where it goes and end with Esc.\r
+\r
+## Tips\r
+\r
+- The {t:tc.scale} is selected from the list or typed. For a model smaller than the real thing type \`1:50\` (made 50 times larger); for a model larger than real, \`2:1\` (made half as large). \`×2\`, \`2x\`, \`50%\` and \`1/50\` work too, and a plain number (\`50\`) multiplies by that number. The line under the field says how many mm in the building one mm of the 3D object becomes.\r
+- Each category goes somewhere else:\r
+\r
+| Category | Where it goes |\r
+| --- | --- |\r
+| {t:tc.sort.furniture}, {t:tc.sort.service}, {t:tc.sort.member}, {t:tc.sort.other} | onto the level being worked on (moves with the level) |\r
+| {t:tc.sort.opening} | over a wall into the wall (the wall gets a hole), elsewhere onto the level's floor |\r
+| {t:tc.sort.exterior}, {t:tc.sort.civil} | onto the land (does not move with a level) |\r
+\r
+- The {t:tc2.dest} line shows where the object goes, such as \`대지 1 › 건물 A › 2층\`. {t:tc2.change} offers other levels or the land; the current work scope is marked {t:tc2.scopeTag}. With no level being worked on it goes onto the land, and with no 3D construction yet a flat land is made for it.\r
+- {t:tc.sort.opening} objects are a {t:presetCat.door} or a {t:presetCat.window}. A door starts at the floor, a window 0.9 m above it, and the base point is always the bottom centre. One modelled with its width along y is turned 90° when sent.\r
+- Objects sent as {t:tc.sort.civil} can also be selected with {m:myCivil} in 3D construction. See [My civil structures](help:civil-my-civil).\r
+- In 3D construction, furniture, landscape and your own objects dragged to a new place sit on the slab, floor or roof under them (else on the terrain) and take the level at that height. The switch is {t:tc2.floorSnap} in the {c:move} window. {m:dropFloor} brings the selected objects down at once. Your own civil structures always stay on the land and never change level.\r
+- When bodies sent before are selected again, {t:tc.howUpdate} and {t:tc.howNew} appear at the top. {t:tc.howUpdate} gives My objects and every copy already placed the new shape, keeping where they stand and how far they were stretched; one undo takes it back. The category, scale and base point start as they were last time.\r
+- Updated with {t:tc.afterKeep} while 3D construction is not open, the placed copies change the next time 3D construction opens.\r
+- In the My objects window of 3D construction, right-click an object and select {t:tc.mEdit}: 3D objects opens with the bodies it was made from selected (or with the sent object brought in if they are gone). Fix them and send again.\r
+- Your objects are kept in this computer's library, and placed objects are stored in the file too. Hidden bodies are not sent.\r
+\r
+## Common mistakes\r
+\r
+- It is 100 times too large or too small in 3D construction. A model was sent at real size, or the other way round. Select the right scale and send again. The longest side must be from 1 cm to 2 km; under 10 cm a note asks whether it is a model.\r
+- After sending a fix, the placed copies did not change. {t:tc.howNew} makes another object; select {t:tc.howUpdate}.\r
+- A door shape does not go into the wall. Send it as {t:tc.sort.opening} and click over a wall when placing it.\r
+- The object landed on the wrong level. Select the level with {t:tc2.change} on the {t:tc2.dest} line, or select the level of the work scope in 3D construction first.\r
+- It says the object is too complex to send. Send it in parts.\r
+- 3D construction has no such button. Send from 3D objects.\r
 `,Ga=`---
 id: faq-black-screen
 title: Black or very slow 3D view
@@ -16097,43 +16099,43 @@ This page covers a file that shows a message and does not open, and work that se
 - Clicking the × ({t:start.recoverDiscard}) on an autosave card of the start screen. A discarded recovery copy cannot be brought back.
 - Opening a file with {c:open} when it should be added to the current document. {c:open} makes a new document; use {c:importFile} to add it.
 - Forgetting where the web version saved the file. Check the browser's download folder.
-`,Ya=`---
-id: faq-lost-view
-title: Objects not visible
-분류: 문제 해결
-난이도: 기초
-workspace: 공통
-keywords: lost object, cannot see, disappeared, gone, off screen, too small, too far, hidden, show again, show all, zoom to fit, home, upper levels, dimmed, section, cut away, work scope
-commands: fit, unhideAll, upperLevels
-order: 80
----
-
-## What
-
-This page covers an object you made that does not show in the view. Usually the view looks elsewhere, the object is hidden, or a view setting (hidden upper levels, a section view, a cut-away) is on. If it was deleted by mistake, undo brings it back.
-
-## Steps
-
-1. Run {c:fit} ({k:fit}). Every object is fitted into the view.
-2. Find the object in the objects window. Click its name to select it; if its eye is off, click the eye to show it again.
-3. To show everything hidden, type \`unhide\` in the command line ({c:unhideAll}).
-4. In 3D Building, check {c:upperLevels} and the work scope. Upper levels may be hidden or other buildings dimmed.
-5. If a section view or a cut-away is on, turn it off.
-6. If the object is not in the objects window either, undo with Ctrl+Z to the moment before it was deleted.
-
-## Tips
-
-- To zoom to the selected objects only, use {c:fitSel}.
-- After {c:isolate} shows only the selection, {c:unhideAll} shows the rest again.
-- An object can be made far too small or too large. Check its size in the Properties window: 3D Building uses m, 3D Objects mm.
-- When solids or sketches are hidden from the {c:visual} menu, a note in the corner of the view says so.
-- If you lose your direction while turning the view, click a face of the orbit cube or use Home. See [Viewing](help:start-view).
-
-## Common mistakes
-
-- Looking in 3D Building for an object made in 3D Objects. The two workspaces have separate documents. To take an object across, use [Send to Building](help:more-send-to-building).
-- Not finding an object placed below the ground. Lift it with {c:dropGround} or with the height in the Properties window.
-- Thinking a hidden object was deleted. If its name is in the objects window, it is still there.
+`,Ya=`---\r
+id: faq-lost-view\r
+title: Objects not visible\r
+분류: 문제 해결\r
+난이도: 기초\r
+workspace: 공통\r
+keywords: lost object, cannot see, disappeared, gone, off screen, too small, too far, hidden, show again, show all, zoom to fit, home, upper levels, dimmed, section, cut away, work scope\r
+commands: fit, unhideAll, upperLevels\r
+order: 80\r
+---\r
+\r
+## What\r
+\r
+This page covers an object you made that does not show in the view. Usually the view looks elsewhere, the object is hidden, or a view setting (hidden upper levels, a section view, a cut-away) is on. If it was deleted by mistake, undo brings it back.\r
+\r
+## Steps\r
+\r
+1. Run {c:fit} ({k:fit}). Every object is fitted into the view.\r
+2. Find the object in the objects window. Click its name to select it; if its eye is off, click the eye to show it again.\r
+3. To show everything hidden, type \`unhide\` in the command line ({c:unhideAll}).\r
+4. In 3D Building, check {c:upperLevels} and the work scope. Upper levels may be hidden or other buildings dimmed.\r
+5. If a section view or a cut-away is on, turn it off.\r
+6. If the object is not in the objects window either, undo with Ctrl+Z to the moment before it was deleted.\r
+\r
+## Tips\r
+\r
+- To zoom to the selected objects only, use {c:fitSel}.\r
+- After {c:isolate} shows only the selection, {c:unhideAll} shows the rest again.\r
+- An object can be made far too small or too large. Check its size in the Properties window: 3D Building uses m, 3D Objects mm.\r
+- When solids or sketches are hidden from the {c:visual} menu, a note in the corner of the view says so.\r
+- If you lose your direction while turning the view, click a face of the orbit cube or use Home. See [Viewing](help:start-view).\r
+\r
+## Common mistakes\r
+\r
+- Looking in 3D Building for an object made in 3D Objects. The two workspaces have separate documents. To take an object across, use [Send to Building](help:more-send-to-building).\r
+- Not finding an object placed below the ground. Lift it with {c:dropGround} or with the height in the Properties window.\r
+- Thinking a hidden object was deleted. If its name is in the objects window, it is still there.\r
 `,Xa=`---
 id: faq-not-supported
 title: Features NukCAD does not have
