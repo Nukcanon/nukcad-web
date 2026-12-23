@@ -48,7 +48,7 @@ NukCAD에 포함되는 외부 구성요소. 추가할 때마다 기록한다 (`n
   - Qwen2.5-7B-Instruct (Alibaba Qwen, Apache-2.0) — https://huggingface.co/Qwen/Qwen2.5-7B-Instruct · 변환본 https://huggingface.co/mlc-ai/Qwen2.5-7B-Instruct-q4f16_1-MLC
   - (@safety) 안전 검사 AI: Qwen3Guard-Gen-0.6B (Alibaba Qwen, Apache-2.0) — https://huggingface.co/Qwen/Qwen3Guard-Gen-0.6B (커밋 fada3b2f) · MLC 변환본(q4f16_1, NukCAD 쪽에서 변환해 공개) https://huggingface.co/Cwkisgo/Qwen3Guard-Gen-0.6B-q4f16_1-MLC · 설치판용 GGUF(Q8_0, 아직 앱에서 안 씀) https://huggingface.co/Cwkisgo/Qwen3Guard-Gen-0.6B-GGUF. 두 저장소 모두 원본 LICENSE(Apache-2.0, Copyright 2024 Alibaba Cloud) 사본과 변경 고지·원본 인용 문구를 모델 카드에 둠(docs/AI_SAFETY.md). WebGPU 라이브러리는 같은 구조인 Qwen3-0.6B의 것을 씀.
   - 웹판도 같은 모델을 같은 곳에서 받아 브라우저 저장소(Cache Storage)와, 학생이 고르면 학생 PC의 폴더에 둔다 (docs/WEB_AI.md). 배포물에는 넣지 않는다.
-  - 넣지 않은 모델: Llama 3.2(커뮤니티 라이선스·이용 정책), Gemma(Gemma 이용 약관·금지 용도 정책 전달 의무), SmolLM2(한국어 거의 못 함).
+  - 넣지 않은 모델: Llama 3.2(커뮤니티 라이선스·이용 정책), Gemma 1~3(Gemma 이용 약관·금지 용도 정책 전달 의무. 설치판의 Gemma 4는 Apache-2.0이라 해당 없음, 아래 @bigai), SmolLM2(한국어 거의 못 함).
   - 모델별 GPU 라이브러리(.wasm)는 WebLLM 기본 설정대로 https://github.com/mlc-ai/binary-mlc-llm-libs 에서 받는다 (MLC-LLM(Apache-2.0)로 만든 빌드 결과물. 저장소에 별도 라이선스 파일은 없음 — 배포물에 포함하지 않고 실행할 때만 받는다).
   - Qwen2.5-3B 등 자체·연구용 라이선스 모델은 쓰지 않는다.
 - **@depthai 부조 → 깊이의 깊이 모델**: Depth Anything V2 Small (Yang et al. 2024, Apache-2.0 — 원본 https://huggingface.co/depth-anything/Depth-Anything-V2-Small, 모델 카드 `license: apache-2.0`). ONNX fp16 변환본 https://huggingface.co/onnx-community/depth-anything-v2-small (Apache-2.0) 리비전 `4472b7362082ad9968fee890ca0f1e5aca36b93d`의 `onnx/model_fp16.onnx` (49,642,442 바이트, SHA-256 `2df6223f206b5164e21f664ace61dabeb9bb6a49b8b5a3e00510b4807d0f5b04`, `src/core/depthModel.json`). 고치지 않고 그대로 쓴다.
@@ -61,7 +61,7 @@ NukCAD에 포함되는 외부 구성요소. 추가할 때마다 기록한다 (`n
   - **웹판에는 포함하지 않는다.** 올린 주소가 정해지면 처음 질문할 때 받아 확인한 뒤 브라우저 저장소(Cache Storage)에 둔다. 도움말 쪽 색인(`public/ai/small/helpvec-*.bin`, `helpmeta.json`)은 이 모델로 NukCAD 도움말에서 만든 NukCAD 자료다.
 - **@bigai 설치판 큰 AI(CPU)** (`src/ai/nativeModels.ts`, docs/BIG_AI.md): 아래 파일도 NukCAD에 포함하지 않는다. 사용자가 고르고 "내려받기"를 누를 때 공식 출처에서 받아 `%APPDATA%\com.nukcanon.nukcad\bigai\`에 두고, 받은 뒤 SHA-256을 확인한다.
   - llama.cpp b11433 `llama-server` (CPU x64 빌드, MIT, ggml-org) — https://github.com/ggml-org/llama.cpp/releases/tag/b11433. 압축 파일 안의 LICENSE를 그대로 둔다.
-  - Gemma 4 E2B / E4B / 12B instruct, Q4_0 GGUF (Google, Apache-2.0 — 라이선스 본문 https://ai.google.dev/gemma/apache_2 는 표준 Apache License 2.0) — 변환본 https://huggingface.co/ggml-org (llama.cpp 팀). Gemma 1~3과 달리 Gemma 이용 약관이 아니다.
+  - Gemma 4 E2B / E4B instruct, Q4_0 GGUF (Google, Apache-2.0 — 라이선스 본문 https://ai.google.dev/gemma/apache_2 는 표준 Apache License 2.0) — 변환본 https://huggingface.co/ggml-org (llama.cpp 팀). Gemma 1~3과 달리 Gemma 이용 약관이 아니다.
 
 - **@nukesound 재난 시뮬레이션 폭발 소리** (`public/sounds/nuke-blast.mp3`): Pixabay의 소리 네 개를 섞고 다듬어 만든 파일 하나. Pixabay Content License(https://pixabay.com/service/license-summary/)로 무료 사용(앱 안에 넣어 쓰는 것 허용, 소리만 따로 재배포·판매 금지, 출처 표시 의무 없음). CC0는 아니다.
   - soumages — "Nuke" (pixabay 333673)
