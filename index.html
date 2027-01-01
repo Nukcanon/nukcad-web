@@ -2,64 +2,142 @@
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' https://api.vworld.kr/req/search https://api.vworld.kr/req/data; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.vworld.kr/req/wmts/; font-src 'self'; connect-src 'self' https://api.vworld.kr/req/ https://s3.amazonaws.com/elevation-tiles-prod/ https://huggingface.co https://*.huggingface.co https://*.hf.co https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/; worker-src 'self'; frame-src 'none'; media-src 'none'; manifest-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" />
-    <script async src="./assets/kernel-start-f9f26d1bc2.js"></script>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' https://api.vworld.kr/req/search https://api.vworld.kr/req/data 'sha256-9yGhzA+N3oFVfXKvMoJwgDfJ/FeQ2NuVl0rcXytzehs='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.vworld.kr/req/wmts/; font-src 'self'; connect-src 'self' https://api.vworld.kr/req/ https://s3.amazonaws.com/elevation-tiles-prod/ https://huggingface.co https://*.huggingface.co https://*.hf.co https://raw.githubusercontent.com/mlc-ai/binary-mlc-llm-libs/; worker-src 'self'; frame-src 'none'; media-src 'none'; manifest-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <script>(function () {
+  var ran = false, over = false;
+  // (no element's load or error bubbles: heard on the way down)
+  function hear(type, f) { document.addEventListener(type, function (e) { if (e.target && e.target.type === "module") f(); }, true); }
+  function say(name, ko, en) {
+    try {
+      var lang = localStorage.getItem("nukcad.lang") || navigator.language;
+      document.documentElement.style.setProperty(name, JSON.stringify(lang.indexOf("ko") === 0 ? ko : en));
+    } catch (e) {}
+  }
+  function here(href) { return performance.getEntriesByName(new URL(href, location.href).href).some(function (e) { return e.initiatorType !== "fetch"; }); }
+  // A style file that never comes keeps the app from starting, or the window blank with it running behind: asked for anew, not waited for.
+  function unblock() {
+    try { bare().forEach(function (l) { document.head.appendChild(l.cloneNode()); l.remove(); }); } catch (e) {}
+  }
+  function bare() { return [].filter.call(document.querySelectorAll("link[rel=stylesheet]"), function (l) { return !here(l.href); }); }
+  function failed() { unblock(); say("--opening", "열지 못했습니다. 새로 고침해 주세요.", "NukCAD could not open. Please reload."); }
+  function fail() {
+    if (over) return;
+    over = true;
+    // (the browser may lose this load too)
+    if (again()) setTimeout(failed, 10000); else failed();
+  }
+  function filled() { var r = document.getElementById("root"); return !!r && r.childElementCount > 0; }
+  // A file the browser waits for without end tells nothing (no error): what has come is counted (WATCH_QUIET).
+  function watch() {
+    var quiet = 0, last = "", got = 0, asked = false, anew = false, answers = false, end = new AbortController(), sw = navigator.serviceWorker, through = !!(sw && sw.controller);
+    var ask = function (href) {
+      fetch(href, { signal: end.signal }).then(function (r) {
+        var body = r.body.getReader();
+        var next = function (x) { got += x.done ? 1 : x.value.length; if (!x.done) return body.read().then(next); };
+        return body.read().then(next);
+      }).catch(function () { got++; });
+    };
+    var timer = setInterval(function () {
+      var wait = [].map.call(document.querySelectorAll("link[rel=modulepreload],script[type=module]"), function (x) { return x.href || x.src; }).filter(function (f) { return !here(f); });
+      var up = filled(), styles = up || (!wait.length && !anew) ? bare().length : 0;
+      if (over || (up && !styles)) { clearInterval(timer); end.abort(); return; }
+      var now = wait.length + " " + got + ran + styles;
+      quiet = now === last ? quiet + 1 : 0;
+      last = now;
+      if (styles) { if (quiet >= 3) { over = up; anew = true; quiet = 0; unblock(); } return; }
+      if (through && quiet >= 3 && !ran) sw.getRegistration().then(function (r) { if (!r && !ran) fail(); }).catch(function () {});
+      if (quiet === 5) {
+        answers = false;
+        fetch("./sw.js", { cache: "no-store", signal: end.signal }).then(function () { answers = true; }).catch(function () {});
+      }
+      if (quiet < 10) return;
+      // (it has run and shows nothing: not again, only said)
+      if (ran) { over = true; return failed(); }
+      if (asked || !wait.length) { if (answers || !wait.length || quiet >= 90) fail(); return; }
+      asked = true;
+      quiet = 0;
+      wait.forEach(ask);
+    }, 1000);
+  }
+  // The app's files could not be fetched (nothing of it has run): once more by itself, then the line above. As when the
+  // service worker they came through was taken away meanwhile (this site's storage cleared), or the line broke off.
+  function again() {
+    try {
+      var key = "nukcad-open-again", now = String(Date.now());
+      if (navigator.onLine === false || Math.abs(now - (sessionStorage.getItem(key) || 0)) < 60000) return false;
+      sessionStorage.setItem(key, now);
+      if (sessionStorage.getItem(key) !== now) return false;
+      location.reload();
+      return true;
+    } catch (e) { return false; }
+  }
+  try {
+    say("--opening", "NukCAD를 여는 중입니다…", "Opening NukCAD…");
+    say("--opening-long", "오래 걸리면 새로 고침해 주세요.", "If this takes long, please reload.");
+    hear("load", function () { ran = true; });
+    hear("error", fail);
+    watch();
+  } catch (e) {}
+})();</script>
+    <style>#root:empty::before,#root:empty::after{position:fixed;left:0;right:0;top:46%;text-align:center;font:15px system-ui,sans-serif;color:#6b717a;opacity:0;animation:opening .2s forwards}#root:empty::before{content:var(--opening,"");animation-delay:1000ms}#root:empty::after{content:var(--opening-long,"");margin-top:28px;font-size:13px;animation-delay:10000ms}@keyframes opening{to{opacity:1}}</style>
+    <script async src="./assets/kernel-start-de4733e72e.js"></script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" sizes="64x64" href="./favicon-small.png" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <title>NukCAD</title>
-    <script type="module" crossorigin src="./assets/index-C7nJbnqw.js"></script>
+    <script type="module" crossorigin src="./assets/index-wERHCaiX.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-XKyaHtl9.js">
     <link rel="modulepreload" crossorigin href="./assets/react-dom-DJWs5FBn.js">
     <link rel="modulepreload" crossorigin href="./assets/three-BMvXD-Nz.js">
     <link rel="modulepreload" crossorigin href="./assets/react-DB5P3tBz.js">
     <link rel="modulepreload" crossorigin href="./assets/preload-helper-DclECHGd.js">
-    <link rel="modulepreload" crossorigin href="./assets/buildings-DbpMoFEV.js">
+    <link rel="modulepreload" crossorigin href="./assets/buildings-B_1-rZiK.js">
     <link rel="modulepreload" crossorigin href="./assets/platform-C2iHI9Qk.js">
     <link rel="modulepreload" crossorigin href="./assets/acis-BrhFrFEA.js">
     <link rel="modulepreload" crossorigin href="./assets/tasks-DT5zVdDT.js">
-    <link rel="modulepreload" crossorigin href="./assets/store-Y-yU2PKA.js">
+    <link rel="modulepreload" crossorigin href="./assets/store-Dx0kBlde.js">
     <link rel="modulepreload" crossorigin href="./assets/jsx-runtime-LKYXHABd.js">
-    <link rel="modulepreload" crossorigin href="./assets/landAsk-C03EvaqE.js">
+    <link rel="modulepreload" crossorigin href="./assets/landAsk-D4BoWvdf.js">
     <link rel="modulepreload" crossorigin href="./assets/desktopOnly-DX62SLbc.js">
-    <link rel="modulepreload" crossorigin href="./assets/warn-CMAlInRu.js">
-    <link rel="modulepreload" crossorigin href="./assets/siteDoc-U5Pi3y2u.js">
+    <link rel="modulepreload" crossorigin href="./assets/warn-C40FkziW.js">
+    <link rel="modulepreload" crossorigin href="./assets/siteDoc-BwmaX3bR.js">
     <link rel="modulepreload" crossorigin href="./assets/opentype-CgmfFUEw.js">
-    <link rel="modulepreload" crossorigin href="./assets/sketchTools-Cd8R1ksZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/sketchTools-BhLBHAjg.js">
     <link rel="modulepreload" crossorigin href="./assets/taskMirrors-CZhHjpxp.js">
     <link rel="modulepreload" crossorigin href="./assets/loadLock-B3HtP9FH.js">
     <link rel="modulepreload" crossorigin href="./assets/depthStore-BNSDzCD5.js">
     <link rel="modulepreload" crossorigin href="./assets/installKind-Co32D-_9.js">
-    <link rel="modulepreload" crossorigin href="./assets/copyLocks-CAhQWsQx.js">
-    <link rel="modulepreload" crossorigin href="./assets/files-BJAcyMmJ.js">
+    <link rel="modulepreload" crossorigin href="./assets/copyLocks-BaWXRln_.js">
+    <link rel="modulepreload" crossorigin href="./assets/files-DHt0nULJ.js">
     <link rel="modulepreload" crossorigin href="./assets/core--YdDMCKW.js">
     <link rel="modulepreload" crossorigin href="./assets/window-CdAjSA3v.js">
-    <link rel="modulepreload" crossorigin href="./assets/docWindows-CjbyKL69.js">
-    <link rel="modulepreload" crossorigin href="./assets/cadTools-CXmW8_ls.js">
-    <link rel="modulepreload" crossorigin href="./assets/landEditTool-BcZQep6A.js">
-    <link rel="modulepreload" crossorigin href="./assets/registry-8fl9cg2W.js">
-    <link rel="modulepreload" crossorigin href="./assets/userObjects-Ccomof5P.js">
+    <link rel="modulepreload" crossorigin href="./assets/docWindows-DRaUBI2S.js">
+    <link rel="modulepreload" crossorigin href="./assets/cadTools-CL_bfJ5R.js">
+    <link rel="modulepreload" crossorigin href="./assets/landEditTool-D57Gjto1.js">
+    <link rel="modulepreload" crossorigin href="./assets/registry-Dj2MMril.js">
+    <link rel="modulepreload" crossorigin href="./assets/userObjects-C6pb1ffP.js">
     <link rel="modulepreload" crossorigin href="./assets/fetchJsonWithin-CdMrO2rD.js">
     <link rel="modulepreload" crossorigin href="./assets/schoolnetWeb-DuBTVC8x.js">
-    <link rel="modulepreload" crossorigin href="./assets/commands-Cw3JjgA1.js">
-    <link rel="modulepreload" crossorigin href="./assets/knowledge-Dmj7-6Yt.js">
+    <link rel="modulepreload" crossorigin href="./assets/commands-Ds2mYr6R.js">
+    <link rel="modulepreload" crossorigin href="./assets/knowledge-D9B2Svk6.js">
     <link rel="modulepreload" crossorigin href="./assets/smallModel-BjqzPE70.js">
     <link rel="modulepreload" crossorigin href="./assets/webStore-Bj0snAl9.js">
     <link rel="modulepreload" crossorigin href="./assets/gpuCheck-D5CmrtGw.js">
-    <link rel="modulepreload" crossorigin href="./assets/Dialogs-B8S0x6Gr.js">
+    <link rel="modulepreload" crossorigin href="./assets/Dialogs-CNTEwYju.js">
     <link rel="modulepreload" crossorigin href="./assets/watchdog-CDbGzRu0.js">
-    <link rel="modulepreload" crossorigin href="./assets/featureAsk-8wM8NGDB.js">
-    <link rel="modulepreload" crossorigin href="./assets/guide-D7k96pss.js">
-    <link rel="modulepreload" crossorigin href="./assets/run-BaCqj_s6.js">
+    <link rel="modulepreload" crossorigin href="./assets/featureAsk-CSDaqfwT.js">
+    <link rel="modulepreload" crossorigin href="./assets/failWhy-DQZfDSTr.js">
+    <link rel="modulepreload" crossorigin href="./assets/guide-C31Z2Z26.js">
+    <link rel="modulepreload" crossorigin href="./assets/run-BLDwN04C.js">
     <link rel="stylesheet" crossorigin href="./assets/siteDoc-B5xwOUHJ.css">
     <link rel="stylesheet" crossorigin href="./assets/sketchTools-YYKDf1BH.css">
     <link rel="stylesheet" crossorigin href="./assets/files-BMPVNIYS.css">
     <link rel="stylesheet" crossorigin href="./assets/landEditTool-DqEY6Vg0.css">
     <link rel="stylesheet" crossorigin href="./assets/commands-DYS57mA5.css">
-    <link rel="stylesheet" crossorigin href="./assets/Dialogs-C51L_F2V.css">
-    <link rel="stylesheet" crossorigin href="./assets/featureAsk-h5Asg2Wc.css">
-    <link rel="stylesheet" crossorigin href="./assets/index-BkC6lVzP.css">
+    <link rel="stylesheet" crossorigin href="./assets/Dialogs-BgjBSJak.css">
+    <link rel="stylesheet" crossorigin href="./assets/featureAsk-BIzIYoX0.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-vXT55nd7.css">
   </head>
   <body>
     <div id="root"></div>
